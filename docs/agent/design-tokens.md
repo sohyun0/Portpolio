@@ -22,6 +22,8 @@
 
 `List branches` 오류는 `Repository` 값과 원격 `design` 존재 여부부터 확인한다. 동기화 대상에 토큰이 있으면 변경 목록을 보고 방향을 결정한다. [Tokens Studio GitHub 연결 공식 가이드](https://docs.tokens.studio/token-storage/remote/sync-git-github)
 
+`Repository rule violations found: Changes must be made through a pull request`가 표시되면 **Settings → Rulesets → Target branches**에서 `design`이 PR 필수 규칙의 대상인지 확인한다. Tokens Studio와 CSS 생성 워크플로는 `design`에 일반 푸시하고, `develop`은 그 변경을 PR로 받는다. [GitHub 브랜치 규칙](https://github.com/sohyun0/Portpolio/settings/rules)
+
 ## 코드에 연결하는 방식
 
 Figma 내보내기의 `Global`, `Portfolio / Primitives/Mode 1`, `Portfolio / Semantic/Mode 1`을 하나의 Tokens Studio JSON에 보존한다. `Primitives`는 직접 지정한 값, `Semantic`은 목적별 참조다. 두 세트 모두 현재 `Mode 1`을 사용한다. 추가 모드가 들어오면 웹의 테마 적용 규칙을 먼저 결정하고 변환을 확장한다.
