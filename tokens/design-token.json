@@ -1399,6 +1399,12 @@
         "$type": "dimension",
         "$value": "0px"
       }
+    },
+    "sync": {
+      "test": {
+        "$type": "color",
+        "$value": "#ff0000"
+      }
     }
   },
   "Portfolio / Semantic/Mode 1": {
