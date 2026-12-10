@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+build
+storybook-static
+package-lock.json
+public
+.husky/_
+next-env.d.ts
