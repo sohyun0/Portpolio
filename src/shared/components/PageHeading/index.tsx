@@ -3,5 +3,9 @@ interface PageHeadingProps {
 }
 
 export default function PageHeading({ title }: PageHeadingProps) {
-  return <h1 className="text-3xl font-bold tracking-tight">{title}</h1>;
+  return (
+    <h1 className="text-3xl font-bold tracking-tight text-text-primary">
+      {title}
+    </h1>
+  );
 }

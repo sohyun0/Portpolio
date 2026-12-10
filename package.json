@@ -13,7 +13,9 @@
     "format:check": "prettier --check .",
     "prepare": "node scripts/install-hooks.mjs",
     "storybook": "storybook dev -p 6006",
-    "build-storybook": "storybook build"
+    "build-storybook": "storybook build",
+    "tokens:build": "node scripts/build-tokens.mjs",
+    "tokens:check": "node scripts/build-tokens.mjs --check"
   },
   "engines": {
     "node": "24.x"

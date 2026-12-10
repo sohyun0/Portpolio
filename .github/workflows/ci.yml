@@ -64,6 +64,9 @@ jobs:
           fi
 
           if [ "$BASE_BRANCH" = "develop" ]; then
+            if [ "$HEAD_BRANCH" = "design" ]; then
+              exit 0
+            fi
             if [[ ! "$HEAD_BRANCH" =~ ^(feature|feat|fix|ui|docs|style|refactor|perf|test|chore|build|ci|asset|deploy|revert)/#[0-9]+-[a-z0-9]+(-[a-z0-9]+)*$ ]]; then
               echo "develop으로 향하는 PR은 허용된 작업 브랜치 이름을 사용해야 합니다."
               echo "예: feat/#12-note-editor 또는 fix/#15-empty-note-crash"
@@ -111,6 +114,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run format:check
+      - run: npm run tokens:check
 
   test:
     name: 테스트

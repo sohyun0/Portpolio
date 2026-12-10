@@ -16,12 +16,30 @@
 | ----------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Repository (owner/repo) | `sohyun0/Portpolio`                                                                                                                               |
 | Branch                  | `design` · 최초 `main` 커밋에서 파생한다.                                                                                                         |
-| Token storage location  | 초기 제안은 화면에 입력한 `tokens/design-token.json` 단일 파일이다.                                                                               |
+| Token storage location  | `tokens/design-token.json` 단일 파일.                                                                                                             |
 | Personal Access Token   | Fine-grained PAT를 사용할 때 `Portpolio`만 선택한다. 읽기에는 `Contents: Read`를, 플러그인에서 푸시할 때는 `Contents: Read and write`를 사용한다. |
 | Base URL                | GitHub.com이므로 비워 둔다.                                                                                                                       |
 
-2026-12-11 확인 결과, GitHub의 기본 브랜치 설정은 `main`이지만 원격 브랜치 목록이 비어 있고 `main` 커밋 조회는 `Git Repository is empty`를 반환했다. `List branches` 오류를 조사할 때는 `Repository` 값부터 확인하고, 원격 첫 커밋과 대상 브랜치의 존재 여부를 대조한다. 토큰의 쓰기 권한은 실제 푸시에서 확인한다. 대상 파일에 기존 데이터가 있으면 초기 동기화 화면에서 차이를 확인한 뒤 동기화 방향을 결정한다. [Tokens Studio GitHub 연결 공식 가이드](https://docs.tokens.studio/token-storage/remote/sync-git-github) · [GitHub 브랜치 기준](https://docs.github.com/en/pull-requests/reference/branches)
+`List branches` 오류는 `Repository` 값과 원격 `design` 존재 여부부터 확인한다. 동기화 대상에 토큰이 있으면 변경 목록을 보고 방향을 결정한다. [Tokens Studio GitHub 연결 공식 가이드](https://docs.tokens.studio/token-storage/remote/sync-git-github)
 
 ## 코드에 연결하는 방식
 
-GitHub JSON을 버전 관리할 원본으로 삼고, 실제 값과 모드 구조를 확인한 뒤 웹용 CSS로 변환한다. 앱과 Storybook이 같은 CSS를 가져다 쓰도록 한다. 컬러는 CSS 변수로, 텍스트 스타일은 관련 속성을 묶어, 그림자는 CSS `box-shadow`로 사용한다. 변환 도구와 Tailwind 연결 방식은 실제 JSON을 확보한 뒤 결정한다. [Tokens Studio 토큰 변환 문서](https://docs.tokens.studio/transform-tokens/style-dictionary)
+Figma 내보내기의 `Global`, `Portfolio / Primitives/Mode 1`, `Portfolio / Semantic/Mode 1`을 하나의 Tokens Studio JSON에 보존한다. `Primitives`는 직접 지정한 값, `Semantic`은 목적별 참조다. 두 세트 모두 현재 `Mode 1`을 사용한다. 추가 모드가 들어오면 웹의 테마 적용 규칙을 먼저 결정하고 변환을 확장한다.
+
+`npm run tokens:build`는 그룹 경로를 CSS 이름으로 바꾸고 토큰 참조를 확인해 `src/shared/styles/design-tokens.css`를 생성한다. `npm run tokens:check`는 원본과 생성 파일의 일치 여부를 검사한다. 생성 파일은 직접 수정하지 않는다. 앱과 Storybook은 같은 전역 CSS에서 가져온다.
+
+| 값 종류       | 사용 예                                                                                                   |
+| ------------- | --------------------------------------------------------------------------------------------------------- |
+| 컬러          | `text-text-primary`, `bg-surface-canvas`, `border-border-strong`                                          |
+| 텍스트 스타일 | `type-heading-xl`, `type-body-m`. `--type-paragraph-spacing`은 여러 문단의 간격을 줄 요소에서 쓸 수 있다. |
+| 그림자        | `shadow-soft`, `shadow-mock-up-default`                                                                   |
+
+예를 들어 `primary.default`는 `primary-blue.500`을 참조하고, CSS에서도 `--color-primary-default: var(--portfolio-primary-blue-500)`으로 관계를 보존한다. Tailwind에서 `bg-primary-default`로 쓴다. `border.default`와 `border.strong`의 Figma Web 코드 이름이 같아 CSS 이름은 토큰 경로에서 각각 생성한다. 글꼴 토큰에는 이름과 굵기가 들어 있다. 실제 폰트 로딩은 폰트 파일 또는 웹폰트를 연결하는 작업에서 설정한다.
+
+## 깃허브 액션
+
+1. 최초 설정은 변환 코드와 워크플로가 들어 있는 변경을 `develop`에 반영하고, 같은 변경을 `design`에도 반영한다. `design`에 워크플로가 있어야 해당 브랜치의 토큰 푸시를 감지한다.
+2. Figma에서 Variables나 Styles를 고쳤으면 Tokens Studio에서 해당 항목을 다시 가져온다. Tokens Studio에서 토큰을 고쳤다면 가져오기는 생략한다. 그다음 플러그인에서 변경 내용을 확인하고 `design`에 푸시한다. 커밋 메시지는 `chore: #0 포트폴리오 디자인 토큰의 변경 사항을 반영함` 형식을 따른다. [Tokens Studio 푸시 안내](https://docs.tokens.studio/token-storage/remote-push-pull-changes)
+3. GitHub Actions가 토큰을 검증하고, 생성 CSS가 바뀌면 `design`에 갱신 커밋을 만든다. `develop`에 반영할 토큰 변경이 있으면 기존 PR을 사용하거나 PR을 생성한다. `develop`에 병합한 빌드에서 앱과 Storybook에 반영되며 프로덕션은 기존 `develop` → `main` 릴리스 흐름을 따른다.
+
+자동 PR을 쓰려면 GitHub 저장소의 **Settings → Actions → General → Allow GitHub Actions to create and approve pull requests**가 활성화되어 있어야 한다. 워크플로가 만든 PR의 기존 CI 실행에 GitHub가 승인을 표시하면 PR에서 승인한다. 워크플로는 PR을 승인하거나 병합하지 않는다. [GitHub Actions 권한 설정](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository) · [GITHUB_TOKEN 이벤트 동작](https://docs.github.com/en/actions/concepts/security/github_token)

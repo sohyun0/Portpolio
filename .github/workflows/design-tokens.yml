@@ -1,0 +1,57 @@
+name: 디자인 토큰 동기화
+
+on:
+  push:
+    branches: [design]
+    paths: [tokens/design-token.json]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: design-tokens
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    if: github.ref == 'refs/heads/design'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: design
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+      - name: CSS 생성과 검증
+        run: |
+          npm run tokens:build
+          npm run tokens:check
+      - name: 생성한 CSS를 design에 반영
+        run: |
+          git add -- src/shared/styles/design-tokens.css
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'chore: #0 Figma 토큰 변경으로 포트폴리오 CSS를 갱신함'
+          git push origin HEAD:refs/heads/design
+      - name: develop 대상 PR 만들기
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if git diff --quiet origin/develop...HEAD -- tokens/design-token.json src/shared/styles/design-tokens.css; then
+            exit 0
+          fi
+          open_prs=$(gh pr list --base develop --head design --state open --json number --jq length)
+          if [ "$open_prs" = 0 ]; then
+            gh pr create --base develop --head design \
+              --title 'chore: #0 디자인 토큰 변경을 포트폴리오에 반영함' \
+              --body 'Tokens Studio에서 받은 JSON과 변환한 Tailwind CSS를 갱신합니다. 변환 검증은 디자인 토큰 동기화 워크플로에서 실행했습니다.'
+          fi
