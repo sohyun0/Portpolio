@@ -44,6 +44,7 @@
   --portfolio-negative-red-800: #5d2120;
   --portfolio-negative-red-900: #451918;
   --portfolio-negative-red-accent: #f04438;
+  --portfolio-sync-test: #ff0000;
 }
 
 @theme static {
