@@ -1,0 +1,1733 @@
+{
+  "Global": {},
+  "Portfolio / Primitives/Mode 1": {
+    "primary-blue": {
+      "50": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--primary-blue-50)"
+          }
+        },
+        "$type": "color",
+        "$value": "#eef2ff"
+      },
+      "100": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--primary-blue-100)"
+          }
+        },
+        "$type": "color",
+        "$value": "#dfe7ff"
+      },
+      "200": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--primary-blue-200)"
+          }
+        },
+        "$type": "color",
+        "$value": "#b9c7fc"
+      },
+      "300": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--primary-blue-300)"
+          }
+        },
+        "$type": "color",
+        "$value": "#8299f7"
+      },
+      "400": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--primary-blue-400)"
+          }
+        },
+        "$type": "color",
+        "$value": "#4d6af1"
+      },
+      "500": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--primary-blue-500)"
+          }
+        },
+        "$type": "color",
+        "$value": "#173ee8"
+      },
+      "600": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--primary-blue-600)"
+          }
+        },
+        "$type": "color",
+        "$value": "#1434cb"
+      },
+      "700": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--primary-blue-700)"
+          }
+        },
+        "$type": "color",
+        "$value": "#142dad"
+      },
+      "800": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--primary-blue-800)"
+          }
+        },
+        "$type": "color",
+        "$value": "#16298b"
+      },
+      "900": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--primary-blue-900)"
+          }
+        },
+        "$type": "color",
+        "$value": "#182569"
+      }
+    },
+    "gray": {
+      "50": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--gray-50)"
+          }
+        },
+        "$type": "color",
+        "$value": "#f6f6f4"
+      },
+      "100": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--gray-100)"
+          }
+        },
+        "$type": "color",
+        "$value": "#f0f2f5"
+      },
+      "200": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--gray-200)"
+          }
+        },
+        "$type": "color",
+        "$value": "#dde1e6"
+      },
+      "300": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--gray-300)"
+          }
+        },
+        "$type": "color",
+        "$value": "#c6cdd3"
+      },
+      "400": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--gray-400)"
+          }
+        },
+        "$type": "color",
+        "$value": "#9aa5ad"
+      },
+      "500": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--gray-500)"
+          }
+        },
+        "$type": "color",
+        "$value": "#76838c"
+      },
+      "600": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--gray-600)"
+          }
+        },
+        "$type": "color",
+        "$value": "#525e5e"
+      },
+      "700": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--gray-700)"
+          }
+        },
+        "$type": "color",
+        "$value": "#3b4648"
+      },
+      "800": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--gray-800)"
+          }
+        },
+        "$type": "color",
+        "$value": "#263131"
+      },
+      "900": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--gray-900)"
+          }
+        },
+        "$type": "color",
+        "$value": "#171e1e"
+      }
+    },
+    "secondary-neon": {
+      "50": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--secondary-neon-50)"
+          }
+        },
+        "$type": "color",
+        "$value": "#fafeef"
+      },
+      "100": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--secondary-neon-100)"
+          }
+        },
+        "$type": "color",
+        "$value": "#f4fcdc"
+      },
+      "200": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--secondary-neon-200)"
+          }
+        },
+        "$type": "color",
+        "$value": "#eafabb"
+      },
+      "300": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--secondary-neon-300)"
+          }
+        },
+        "$type": "color",
+        "$value": "#dff795"
+      },
+      "400": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--secondary-neon-400)"
+          }
+        },
+        "$type": "color",
+        "$value": "#d6f478"
+      },
+      "500": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--secondary-neon-500)"
+          }
+        },
+        "$type": "color",
+        "$value": "#cdf259"
+      },
+      "600": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--secondary-neon-600)"
+          }
+        },
+        "$type": "color",
+        "$value": "#b8ed15"
+      },
+      "700": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--secondary-neon-700)"
+          }
+        },
+        "$type": "color",
+        "$value": "#9fcd14"
+      },
+      "800": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--secondary-neon-800)"
+          }
+        },
+        "$type": "color",
+        "$value": "#87af10"
+      },
+      "900": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--secondary-neon-900)"
+          }
+        },
+        "$type": "color",
+        "$value": "#71920c"
+      }
+    },
+    "base": {
+      "white": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--base-white)"
+          }
+        },
+        "$type": "color",
+        "$value": "#ffffff"
+      }
+    },
+    "background": {
+      "neutral-canvas": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.hiddenFromPublishing": true,
+          "com.figma.codeSyntax": {
+            "Web": "var(--proposal-neutral-canvas)"
+          }
+        },
+        "$type": "color",
+        "$value": "#f8f9fb",
+        "$description": "메인페이지 색상 검토안 전용. #F8F9FB의 밝고 옅은 중립 배경 후보. 기존 gray/50과 surface/canvas 값은 변경하지 않음. 채택 시 정식 시멘틱 연결을 검토."
+      }
+    },
+    "negative-red": {
+      "50": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--negative-red-50)"
+          }
+        },
+        "$type": "color",
+        "$value": "#fff1ef",
+        "$description": "변경 전과 문제 영역의 옅은 배경색."
+      },
+      "100": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--negative-red-100)"
+          }
+        },
+        "$type": "color",
+        "$value": "#fbe0db",
+        "$description": "Before 배지와 옅은 면 강조."
+      },
+      "200": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--negative-red-200)"
+          }
+        },
+        "$type": "color",
+        "$value": "#f3bfb7",
+        "$description": "Before 카드의 옅은 테두리와 구분선."
+      },
+      "300": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--negative-red-300)"
+          }
+        },
+        "$type": "color",
+        "$value": "#e59489",
+        "$description": "Before 영역의 중간 강조 테두리."
+      },
+      "400": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--negative-red-400)"
+          }
+        },
+        "$type": "color",
+        "$value": "#cb665c",
+        "$description": "Before 화면의 포인트 라인과 이미지 주석 테두리."
+      },
+      "500": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--negative-red-500)"
+          }
+        },
+        "$type": "color",
+        "$value": "#ac3c39",
+        "$description": "변경 전과 문제 영역을 강조하는 붉은색."
+      },
+      "600": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--negative-red-600)"
+          }
+        },
+        "$type": "color",
+        "$value": "#91312f",
+        "$description": "Before 라벨과 아이콘의 진한 강조색."
+      },
+      "700": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--negative-red-700)"
+          }
+        },
+        "$type": "color",
+        "$value": "#762826",
+        "$description": "밝은 배경 위의 짙은 강조 문구."
+      },
+      "800": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--negative-red-800)"
+          }
+        },
+        "$type": "color",
+        "$value": "#5d2120",
+        "$description": "강한 대비가 필요한 짙은 강조색."
+      },
+      "900": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--negative-red-900)"
+          }
+        },
+        "$type": "color",
+        "$value": "#451918",
+        "$description": "네거티브 팔레트의 가장 어두운 색."
+      },
+      "accent": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--negative-red-accent)"
+          }
+        },
+        "$type": "color",
+        "$value": "#f04438",
+        "$description": "스크린샷 주석과 Before 포인트 라인에 쓰는 선명한 코랄 레드."
+      }
+    },
+    "Shadow": {
+      "soft": {
+        "$type": "boxShadow",
+        "$value": {
+          "color": "#c6cdd340",
+          "type": "dropShadow",
+          "x": 0,
+          "y": 2,
+          "blur": 4,
+          "spread": 0
+        }
+      },
+      "default": {
+        "$type": "boxShadow",
+        "$value": {
+          "color": "#171e1e40",
+          "type": "dropShadow",
+          "x": 0,
+          "y": 2,
+          "blur": 4,
+          "spread": 0
+        }
+      },
+      "soft-center": {
+        "$type": "boxShadow",
+        "$value": {
+          "color": "#c6cdd340",
+          "type": "dropShadow",
+          "x": 0,
+          "y": 0,
+          "blur": 4,
+          "spread": 0
+        }
+      },
+      "center": {
+        "$type": "boxShadow",
+        "$value": {
+          "color": "#171e1e40",
+          "type": "dropShadow",
+          "x": 0,
+          "y": 0,
+          "blur": 4,
+          "spread": 0
+        }
+      },
+      "mock-up": {
+        "soft": {
+          "$type": "boxShadow",
+          "$value": {
+            "color": "#c6cdd340",
+            "type": "dropShadow",
+            "x": 0,
+            "y": 20,
+            "blur": 40,
+            "spread": 0
+          }
+        },
+        "default": {
+          "$type": "boxShadow",
+          "$value": {
+            "color": "#171e1e40",
+            "type": "dropShadow",
+            "x": 0,
+            "y": 20,
+            "blur": 40,
+            "spread": 0
+          }
+        }
+      }
+    },
+    "fontFamilies": {
+      "outfit": {
+        "$type": "fontFamilies",
+        "$value": "Outfit"
+      },
+      "suit-variable": {
+        "$type": "fontFamilies",
+        "$value": "SUIT Variable"
+      },
+      "ibm-plex-mono": {
+        "$type": "fontFamilies",
+        "$value": "IBM Plex Mono"
+      }
+    },
+    "lineHeights": {
+      "0": {
+        "$type": "lineHeights",
+        "$value": 144
+      },
+      "1": {
+        "$type": "lineHeights",
+        "$value": 88
+      },
+      "2": {
+        "$type": "lineHeights",
+        "$value": 28
+      },
+      "3": {
+        "$type": "lineHeights",
+        "$value": 80
+      },
+      "4": {
+        "$type": "lineHeights",
+        "$value": 64
+      },
+      "5": {
+        "$type": "lineHeights",
+        "$value": 54
+      },
+      "6": {
+        "$type": "lineHeights",
+        "$value": 44
+      },
+      "7": {
+        "$type": "lineHeights",
+        "$value": 40
+      },
+      "8": {
+        "$type": "lineHeights",
+        "$value": 28
+      },
+      "9": {
+        "$type": "lineHeights",
+        "$value": 40
+      },
+      "10": {
+        "$type": "lineHeights",
+        "$value": 28
+      },
+      "11": {
+        "$type": "lineHeights",
+        "$value": 28
+      },
+      "12": {
+        "$type": "lineHeights",
+        "$value": 26
+      },
+      "13": {
+        "$type": "lineHeights",
+        "$value": 24
+      },
+      "14": {
+        "$type": "lineHeights",
+        "$value": 24
+      },
+      "15": {
+        "$type": "lineHeights",
+        "$value": 20
+      },
+      "16": {
+        "$type": "lineHeights",
+        "$value": 32
+      },
+      "17": {
+        "$type": "lineHeights",
+        "$value": 24
+      },
+      "18": {
+        "$type": "lineHeights",
+        "$value": 24
+      },
+      "19": {
+        "$type": "lineHeights",
+        "$value": 22
+      },
+      "20": {
+        "$type": "lineHeights",
+        "$value": 20
+      },
+      "21": {
+        "$type": "lineHeights",
+        "$value": 20
+      },
+      "22": {
+        "$type": "lineHeights",
+        "$value": 18
+      },
+      "23": {
+        "$type": "lineHeights",
+        "$value": 18
+      },
+      "24": {
+        "$type": "lineHeights",
+        "$value": 24
+      }
+    },
+    "fontWeights": {
+      "outfit-0": {
+        "$type": "fontWeights",
+        "$value": "Black"
+      },
+      "outfit-1": {
+        "$type": "fontWeights",
+        "$value": "SemiBold"
+      },
+      "outfit-2": {
+        "$type": "fontWeights",
+        "$value": "ExtraBold"
+      },
+      "suit-variable-3": {
+        "$type": "fontWeights",
+        "$value": "Heavy"
+      },
+      "suit-variable-4": {
+        "$type": "fontWeights",
+        "$value": "ExtraBold"
+      },
+      "suit-variable-5": {
+        "$type": "fontWeights",
+        "$value": "Bold"
+      },
+      "suit-variable-6": {
+        "$type": "fontWeights",
+        "$value": "Medium"
+      },
+      "outfit-7": {
+        "$type": "fontWeights",
+        "$value": "Regular"
+      },
+      "ibm-plex-mono-8": {
+        "$type": "fontWeights",
+        "$value": "Medium"
+      },
+      "outfit-9": {
+        "$type": "fontWeights",
+        "$value": "Bold"
+      }
+    },
+    "fontSize": {
+      "0": {
+        "$type": "fontSizes",
+        "$value": 12
+      },
+      "1": {
+        "$type": "fontSizes",
+        "$value": 14
+      },
+      "2": {
+        "$type": "fontSizes",
+        "$value": 16
+      },
+      "3": {
+        "$type": "fontSizes",
+        "$value": 18
+      },
+      "4": {
+        "$type": "fontSizes",
+        "$value": 20
+      },
+      "5": {
+        "$type": "fontSizes",
+        "$value": 28
+      },
+      "6": {
+        "$type": "fontSizes",
+        "$value": 32
+      },
+      "7": {
+        "$type": "fontSizes",
+        "$value": 40
+      },
+      "8": {
+        "$type": "fontSizes",
+        "$value": 48
+      },
+      "9": {
+        "$type": "fontSizes",
+        "$value": 64
+      },
+      "10": {
+        "$type": "fontSizes",
+        "$value": 72
+      },
+      "11": {
+        "$type": "fontSizes",
+        "$value": 160
+      }
+    },
+    "letterSpacing": {
+      "0": {
+        "$type": "letterSpacing",
+        "$value": -9.6
+      },
+      "1": {
+        "$type": "letterSpacing",
+        "$value": -3.76
+      },
+      "2": {
+        "$type": "letterSpacing",
+        "$value": "0%"
+      },
+      "3": {
+        "$type": "letterSpacing",
+        "$value": -2.5
+      },
+      "4": {
+        "$type": "letterSpacing",
+        "$value": -1
+      },
+      "5": {
+        "$type": "letterSpacing",
+        "$value": -2
+      },
+      "6": {
+        "$type": "letterSpacing",
+        "$value": -1.28
+      },
+      "7": {
+        "$type": "letterSpacing",
+        "$value": -1.12
+      },
+      "8": {
+        "$type": "letterSpacing",
+        "$value": 0
+      },
+      "9": {
+        "$type": "letterSpacing",
+        "$value": -0.18
+      },
+      "10": {
+        "$type": "letterSpacing",
+        "$value": 1.2
+      }
+    },
+    "paragraphSpacing": {
+      "0": {
+        "$type": "paragraphSpacing",
+        "$value": 0
+      }
+    },
+    "Display": {
+      "XL": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.outfit}",
+          "fontWeight": "{fontWeights.outfit-0}",
+          "lineHeight": "{lineHeights.0}",
+          "fontSize": "{fontSize.11}",
+          "letterSpacing": "{letterSpacing.0}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 가장 큰 시각적 강조. 히어로·캠페인·대형 영문 슬로건 등. 규격 160/144px · 900 · 자간 -9.6px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "L": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.outfit}",
+          "fontWeight": "{fontWeights.outfit-1}",
+          "lineHeight": "{lineHeights.1}",
+          "fontSize": "{fontSize.10}",
+          "letterSpacing": "{letterSpacing.1}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 큰 영문 표제·섹션 전환·숫자 강조 등. 페이지 이름에 종속되지 않음. 규격 72/88px · 600 · 자간 -5.76px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "Brand": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.outfit}",
+          "fontWeight": "{fontWeights.outfit-2}",
+          "lineHeight": "{lineHeights.2}",
+          "fontSize": "{fontSize.4}",
+          "letterSpacing": "{letterSpacing.2}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        }
+      }
+    },
+    "Heading": {
+      "XL": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-3}",
+          "lineHeight": "{lineHeights.3}",
+          "fontSize": "{fontSize.9}",
+          "letterSpacing": "{letterSpacing.3}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 가장 큰 한글·혼합 언어 제목. 이름, 페이지 제목, 강조 메시지 등. 규격 64/80px · 700 · 자간 0px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "L": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-3}",
+          "lineHeight": "{lineHeights.4}",
+          "fontSize": "{fontSize.8}",
+          "letterSpacing": "{letterSpacing.4}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 큰 제목 공통. 프로젝트명·클로징·페이지 제목·핵심 메시지에 함께 사용. 규격 48/64px · 700 · 자간 -3px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "M": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-4}",
+          "lineHeight": "{lineHeights.5}",
+          "fontSize": "{fontSize.7}",
+          "letterSpacing": "{letterSpacing.5}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 큰 제목 공통. 프로젝트명·클로징·페이지 제목·핵심 메시지에 함께 사용. 규격 48/64px · 700 · 자간 -3px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "S": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-4}",
+          "lineHeight": "{lineHeights.6}",
+          "fontSize": "{fontSize.6}",
+          "letterSpacing": "{letterSpacing.6}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 중간 크기 제목. 소개 문장·콘텐츠 구획·사례 소제목 등. 규격 32/44px · 700 · 자간 -1.28px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "XS": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-4}",
+          "lineHeight": "{lineHeights.7}",
+          "fontSize": "{fontSize.5}",
+          "letterSpacing": "{letterSpacing.7}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 큰 문장형 리드. 제목 아래 설명·도입 문장·짧은 강조 문구. 규격 28/40px · 400 · 자간 -1.12px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "XXS": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-4}",
+          "lineHeight": "{lineHeights.2}",
+          "fontSize": "{fontSize.4}",
+          "letterSpacing": "{letterSpacing.8}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 영문 20px 강조 변형. 짧은 이름·로고 텍스트·카운터 등. 이미 연결된 값 유지. 규격 20/28px · 800 · 자간 0px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      }
+    },
+    "Subheading": {
+      "XL": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-5}",
+          "lineHeight": "{lineHeights.7}",
+          "fontSize": "{fontSize.5}",
+          "letterSpacing": "{letterSpacing.7}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 큰 문장형 리드. 제목 아래 설명·도입 문장·짧은 강조 문구. 규격 28/40px · 400 · 자간 -1.12px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "L": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-5}",
+          "lineHeight": "{lineHeights.2}",
+          "fontSize": "{fontSize.4}",
+          "letterSpacing": "{letterSpacing.8}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 영문 20px 강조 변형. 짧은 이름·로고 텍스트·카운터 등. 이미 연결된 값 유지. 규격 20/28px · 800 · 자간 0px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "L-EN": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.outfit}",
+          "fontWeight": "{fontWeights.outfit-2}",
+          "lineHeight": "{lineHeights.2}",
+          "fontSize": "{fontSize.4}",
+          "letterSpacing": "{letterSpacing.8}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 영문 20px 강조 변형. 짧은 이름·로고 텍스트·카운터 등. 이미 연결된 값 유지. 규격 20/28px · 800 · 자간 0px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "M": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-5}",
+          "lineHeight": "{lineHeights.12}",
+          "fontSize": "{fontSize.3}",
+          "letterSpacing": "{letterSpacing.9}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 작은 제목. 카드명·직무 소개·목록 항목·작은 구획 제목 등. 규격 18/26px · 700 · 자간 -0.18px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "S": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-5}",
+          "lineHeight": "{lineHeights.13}",
+          "fontSize": "{fontSize.2}",
+          "letterSpacing": "{letterSpacing.8}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 16px UI 강조 공통. 버튼·필터·카드 라벨·짧은 내비게이션 등에 함께 사용. 규격 16/24px · 600 · 자간 0px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "S-EN": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.outfit}",
+          "fontWeight": "{fontWeights.outfit-1}",
+          "lineHeight": "{lineHeights.13}",
+          "fontSize": "{fontSize.2}",
+          "letterSpacing": "{letterSpacing.8}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 16px UI 강조 공통. 버튼·필터·카드 라벨·짧은 내비게이션 등에 함께 사용. 규격 16/24px · 600 · 자간 0px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "XS": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-4}",
+          "lineHeight": "{lineHeights.15}",
+          "fontSize": "{fontSize.1}",
+          "letterSpacing": "{letterSpacing.8}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 14px UI 강조 공통. 메뉴·분야·짧은 라벨 등. 혼합 언어도 SUIT로 통일. 규격 14/20px · 600 · 자간 0px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      }
+    },
+    "Body": {
+      "L": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-6}",
+          "lineHeight": "{lineHeights.16}",
+          "fontSize": "{fontSize.4}",
+          "letterSpacing": "{letterSpacing.8}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 큰 본문. 소개·프로젝트 개요·중요한 설명 등. 규격 20/32px · 400 · 자간 0px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "M": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-6}",
+          "lineHeight": "{lineHeights.13}",
+          "fontSize": "{fontSize.2}",
+          "letterSpacing": "{letterSpacing.8}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 기본 본문. 설명·요약·안내·연락처 등. 규격 16/26px · 400 · 자간 0px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "M-EN": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.outfit}",
+          "fontWeight": "{fontWeights.outfit-7}",
+          "lineHeight": "{lineHeights.13}",
+          "fontSize": "{fontSize.2}",
+          "letterSpacing": "{letterSpacing.8}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 기본 본문. 설명·요약·안내·연락처 등. 규격 16/26px · 400 · 자간 0px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "S": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-6}",
+          "lineHeight": "{lineHeights.19}",
+          "fontSize": "{fontSize.1}",
+          "letterSpacing": "{letterSpacing.8}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 작은 본문. 기술 목록·카드 설명·검색 문구·부가 안내 등. 규격 14/22px · 400 · 자간 0px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "code": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.ibm-plex-mono}",
+          "fontWeight": "{fontWeights.ibm-plex-mono-8}",
+          "lineHeight": "{lineHeights.15}",
+          "fontSize": "{fontSize.1}",
+          "letterSpacing": "{letterSpacing.8}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 작은 본문. 기술 목록·카드 설명·검색 문구·부가 안내 등. 규격 14/22px · 400 · 자간 0px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      }
+    },
+    "Caption": {
+      "M": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-6}",
+          "lineHeight": "{lineHeights.15}",
+          "fontSize": "{fontSize.1}",
+          "letterSpacing": "{letterSpacing.8}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 14px 보조 정보. 기간·분야·개수·출처·상태 등. 규격 14/20px · 500 · 자간 0px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "S": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-6}",
+          "lineHeight": "{lineHeights.22}",
+          "fontSize": "{fontSize.0}",
+          "letterSpacing": "{letterSpacing.8}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 12px 보조 정보. 배지·짧은 주석·상태 표시·영문 스트랩 등. 규격 12/18px · 500 · 자간 0px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "S-EN": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.outfit}",
+          "fontWeight": "{fontWeights.outfit-9}",
+          "lineHeight": "{lineHeights.22}",
+          "fontSize": "{fontSize.0}",
+          "letterSpacing": "{letterSpacing.10}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        },
+        "$description": "범용 크기 체계 · 작은 영문 강조 변형. 짧은 대문자·상단 보조 라벨·번호 등. 이미 연결된 값 유지. 규격 12/18px · 700 · 자간 1.2px. 실제 사용처는 예시이며 새 용도에 재사용 가능. 기존 화면에 새로 적용하지 않음."
+      },
+      "L": {
+        "$type": "typography",
+        "$value": {
+          "fontFamily": "{fontFamilies.suit-variable}",
+          "fontWeight": "{fontWeights.suit-variable-3}",
+          "lineHeight": "{lineHeights.13}",
+          "fontSize": "{fontSize.2}",
+          "letterSpacing": "{letterSpacing.8}",
+          "paragraphSpacing": "{paragraphSpacing.0}",
+          "paragraphIndent": "{paragraphIndent.0}",
+          "textCase": "{textCase.none}",
+          "textDecoration": "{textDecoration.none}"
+        }
+      }
+    },
+    "textCase": {
+      "none": {
+        "$type": "textCase",
+        "$value": "none"
+      }
+    },
+    "textDecoration": {
+      "none": {
+        "$type": "textDecoration",
+        "$value": "none"
+      }
+    },
+    "paragraphIndent": {
+      "0": {
+        "$type": "dimension",
+        "$value": "0px"
+      }
+    },
+    "sync": {
+      "test": {
+        "$type": "color",
+        "$value": "#ff0000"
+      }
+    }
+  },
+  "Portfolio / Semantic/Mode 1": {
+    "primary": {
+      "default": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-primary-default)"
+          }
+        },
+        "$type": "color",
+        "$value": "{primary-blue.500}"
+      },
+      "hover": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-primary-hover)"
+          }
+        },
+        "$type": "color",
+        "$value": "{primary-blue.600}"
+      },
+      "active": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-primary-active)"
+          }
+        },
+        "$type": "color",
+        "$value": "{primary-blue.700}"
+      },
+      "focus": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-primary-focus)"
+          }
+        },
+        "$type": "color",
+        "$value": "{primary-blue.700}"
+      }
+    },
+    "secondary": {
+      "default": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-secondary-default)"
+          }
+        },
+        "$type": "color",
+        "$value": "{secondary-neon.500}"
+      },
+      "hover": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-secondary-hover)"
+          }
+        },
+        "$type": "color",
+        "$value": "{secondary-neon.600}"
+      },
+      "active": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-secondary-active)"
+          }
+        },
+        "$type": "color",
+        "$value": "{secondary-neon.700}"
+      },
+      "focus": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-secondary-focus)"
+          }
+        },
+        "$type": "color",
+        "$value": "{secondary-neon.700}"
+      }
+    },
+    "text": {
+      "primary": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-text-primary)"
+          }
+        },
+        "$type": "color",
+        "$value": "{gray.900}"
+      },
+      "secondary": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-text-secondary)"
+          }
+        },
+        "$type": "color",
+        "$value": "{gray.600}"
+      },
+      "inverse": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "TEXT_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-text-inverse)"
+          }
+        },
+        "$type": "color",
+        "$value": "{base.white}"
+      }
+    },
+    "surface": {
+      "canvas": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-surface-canvas)"
+          }
+        },
+        "$type": "color",
+        "$value": "{gray.50}"
+      },
+      "default": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-surface-default)"
+          }
+        },
+        "$type": "color",
+        "$value": "{base.white}"
+      },
+      "neutral": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-surface-subtle)"
+          }
+        },
+        "$type": "color",
+        "$value": "{background.neutral-canvas}"
+      },
+      "primary-tint": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-surface-primary-tint)"
+          }
+        },
+        "$type": "color",
+        "$value": "{primary-blue.50}"
+      },
+      "negative-tint": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-surface-negative-tint)"
+          }
+        },
+        "$type": "color",
+        "$value": "{negative-red.50}",
+        "$description": "Before 카드, 배지와 문제 지점 콜아웃의 옅은 배경색."
+      }
+    },
+    "border": {
+      "default": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-border-default)"
+          }
+        },
+        "$type": "color",
+        "$value": "{gray.200}"
+      },
+      "strong": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-border-default)"
+          }
+        },
+        "$type": "color",
+        "$value": "{gray.300}"
+      },
+      "negative-accent": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-border-negative-accent)"
+          }
+        },
+        "$type": "color",
+        "$value": "{negative-red.accent}",
+        "$description": "Before 화면에서 버튼이나 문제 지점을 표시하는 주석 외곽선."
+      }
+    },
+    "effect": {
+      "shadow-soft": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "EFFECT_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-effect-shadow-soft)"
+          }
+        },
+        "$type": "color",
+        "$value": "rgba({gray.300}, 0.25)"
+      },
+      "shadow-default": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "EFFECT_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-effect-shadow-default)"
+          }
+        },
+        "$type": "color",
+        "$value": "rgba({gray.900}, 0.25)"
+      }
+    },
+    "negative": {
+      "default": {
+        "$extensions": {
+          "com.figma.scopes": [
+            "FRAME_FILL",
+            "SHAPE_FILL",
+            "TEXT_FILL",
+            "STROKE_COLOR"
+          ],
+          "com.figma.codeSyntax": {
+            "Web": "var(--color-negative-default)"
+          }
+        },
+        "$type": "color",
+        "$value": "{negative-red.500}",
+        "$description": "Before 라벨, 문제 지점의 문구와 강조선에 사용하는 색."
+      }
+    }
+  },
+  "$themes": [],
+  "$metadata": {
+    "tokenSetOrder": [
+      "Global",
+      "Portfolio / Primitives/Mode 1",
+      "Portfolio / Semantic/Mode 1"
+    ]
+  }
+}
