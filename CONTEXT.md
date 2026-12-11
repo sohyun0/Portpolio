@@ -8,3 +8,7 @@
 | 2차 · 화면 구현 | 디자인 토큰 준비 후 [Figwright로 대상 프레임을 확인](docs/agent/tooling.md#figwright-인계-절차)한다.                                                                      |
 | GitHub          | [sohyun0/Portpolio](https://github.com/sohyun0/Portpolio) · `main`은 초기 기준, `develop`은 개발 통합, `design`은 토큰 동기화에 사용한다.                                 |
 | 진행 상태       | 2026-12-11 · 토큰 변환·동기화 로컬 구현 검증 완료. GitHub `develop`·`design`에 적용할 초기 버전과 검증 절차를 기록했다. [검증 기록](docs/development/portfolio-tokens.md) |
+
+## 현재 작업 범위
+
+- 메인 컴포넌트 이슈 #7 진행. `Selected Work Image`는 디자인 변경 중이므로 에셋 추출을 보류한다. 변경 완료 후 다시 확인한다.

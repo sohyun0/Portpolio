@@ -1,0 +1,40 @@
+import Link from "next/link";
+
+import { Icon } from "@/shared/components/Icon";
+
+import styles from "./style.module.css";
+
+import type { ReactNode } from "react";
+
+type SelectedWorkCardProps = {
+  category: string;
+  title: string;
+  description: string;
+  href: string;
+  image?: ReactNode;
+  imagePosition?: "left" | "right";
+};
+export function SelectedWorkCard({
+  category,
+  title,
+  description,
+  href,
+  image,
+  imagePosition = "left",
+}: SelectedWorkCardProps) {
+  return (
+    <article className={`${styles.card} ${styles[imagePosition]}`}>
+      <div className={styles.image}>{image}</div>
+      <div className={styles.content}>
+        <p className={styles.category}>{category}</p>
+        <h3>
+          <Link href={href}>{title}</Link>
+        </h3>
+        <p className={styles.description}>{description}</p>
+        <span className={styles.action} aria-hidden="true">
+          구현 과정과 사례 보기 <Icon name="arrow-right" size="sm" />
+        </span>
+      </div>
+    </article>
+  );
+}
