@@ -12,6 +12,38 @@ body:
     validations:
       required: true
 
+  - type: markdown
+    attributes:
+      value: "---"
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: "📦 상세 작업 내역"
+      description: "구현하거나 확인할 구체적인 작업을 체크리스트로 작성해 주세요."
+      value: |
+        - [ ]
+    validations:
+      required: true
+
+  - type: markdown
+    attributes:
+      value: "---"
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: "✅ 완료 조건"
+      description: "작업을 완료했다고 판단할 수 있는 결과와 검증 기준을 작성해 주세요."
+      value: |
+        - [ ]
+    validations:
+      required: true
+
+  - type: markdown
+    attributes:
+      value: "---"
+
   - type: checkboxes
     id: checklist
     attributes:
@@ -22,6 +54,10 @@ body:
         - label: "반응형 / 모바일 화면 대응"
         - label: "상태별 UI 구현 (Default / Hover / Disabled / Loading / Empty / Error)"
         - label: "공용 컴포넌트인 경우 Storybook 스토리(`index.stories.tsx`) 작성"
+
+  - type: markdown
+    attributes:
+      value: "---"
 
   - type: textarea
     id: references

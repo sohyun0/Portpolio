@@ -12,6 +12,10 @@ body:
     validations:
       required: true
 
+  - type: markdown
+    attributes:
+      value: "---"
+
   - type: textarea
     id: context
     attributes:
@@ -24,6 +28,10 @@ body:
     validations:
       required: true
 
+  - type: markdown
+    attributes:
+      value: "---"
+
   - type: textarea
     id: expected
     attributes:
@@ -33,6 +41,10 @@ body:
         - [ ]
     validations:
       required: true
+
+  - type: markdown
+    attributes:
+      value: "---"
 
   - type: textarea
     id: notes

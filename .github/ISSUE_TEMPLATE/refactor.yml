@@ -11,6 +11,10 @@ body:
     validations:
       required: true
 
+  - type: markdown
+    attributes:
+      value: "---"
+
   - type: textarea
     id: changes
     attributes:
@@ -21,6 +25,10 @@ body:
         - **TO-BE (변경 후)**:
     validations:
       required: true
+
+  - type: markdown
+    attributes:
+      value: "---"
 
   - type: checkboxes
     id: checks
