@@ -1,0 +1,35 @@
+# PORTFOLIO-04 · 공통 컴포넌트
+
+**이슈** · [#5 공통 컴포넌트 구현](https://github.com/sohyun0/Portpolio/issues/5)  
+**시안** · Figma `2026 포트폴리오` / `포트폴리오 작업 공간` / `공통 컴포넌트` (`312:23748`)
+
+## 사용 흐름
+
+```mermaid
+flowchart TD
+  Read["공통 컴포넌트 선택"] --> State["문구·아이콘·상태 전달"]
+  State --> Render["공통 토큰으로 렌더링"]
+  Render --> Interaction{"사용자 조작"}
+  Interaction -->|필터| Select["선택 값 변경"]
+  Interaction -->|검색| Search["상위 폼에 제출"]
+  Interaction -->|버튼·링크| Action["전달된 동작 실행"]
+```
+
+## 시안과 구현 대응
+
+| Figma 항목                         | 구현                                                |
+| ---------------------------------- | --------------------------------------------------- |
+| Button / Button Text / Button Top  | `Button`, `IconButton`, `TextButton`, `TopButton`   |
+| Link / logo / icon                 | `ContactLink`, `Logo`, `Icon` 및 Figma의 GitHub SVG |
+| Filter / filter-group / Tab-filter | `Filter`, `FilterGroup`, `TabFilter`                |
+| search bar / Tab-search / counter  | `SearchBar`, `TabSearch`, `Counter`                 |
+| tag / badge / shadow               | `Tag`, `Badge`, 디자인 토큰 Storybook의 그림자      |
+
+검색 버튼은 상위 폼을 제출하며 실제 검색 로직은 사용하는 화면에서 전달한다. 상단 버튼의 스크롤 동작은 페이지 조합에서 전달하며 애니메이션은 페이지 구현 전 논의한다. 선택 필터는 현재 값과 변경 함수를 받아 화면에서 상태를 관리한다. 좁은 화면에서는 필터가 줄바꿈한다.
+
+## 확인과 남은 사항
+
+- 정적 Storybook에서 필터 선택 상태 전환과 연락처 링크·GitHub 아이콘 렌더링을 확인했다.
+- Storybook 상호작용 테스트에 묶음 필터 선택 전환을 추가했다.
+- `design` 브랜치에서 현재 토큰 JSON을 유지한 채 Outfit 생성기를 갱신하고 토큰 생성·검증을 통과했다 (`5f690c3`).
+- 전체 시안의 픽셀 단위 비교, 모든 화면 폭의 반응형·키보드 검수, 외부 폰트의 실사용 환경 다운로드는 추가 확인이 필요하다.

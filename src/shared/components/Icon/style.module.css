@@ -1,0 +1,6 @@
+.github {
+  display: inline-block;
+  flex: none;
+  background: currentColor;
+  mask: url("/assets/shared/icon-github.svg") center / contain no-repeat;
+}

@@ -1,4 +1,6 @@
 .filter {
+  max-width: 100%;
+  overflow-wrap: anywhere;
   border: 1px solid var(--portfolio-gray-200);
   border-radius: 24px;
   padding: 8px 20px;
