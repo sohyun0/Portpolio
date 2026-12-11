@@ -1,0 +1,20 @@
+.image {
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 24px;
+  background: var(--color-surface-default);
+}
+.image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.soft {
+  box-shadow: 0 20px 34px #c6cdd340;
+}
+.default {
+  box-shadow: 0 2px 3.4px #c6cdd340;
+}
+.outline {
+  border: 1px solid var(--color-border-default);
+}

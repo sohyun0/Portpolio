@@ -1,0 +1,40 @@
+.control {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 0 16px;
+}
+.counter {
+  color: var(--color-text-secondary);
+  font:
+    400 16px/24px var(--font-outfit, "Outfit"),
+    sans-serif;
+}
+.pages {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.pages button {
+  width: 15px;
+  height: 15px;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
+  background: var(--portfolio-gray-300);
+  cursor: pointer;
+}
+.pages button[aria-current] {
+  width: 36px;
+  background: var(--color-primary-default);
+}
+.pages button:focus-visible {
+  outline: 2px solid var(--color-primary-focus);
+  outline-offset: 3px;
+}
+.buttons {
+  display: flex;
+  gap: 24px;
+}

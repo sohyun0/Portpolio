@@ -11,4 +11,4 @@
 
 ## 현재 작업 범위
 
-- 메인 컴포넌트 이슈 #7 진행. `Selected Work`와 `Selected Work Image` 디자인이 확정되어 카드와 5종 메인 에셋을 반영한다.
+- 메인 컴포넌트 PR #18 병합. 서브페이지 컴포넌트 이슈 #8을 진행하며 상세 변형과 시각·접근성 검증을 [작업 기록](docs/development/subpage-components.md)에 관리한다.

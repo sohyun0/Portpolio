@@ -1,0 +1,10 @@
+.carousel {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-bottom: 16px;
+  overflow: hidden;
+  border-radius: 16px;
+  background: var(--color-surface-default);
+  box-shadow: 0 0 3.4px #171e1e40;
+}

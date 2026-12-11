@@ -1,0 +1,51 @@
+.step {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+}
+.block {
+  flex-direction: column;
+}
+.number {
+  flex: none;
+  color: var(--color-primary-default);
+  font-weight: 900;
+  line-height: 24px;
+}
+.circle {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--portfolio-primary-blue-50);
+}
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.content strong {
+  color: var(--color-text-primary);
+  line-height: 24px;
+}
+.point .content strong {
+  color: var(--color-primary-default);
+}
+.content p {
+  margin: 0;
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  line-height: 22px;
+  overflow-wrap: anywhere;
+}
+.block .content strong {
+  font-size: 20px;
+  line-height: 28px;
+}
+.block .content p {
+  font-size: 16px;
+  line-height: 24px;
+}

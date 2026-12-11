@@ -1,0 +1,55 @@
+.wrap {
+  max-width: 100%;
+  overflow-x: auto;
+}
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+  text-align: left;
+  background: var(--color-surface-default);
+}
+.srOnly {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+.table th,
+.table td {
+  padding: 12px 20px;
+  line-height: 24px;
+  vertical-align: top;
+  overflow-wrap: anywhere;
+}
+.table thead {
+  background: var(--portfolio-gray-100);
+}
+.table thead th {
+  font-weight: 500;
+}
+.table tbody th {
+  width: 150px;
+  font-weight: 700;
+}
+.table td {
+  color: var(--color-text-secondary);
+}
+.line th,
+.line td {
+  border-bottom: 1px solid var(--color-border-default);
+}
+.sm th,
+.sm td {
+  padding: 2px 6px;
+  font-size: 12px;
+  line-height: 18px;
+}
+@media (max-width: 575px) {
+  .table th,
+  .table td {
+    padding: 8px;
+  }
+}
