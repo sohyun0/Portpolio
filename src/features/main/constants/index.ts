@@ -4,14 +4,14 @@ export const archiveProjects = [
     category: "커뮤니티",
     badge: "팀 프로젝트",
     title: "RE:BOOT",
-    description: "팀 프로젝트 · 역할·상태별 모임 카드와 마이페이지 UI",
+    description: "역할·상태별 모임 카드와 마이페이지 UI",
     date: "2026.03 ~ 04",
   },
   {
     category: "커뮤니티",
     badge: "팀 프로젝트",
     title: "Plango",
-    description: "팀 프로젝트 · 조합형 입력 UI와 폼, Storybook",
+    description: "조합형 입력 UI와 폼, Storybook",
     date: "2025.11 ~ 12",
   },
   {
@@ -229,5 +229,43 @@ export const archiveProjects = [
     title: "GU 온라인 스토어",
     description: "온라인 스토어 퍼블리싱",
     date: "2020.03 ~ 05",
+  },
+] as const;
+
+export const selectedProjects = [
+  {
+    project: "design-system",
+    href: "/projects/design-system",
+    category: "디자인 시스템 · 2023.07–09",
+    title: "TCK Design System",
+    description: "여러 프로젝트에서 재사용한 관리자 UI와 사용 가이드 구현",
+  },
+  {
+    project: "classcloud",
+    href: "/projects/classcloud",
+    category: "교육 플랫폼 · 2024.07–2025.01",
+    title: "ClassCloud",
+    description: "수강생·강사·기업 반응형 UI 구현 및 주문 흐름 조율",
+  },
+  {
+    project: "etland",
+    href: "/projects/etland",
+    category: "업무 시스템 · 2022.09–11",
+    title: "전자랜드 SFA·CRM",
+    description: "태블릿 업무 화면과 개발용 공통 템플릿 구현",
+  },
+  {
+    project: "plango",
+    href: "/projects/plango",
+    category: "팀 프로젝트 · 2025.11–12",
+    title: "Plango",
+    description: "화면별 요구에 맞춰 조합하는 React 입력 UI와 폼 구현",
+  },
+  {
+    project: "reboot",
+    href: "/projects/reboot",
+    category: "팀 프로젝트 · 2026.03–04",
+    title: "RE:BOOT",
+    description: "역할과 모임 상태에 따라 달라지는 마이페이지 UI 구현",
   },
 ] as const;

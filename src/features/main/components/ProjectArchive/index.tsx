@@ -7,7 +7,7 @@ import { Icon } from "@/shared/components/Icon";
 import { TabFilter } from "@/shared/components/TabFilter";
 import { TabSearch } from "@/shared/components/TabSearch";
 
-import { archiveProjects } from "../../archive-projects";
+import { archiveProjects } from "../../constants";
 import { ArchiveCard } from "../ArchiveCard";
 import styles from "./style.module.css";
 
@@ -24,7 +24,7 @@ const categories = [
   "실무 프로젝트",
   "팀 프로젝트",
 ];
-const initialCount = 9;
+const initialCount = 16;
 
 export function ProjectArchive() {
   const [category, setCategory] = useState("전체");

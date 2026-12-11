@@ -3,54 +3,20 @@ import { ContactLink } from "@/shared/components/ContactLink";
 import { Container } from "@/shared/components/Container";
 import { Icon } from "@/shared/components/Icon";
 import { Footer } from "@/shared/layout/Footer";
-import { Header } from "@/shared/layout/Header";
 
-import { AboutItem } from "../AboutItem";
-import { HomeMotion } from "../HomeMotion";
-import { ProjectArchive } from "../ProjectArchive";
-import { SectionTitle } from "../SectionTitle";
-import { SelectedWorkCard } from "../SelectedWorkCard";
-import { SelectedWorkImage } from "../SelectedWorkImage";
+import { AboutItem } from "../components/AboutItem";
+import { HomeMotion } from "../components/HomeMotion";
+import { ProjectArchive } from "../components/ProjectArchive";
+import { SectionTitle } from "../components/SectionTitle";
+import { SelectedWorkCard } from "../components/SelectedWorkCard";
+import { SelectedWorkImage } from "../components/SelectedWorkImage";
+import { selectedProjects } from "../constants";
 import styles from "./style.module.css";
-
-const projects = [
-  {
-    project: "design-system",
-    category: "디자인 시스템 · 2023.07–09",
-    title: "TCK Design System",
-    description: "여러 프로젝트에서 재사용한 관리자 UI와 사용 가이드 구현",
-  },
-  {
-    project: "classcloud",
-    category: "교육 플랫폼 · 2024.07–2025.01",
-    title: "ClassCloud",
-    description: "수강생·강사·기업 반응형 UI 구현 및 주문 흐름 조율",
-  },
-  {
-    project: "etland",
-    category: "업무 시스템 · 2022.09–11",
-    title: "전자랜드 SFA·CRM",
-    description: "태블릿 업무 화면과 개발용 공통 템플릿 구현",
-  },
-  {
-    project: "plango",
-    category: "팀 프로젝트 · 2025.11–12",
-    title: "Plango",
-    description: "화면별 요구에 맞춰 조합하는 React 입력 UI와 폼 구현",
-  },
-  {
-    project: "reboot",
-    category: "팀 프로젝트 · 2026.03–04",
-    title: "RE:BOOT",
-    description: "역할과 모임 상태에 따라 달라지는 마이페이지 UI 구현",
-  },
-] as const;
 
 export function MainPage() {
   return (
     <div id="home-page" className={styles.page}>
       <HomeMotion />
-      <Header />
       <main>
         <section
           className={`${styles.hero} ${styles.snap}`}
@@ -106,7 +72,7 @@ export function MainPage() {
         </section>
         <section
           id="about"
-          className={`${styles.section} ${styles.snap}`}
+          className={`${styles.section} ${styles.aboutSection} ${styles.snap}`}
           aria-label="소개"
         >
           <Container as="div" className={styles.sectionInner}>
@@ -188,9 +154,10 @@ export function MainPage() {
               <SectionTitle title="Selected Work" description="대표 프로젝트" />
             </div>
             <div className={styles.projects}>
-              {projects.map((project, index) => (
+              {selectedProjects.map((project, index) => (
                 <div key={project.project} data-home-reveal>
                   <SelectedWorkCard
+                    href={project.href}
                     category={project.category}
                     title={project.title}
                     description={project.description}
@@ -206,7 +173,7 @@ export function MainPage() {
         </section>
         <section
           id="archive"
-          className={styles.section}
+          className={`${styles.section} ${styles.archiveSection}`}
           aria-label="프로젝트 아카이브"
         >
           <Container as="div" className={styles.archiveInner}>
@@ -220,7 +187,7 @@ export function MainPage() {
           </Container>
         </section>
       </main>
-      <Footer />
+      <Footer variant="main" />
       <a className={styles.top} href="#home-page" aria-label="페이지 맨 위로">
         TOP <Icon name="arrow-up" />
       </a>

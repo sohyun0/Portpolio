@@ -1,5 +1,7 @@
 import { Outfit } from "next/font/google";
 
+import { Header } from "@/shared/layout/Header";
+
 import "../shared/styles/globals.css";
 
 import type { ReactNode } from "react";
@@ -17,7 +19,10 @@ interface RootLayoutProps {
 export default function RootLayout({ children }: RootLayoutProps) {
   return (
     <html lang="ko" className={outfit.variable}>
-      <body>{children}</body>
+      <body>
+        <Header />
+        {children}
+      </body>
     </html>
   );
 }

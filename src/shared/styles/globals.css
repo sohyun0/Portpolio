@@ -5,3 +5,18 @@
 body {
   font-family: "SUIT Variable", sans-serif;
 }
+
+html {
+  scroll-behavior: smooth;
+}
+html.home-snap-active:has(#home-page) {
+  scroll-snap-type: y proximity;
+}
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  html.home-snap-active:has(#home-page) {
+    scroll-snap-type: none;
+  }
+}

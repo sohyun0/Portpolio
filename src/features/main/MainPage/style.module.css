@@ -1,6 +1,3 @@
-:global(html:has(#home-page)) {
-  scroll-snap-type: y proximity;
-}
 .page {
   color: var(--color-text-primary);
 }
@@ -151,14 +148,14 @@
   font: 700 1rem/1.4 var(--font-outfit, sans-serif);
   text-decoration: none;
 }
-:global(.home-reveal-pending) {
+.page :global(.home-reveal-pending) {
   opacity: 0;
   transform: translateY(1.25rem);
   transition:
     opacity 600ms ease,
     transform 600ms ease;
 }
-:global(.home-reveal-pending.home-revealed) {
+.page :global(.home-reveal-pending.home-revealed) {
   opacity: 1;
   transform: none;
 }
@@ -227,13 +224,20 @@
   }
 }
 @media (prefers-reduced-motion: reduce) {
-  :global(html:has(#home-page)) {
-    scroll-snap-type: none;
-    scroll-behavior: auto;
-  }
-  :global(.home-reveal-pending) {
+  .page :global(.home-reveal-pending) {
     opacity: 1;
     transform: none;
     transition: none;
   }
+}
+
+.hero {
+  background: var(--portfolio-secondary-neon-50);
+}
+.aboutSection {
+  background: var(--portfolio-base-white);
+  border-bottom: 0.0625rem solid var(--portfolio-gray-900);
+}
+.archiveSection {
+  background: var(--color-surface-neutral);
 }
