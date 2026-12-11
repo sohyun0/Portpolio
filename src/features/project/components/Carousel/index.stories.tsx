@@ -17,7 +17,7 @@ const meta = {
   },
   decorators: [
     (Story) => (
-      <div style={{ width: 354, maxWidth: "100%" }}>
+      <div style={{ width: "22.125rem", maxWidth: "100%" }}>
         <Story />
       </div>
     ),

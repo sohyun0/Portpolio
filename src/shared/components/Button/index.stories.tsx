@@ -52,7 +52,7 @@ export const LeftIcon: Story = {
 export const RightIcon: Story = { args: { icon: <ArrowRight /> } };
 export const Colors: Story = {
   render: () => (
-    <div style={{ display: "flex", gap: 12, flexWrap: "wrap" }}>
+    <div style={{ display: "flex", gap: "0.75rem", flexWrap: "wrap" }}>
       {(["primary", "neon", "black", "white", "gray"] as const).map((color) => (
         <Button key={color} color={color}>
           프로젝트 살펴보기

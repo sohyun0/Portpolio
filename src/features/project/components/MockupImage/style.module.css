@@ -1,7 +1,7 @@
 .image {
   min-width: 0;
   overflow: hidden;
-  border-radius: 24px;
+  border-radius: 1.5rem;
   background: var(--color-surface-default);
 }
 .image img {
@@ -10,11 +10,11 @@
   height: auto;
 }
 .soft {
-  box-shadow: 0 20px 34px #c6cdd340;
+  box-shadow: 0 1.25rem 2.125rem #c6cdd340;
 }
 .default {
-  box-shadow: 0 2px 3.4px #c6cdd340;
+  box-shadow: 0 0.125rem 0.2125rem #c6cdd340;
 }
 .outline {
-  border: 1px solid var(--color-border-default);
+  border: 0.0625rem solid var(--color-border-default);
 }

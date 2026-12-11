@@ -1,5 +1,6 @@
 import { Button } from "@/shared/components/Button";
 import { ContactLink } from "@/shared/components/ContactLink";
+import { Container } from "@/shared/components/Container";
 import { Icon } from "@/shared/components/Icon";
 import { Logo } from "@/shared/components/Logo";
 
@@ -16,7 +17,7 @@ type FooterProps =
 export function Footer(props: FooterProps) {
   return (
     <footer className={styles.footer} id="contact">
-      <div className={styles.container}>
+      <Container as="div" className={styles.container}>
         {props.variant === "content" ? (
           <div className={styles.intro}>
             <p className={styles.eyebrow}>다음 프로젝트</p>
@@ -68,7 +69,7 @@ export function Footer(props: FooterProps) {
             </ContactLink>
           </div>
         </div>
-      </div>
+      </Container>
     </footer>
   );
 }

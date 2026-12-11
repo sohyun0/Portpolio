@@ -1,8 +1,8 @@
 .frame {
   display: grid;
-  gap: 24px;
-  padding: 60px;
-  border-radius: 24px;
+  gap: 1.5rem;
+  padding: 3.75rem;
+  border-radius: 1.5rem;
   grid-template-columns: repeat(1, minmax(0, 1fr));
 }
 .background {
@@ -19,18 +19,18 @@
 .stacked > :first-child {
   grid-row: span 2;
 }
-@media (max-width: 768px) {
+@media (max-width: 48rem) {
   .frame {
-    padding: 24px;
-    gap: 16px;
+    padding: 1.5rem;
+    gap: 1rem;
   }
   .columns3 {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-@media (max-width: 575px) {
+@media (max-width: 35.9375rem) {
   .frame {
-    padding: 16px;
+    padding: 1rem;
   }
   .columns2,
   .columns3,

@@ -4,7 +4,9 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 const meta = {
   title: "Subpage/MockupImage",
   component: MockupImage,
-  args: { children: <div style={{ height: 200, background: "#eef2ff" }} /> },
+  args: {
+    children: <div style={{ height: "12.5rem", background: "#eef2ff" }} />,
+  },
 } satisfies Meta<typeof MockupImage>;
 export default meta;
 type Story = StoryObj<typeof meta>;

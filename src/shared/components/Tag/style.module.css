@@ -1,27 +1,27 @@
 .tag {
   display: inline-flex;
   align-items: center;
-  padding: 6px 12px;
+  padding: 0.375rem 0.75rem;
   color: var(--color-text-primary);
 }
 .round,
 .round-square {
   background: var(--portfolio-base-white);
-  outline: 1px solid var(--portfolio-gray-200);
+  outline: 0.0625rem solid var(--portfolio-gray-200);
   font:
-    500 14px/20px "SUIT Variable",
+    500 0.875rem/1.25rem "SUIT Variable",
     sans-serif;
 }
 .round {
-  border-radius: 24px;
+  border-radius: 1.5rem;
 }
 .round-square {
-  border-radius: 6px;
+  border-radius: 0.375rem;
 }
 .square {
   background: var(--portfolio-secondary-neon-500);
   font:
-    700 12px/18px var(--font-outfit, "Outfit"),
+    700 0.75rem/1.125rem var(--font-outfit, "Outfit"),
     sans-serif;
-  letter-spacing: 1.2px;
+  letter-spacing: 0.075rem;
 }

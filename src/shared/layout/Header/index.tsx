@@ -1,5 +1,6 @@
 import Link from "next/link";
 
+import { Container } from "@/shared/components/Container";
 import { Icon } from "@/shared/components/Icon";
 import { Logo } from "@/shared/components/Logo";
 
@@ -15,7 +16,7 @@ const navigation = [
 export function Header() {
   return (
     <header className={styles.header}>
-      <div className={styles.container}>
+      <Container as="div" className={styles.container}>
         <Link
           href="/"
           aria-label="WI SOHYUN PORTFOLIO 홈"
@@ -37,7 +38,7 @@ export function Header() {
             ))}
           </ul>
         </nav>
-      </div>
+      </Container>
     </header>
   );
 }

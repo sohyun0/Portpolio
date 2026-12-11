@@ -1,8 +1,8 @@
 .information {
   display: flex;
-  gap: 10px;
+  gap: 0.625rem;
   min-width: 0;
-  line-height: 24px;
+  line-height: 1.5rem;
 }
 .block {
   flex-direction: column;
@@ -16,8 +16,8 @@
   font-weight: 700;
 }
 .block dt {
-  font-size: 14px;
-  line-height: 20px;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
   font-weight: 800;
 }
 .information dd {

@@ -4,14 +4,14 @@
   background: var(--color-surface-default);
 }
 .banner {
-  flex: 0 1 500px;
+  flex: 0 1 31.25rem;
   min-width: 0;
 }
 .content {
   flex: 1 1 0;
   min-width: 0;
 }
-@media (max-width: 768px) {
+@media (max-width: 48rem) {
   .frame {
     flex-direction: column;
   }

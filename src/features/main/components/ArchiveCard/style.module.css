@@ -3,11 +3,11 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  gap: 12px;
+  gap: 0.75rem;
   min-width: 0;
-  padding: 16px;
-  border: 1px solid var(--color-border-default);
-  border-radius: 16px;
+  padding: 1rem;
+  border: 0.0625rem solid var(--color-border-default);
+  border-radius: 1rem;
 }
 .background {
   background: var(--color-surface-default);
@@ -15,22 +15,22 @@
 .card:hover,
 .card:focus-within {
   background: var(--color-surface-default);
-  box-shadow: 0 2px 3.4px #171e1e40;
+  box-shadow: 0 0.125rem 0.2125rem #171e1e40;
 }
 .top {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 0.625rem;
   color: var(--portfolio-primary-blue-800);
-  font-size: 14px;
-  line-height: 20px;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
   font-weight: 800;
 }
 .content {
   display: flex;
   flex-direction: column;
-  gap: 6px;
+  gap: 0.375rem;
   min-width: 0;
 }
 .content h3,
@@ -40,8 +40,8 @@
 }
 .content h3 {
   color: var(--color-text-primary);
-  font-size: 18px;
-  line-height: 26px;
+  font-size: 1.125rem;
+  line-height: 1.625rem;
   font-weight: 700;
 }
 .content a {
@@ -55,28 +55,28 @@
   border-radius: inherit;
 }
 .content a:focus-visible {
-  outline: 2px solid var(--color-primary-focus);
-  outline-offset: 4px;
+  outline: 0.125rem solid var(--color-primary-focus);
+  outline-offset: 0.25rem;
 }
 .content p,
 .bottom {
   color: var(--color-text-secondary);
-  font-size: 14px;
-  line-height: 22px;
+  font-size: 0.875rem;
+  line-height: 1.375rem;
 }
 .bottom {
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 10px;
+  gap: 0.625rem;
 }
 .action {
   color: var(--color-primary-hover);
   display: flex;
   align-items: center;
-  gap: 16px;
-  font-size: 16px;
+  gap: 1rem;
+  font-size: 1rem;
   font-weight: 700;
   visibility: hidden;
 }
@@ -87,5 +87,11 @@
 @media (hover: none) {
   .action {
     visibility: visible;
+  }
+}
+@media (max-width: 36rem) {
+  .action {
+    gap: 0.5rem;
+    font-size: 0.875rem;
   }
 }

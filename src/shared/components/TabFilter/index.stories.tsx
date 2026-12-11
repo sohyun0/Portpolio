@@ -39,7 +39,7 @@ export const Interactive: Story = {
 export const NarrowContainer: Story = {
   decorators: [
     (Story) => (
-      <div style={{ width: 375, maxWidth: "100%" }}>
+      <div style={{ width: "23.4375rem", maxWidth: "100%" }}>
         <Story />
       </div>
     ),

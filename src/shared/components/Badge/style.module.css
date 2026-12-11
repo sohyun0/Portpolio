@@ -2,10 +2,10 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 4px 6px;
-  border-radius: 6px;
+  padding: 0.25rem 0.375rem;
+  border-radius: 0.375rem;
   font:
-    700 12px/18px "SUIT Variable",
+    700 0.75rem/1.125rem "SUIT Variable",
     sans-serif;
 }
 .default {

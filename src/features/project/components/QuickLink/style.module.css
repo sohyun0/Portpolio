@@ -1,11 +1,11 @@
 .link {
   display: flex;
-  gap: 12px;
-  padding: 12px;
-  border-radius: 12px;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border-radius: 0.75rem;
   color: var(--color-text-secondary);
   font-weight: 700;
-  line-height: 24px;
+  line-height: 1.5rem;
   text-decoration: none;
   overflow-wrap: anywhere;
 }
@@ -30,6 +30,6 @@
   color: var(--color-primary-hover);
 }
 .link:focus-visible {
-  outline: 2px solid var(--color-primary-focus);
-  outline-offset: 2px;
+  outline: 0.125rem solid var(--color-primary-focus);
+  outline-offset: 0.125rem;
 }

@@ -13,7 +13,7 @@ export const Light: Story = {
   parameters: { backgrounds: { default: "dark" } },
   decorators: [
     (Story) => (
-      <div style={{ background: "#171e1e", padding: 16 }}>
+      <div style={{ background: "#171e1e", padding: "1rem" }}>
         <Story />
       </div>
     ),

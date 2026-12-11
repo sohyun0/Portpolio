@@ -1,19 +1,19 @@
 .breadcrumb {
-  padding: 24px 0;
+  padding: 1.5rem 0;
 }
 .breadcrumb a {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: 0.25rem;
   color: var(--color-text-secondary);
   font-weight: 700;
-  line-height: 24px;
+  line-height: 1.5rem;
   text-decoration: none;
 }
 .breadcrumb a:hover {
   color: var(--color-primary-hover);
 }
 .breadcrumb a:focus-visible {
-  outline: 2px solid var(--color-primary-focus);
-  outline-offset: 4px;
+  outline: 0.125rem solid var(--color-primary-focus);
+  outline-offset: 0.25rem;
 }
