@@ -8,6 +8,7 @@
 }
 .image img {
   object-fit: cover;
+  object-position: left top;
 }
 @media (max-width: 900px) {
   .image {
