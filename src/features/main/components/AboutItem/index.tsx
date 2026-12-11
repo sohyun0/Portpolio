@@ -12,8 +12,8 @@ export function AboutItem({ title, description, icon }: AboutItemProps) {
         <Icon name={icon} />
       </span>
       <div className={styles.content}>
-        <strong>{title}</strong>
-        <p>{description}</p>
+        <strong className="type-subheading-s">{title}</strong>
+        <p className="type-body-s">{description}</p>
       </div>
     </div>
   );

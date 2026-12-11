@@ -26,17 +26,22 @@ export function ArchiveCard({
   return (
     <article className={`${styles.card} ${styles[variant]}`}>
       <div className={styles.top}>
-        <span>{category}</span>
+        <span className="type-subheading-xs">{category}</span>
         {badge && <Badge>{badge}</Badge>}
       </div>
       <div className={styles.content}>
-        <h3>{href ? <Link href={href}>{title}</Link> : title}</h3>
-        <p>{description}</p>
+        <h3 className="type-subheading-m">
+          {href ? <Link href={href}>{title}</Link> : title}
+        </h3>
+        <p className="type-body-s">{description}</p>
       </div>
       <div className={styles.bottom}>
-        <span>{date}</span>
+        <span className="type-body-s">{date}</span>
         {href && (
-          <span className={styles.action} aria-hidden="true">
+          <span
+            className={`${styles.action} type-subheading-s`}
+            aria-hidden="true"
+          >
             프로젝트 보기 <Icon name="arrow-right" size="sm" />
           </span>
         )}

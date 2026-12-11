@@ -8,9 +8,6 @@
 }
 .counter {
   color: var(--color-text-secondary);
-  font:
-    400 1rem/1.5rem var(--font-outfit, "Outfit"),
-    sans-serif;
 }
 .pages {
   display: flex;

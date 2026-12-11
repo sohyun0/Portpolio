@@ -16,7 +16,7 @@ export function CarouselControl({
   if (total < 1) return null;
   return (
     <div className={styles.control}>
-      <span className={styles.counter} aria-live="polite">
+      <span className={`${styles.counter} type-body-m-en`} aria-live="polite">
         {String(index + 1).padStart(2, "0")} / {String(total).padStart(2, "0")}
       </span>
       <div className={styles.pages} aria-label="슬라이드 선택">

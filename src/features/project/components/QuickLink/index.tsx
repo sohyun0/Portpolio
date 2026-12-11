@@ -14,10 +14,10 @@ export function QuickLink({
   return (
     <a
       href={href}
-      className={styles.link}
+      className={`${styles.link} type-subheading-s`}
       aria-current={current ? "location" : undefined}
     >
-      <span className={styles.number}>{number}</span>
+      <span className={`${styles.number} type-subheading-s-en`}>{number}</span>
       <span>{label}</span>
     </a>
   );

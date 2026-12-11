@@ -13,8 +13,14 @@ export function ProjectInformation({
 }: ProjectInformationProps) {
   return (
     <div className={`${styles.information} ${styles[display]}`}>
-      <dt>{label}</dt>
-      <dd>{children}</dd>
+      <dt
+        className={
+          display === "block" ? "type-subheading-xs" : "type-subheading-s"
+        }
+      >
+        {label}
+      </dt>
+      <dd className="type-body-m">{children}</dd>
     </div>
   );
 }

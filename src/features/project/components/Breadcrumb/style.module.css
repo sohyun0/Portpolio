@@ -6,8 +6,6 @@
   align-items: center;
   gap: 0.25rem;
   color: var(--color-text-secondary);
-  font-weight: 700;
-  line-height: 1.5rem;
   text-decoration: none;
 }
 .breadcrumb a:hover {

@@ -15,16 +15,24 @@ export function ContributionList({
 }: ContributionListProps) {
   return (
     <div className={`${styles.item} ${styles[variant]}`}>
-      <strong>{label}</strong>
+      <strong className="type-subheading-s">{label}</strong>
       {variant === "point-block" ? (
         <div className={styles.detail}>
-          {sublabel && <strong>{sublabel}</strong>}
-          <span className={styles.description}>{description}</span>
+          {sublabel && (
+            <strong className="type-subheading-s">{sublabel}</strong>
+          )}
+          <span className={`${styles.description} type-body-m`}>
+            {description}
+          </span>
         </div>
       ) : (
-        <span className={styles.description}>{description}</span>
+        <span className={`${styles.description} type-body-m`}>
+          {description}
+        </span>
       )}
-      {count && <span className={styles.count}>{count}</span>}
+      {count && (
+        <span className={`${styles.count} type-subheading-m`}>{count}</span>
+      )}
     </div>
   );
 }

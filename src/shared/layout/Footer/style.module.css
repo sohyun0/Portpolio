@@ -16,16 +16,9 @@
   border-bottom: 0.0625rem solid var(--color-border-default);
 }
 .eyebrow {
-  font-size: 0.75rem;
-  line-height: 1.125rem;
-  font-weight: 700;
   margin: 0;
 }
 .title {
-  font-size: 3rem;
-  line-height: 4rem;
-  font-weight: 900;
-  letter-spacing: -0.0625rem;
   margin: 0;
   overflow-wrap: anywhere;
 }
@@ -51,7 +44,6 @@
   align-items: center;
   gap: 1rem;
   color: inherit;
-  font-weight: 700;
   text-decoration: none;
 }
 .back:hover {

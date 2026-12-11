@@ -6,13 +6,10 @@
 .caption strong {
   display: block;
   margin-bottom: 0.75rem;
-  font-size: 1.25rem;
-  line-height: 1.75rem;
 }
 .caption p {
   margin: 0;
   color: var(--color-text-secondary);
-  line-height: 1.5rem;
   white-space: pre-line;
   overflow-wrap: anywhere;
 }

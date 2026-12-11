@@ -4,16 +4,12 @@
   padding: 0.75rem;
   border-radius: 0.75rem;
   color: var(--color-text-secondary);
-  font-weight: 700;
-  line-height: 1.5rem;
   text-decoration: none;
   overflow-wrap: anywhere;
 }
 .number {
   flex: none;
   color: var(--portfolio-primary-blue-400);
-  font-family: var(--font-outfit, "Outfit"), sans-serif;
-  font-weight: 600;
 }
 .link[aria-current] {
   color: var(--color-text-primary);

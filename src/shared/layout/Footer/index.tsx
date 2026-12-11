@@ -22,9 +22,14 @@ export function Footer(props: FooterProps) {
           <div className={styles.intro}>
             <p className={styles.eyebrow}>다음 프로젝트</p>
             <div className={styles.next}>
-              <p className={styles.title}>{props.nextTitle}</p>
+              <p className={`${styles.title} type-heading-l`}>
+                {props.nextTitle}
+              </p>
               <div className={styles.actions}>
-                <a className={styles.back} href={props.listHref}>
+                <a
+                  className={`${styles.back} type-subheading-s`}
+                  href={props.listHref}
+                >
                   <Icon name="arrow-left" size="sm" />
                   프로젝트 목록으로
                 </a>
@@ -42,8 +47,10 @@ export function Footer(props: FooterProps) {
           </div>
         ) : (
           <div className={styles.intro}>
-            <p className={styles.eyebrow}>LET’S MAKE IT WORK</p>
-            <p className={styles.title}>
+            <p className={`${styles.eyebrow} type-caption-s-en`}>
+              LET’S MAKE IT WORK
+            </p>
+            <p className={`${styles.title} type-heading-l`}>
               한 화면이든, 서비스 전체든
               <br />
               같이 제대로 만들어봐요.
