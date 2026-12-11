@@ -176,12 +176,16 @@ function typography(value, name) {
   const fallback =
     value.fontFamily === "IBM Plex Mono" ? "monospace" : "sans-serif";
   const properties = [
-    [
-      "font-family",
-      value.fontFamily === "Outfit"
-        ? `var(--font-outfit, "Outfit"), ${fallback}`
-        : `${JSON.stringify(value.fontFamily)}, ${fallback}`,
-    ],
+    ...(value.fontFamily === "SUIT Variable"
+      ? []
+      : [
+          [
+            "font-family",
+            value.fontFamily === "Outfit"
+              ? `var(--font-outfit, "Outfit"), ${fallback}`
+              : `${JSON.stringify(value.fontFamily)}, ${fallback}`,
+          ],
+        ]),
     ["font-size", length(value.fontSize, name)],
     ["font-weight", weight],
     [
