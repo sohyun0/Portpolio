@@ -4,7 +4,10 @@ import PageHeading from "./index";
 
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 
-const meta = { component: PageHeading } satisfies Meta<typeof PageHeading>;
+const meta = {
+  title: "공통/PageHeading",
+  component: PageHeading,
+} satisfies Meta<typeof PageHeading>;
 export default meta;
 
 export const Default: StoryObj<typeof meta> = {
