@@ -2,9 +2,6 @@
   display: inline-flex;
   align-items: flex-start;
   color: var(--color-text-primary);
-  font:
-    800 1.25rem/1.75rem var(--font-outfit, "Outfit"),
-    sans-serif;
 }
 .light {
   color: var(--color-text-inverse);

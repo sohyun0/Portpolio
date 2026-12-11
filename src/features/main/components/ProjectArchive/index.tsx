@@ -91,7 +91,10 @@ export function ProjectArchive() {
         <p className={styles.empty}>검색 결과가 없습니다.</p>
       )}
       {results.length > 0 && (
-        <p className={styles.progress} aria-live="polite">
+        <p
+          className={`${styles.progress} type-subheading-xs`}
+          aria-live="polite"
+        >
           {visible.length} / {results.length}
         </p>
       )}

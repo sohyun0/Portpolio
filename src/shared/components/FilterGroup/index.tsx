@@ -18,7 +18,7 @@ export function FilterGroup({
     <div role="group" aria-label={label} className={styles.group}>
       {options.map((option) => (
         <button
-          className={styles.option}
+          className={`${styles.option} type-body-s`}
           key={option.value}
           type="button"
           aria-pressed={option.value === value}

@@ -8,9 +8,6 @@
 .round-square {
   background: var(--portfolio-base-white);
   outline: 0.0625rem solid var(--portfolio-gray-200);
-  font:
-    500 0.875rem/1.25rem "SUIT Variable",
-    sans-serif;
 }
 .round {
   border-radius: 1.5rem;
@@ -20,8 +17,4 @@
 }
 .square {
   background: var(--portfolio-secondary-neon-500);
-  font:
-    700 0.75rem/1.125rem var(--font-outfit, "Outfit"),
-    sans-serif;
-  letter-spacing: 0.075rem;
 }

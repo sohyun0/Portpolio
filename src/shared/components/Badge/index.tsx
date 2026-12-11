@@ -16,7 +16,12 @@ export function Badge({
 }: BadgeProps) {
   return (
     <span
-      className={clsx(styles.badge, styles[variant], className)}
+      className={clsx(
+        styles.badge,
+        "type-caption-s",
+        styles[variant],
+        className,
+      )}
       {...props}
     />
   );
