@@ -1,0 +1,47 @@
+.link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+  text-decoration: none;
+}
+.link:focus-visible {
+  outline: 2px solid var(--color-primary-focus);
+  outline-offset: 3px;
+}
+.githubIcon {
+  width: 18px;
+  height: 18px;
+  flex: none;
+  background: var(--color-primary-default);
+  mask: url("/assets/shared/icon-github.svg") center / contain no-repeat;
+}
+.leadingIcon {
+  flex: none;
+  color: var(--color-primary-default);
+}
+.icon {
+  color: var(--color-text-primary);
+  font:
+    400 16px/24px var(--font-outfit, "Outfit"),
+    sans-serif;
+}
+.label {
+  color: var(--color-text-inverse);
+  font:
+    700 12px/18px var(--font-outfit, "Outfit"),
+    sans-serif;
+  letter-spacing: 1.2px;
+}
+.label .value {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  color: var(--portfolio-gray-300);
+  font:
+    500 14px/20px "SUIT Variable",
+    sans-serif;
+}
+.icon .value {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}

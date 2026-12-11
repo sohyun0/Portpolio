@@ -131,8 +131,8 @@ function TokenOverview() {
       <section>
         <h2 className="text-2xl font-bold">타이포그래피</h2>
         <p className="mt-2 text-sm text-gray-600">
-          각 이름을 Tailwind 클래스에 사용합니다. 글꼴 파일은 프로젝트에 연결한
-          뒤 적용됩니다.
+          각 이름을 Tailwind 클래스에 사용합니다. SUIT와 Outfit을 불러오며,
+          네트워크에 연결할 수 없으면 대체 글꼴이 표시됩니다.
         </p>
         {typography.map((token) => (
           <TypographySample key={token.name} token={token} />

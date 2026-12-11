@@ -1,0 +1,7 @@
+@import "tailwindcss" source("../../");
+@import "./design-tokens.css";
+@import "./fonts.css";
+
+body {
+  font-family: "SUIT Variable", sans-serif;
+}

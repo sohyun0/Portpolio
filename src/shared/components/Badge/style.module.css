@@ -1,0 +1,31 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 6px;
+  border-radius: 6px;
+  font:
+    700 12px/18px "SUIT Variable",
+    sans-serif;
+}
+.default {
+  background: var(--portfolio-gray-100);
+  color: var(--color-text-secondary);
+  font-weight: 500;
+}
+.positive-tint {
+  background: var(--color-surface-primary-tint);
+  color: var(--color-primary-default);
+}
+.positive {
+  background: var(--color-primary-default);
+  color: var(--portfolio-primary-blue-50);
+}
+.negative-tint {
+  background: var(--color-surface-negative-tint);
+  color: var(--color-negative-default);
+}
+.negative {
+  background: var(--color-negative-default);
+  color: var(--portfolio-negative-red-50);
+}

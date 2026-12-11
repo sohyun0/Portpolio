@@ -1,0 +1,44 @@
+.button {
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid var(--portfolio-gray-300);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--portfolio-gray-900);
+  cursor: pointer;
+}
+.button span {
+  display: inline-flex;
+}
+.sm {
+  padding: 4px;
+}
+.sm span,
+.sm svg {
+  width: 18px;
+  height: 18px;
+}
+.md {
+  padding: 6px;
+}
+.md span,
+.md svg {
+  width: 24px;
+  height: 24px;
+}
+.button:hover:not(:disabled) {
+  background: var(--portfolio-gray-100);
+  border-color: var(--portfolio-gray-500);
+}
+.button:active:not(:disabled) {
+  background: var(--portfolio-gray-200);
+  border-color: var(--portfolio-gray-600);
+}
+.button:focus-visible {
+  outline: 2px solid var(--color-primary-focus);
+  outline-offset: 3px;
+}
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

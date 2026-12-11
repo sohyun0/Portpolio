@@ -1,0 +1,49 @@
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 260px;
+  max-width: 100%;
+  padding: 5px 5px 5px 13px;
+  border: 1px solid var(--portfolio-gray-300);
+  border-radius: 8px;
+  background: var(--portfolio-base-white);
+}
+.search:hover {
+  border-color: var(--color-primary-hover);
+}
+.search:focus-within {
+  border-color: var(--portfolio-primary-blue-500);
+  outline: 2px solid var(--portfolio-primary-blue-300);
+  outline-offset: 2px;
+}
+.input {
+  min-width: 0;
+  flex: 1;
+  border: 0;
+  outline: 0;
+  background: transparent;
+  color: var(--color-text-primary);
+  font:
+    400 14px/20px "SUIT Variable",
+    sans-serif;
+}
+.input::placeholder {
+  color: var(--portfolio-gray-400);
+}
+.submit {
+  display: grid;
+  flex: none;
+  width: 24px;
+  height: 24px;
+  place-items: center;
+  border: 0;
+  border-radius: 6px;
+  background: var(--portfolio-primary-blue-500);
+  color: var(--color-text-inverse);
+  cursor: pointer;
+}
+.submit:focus-visible {
+  outline: 2px solid var(--color-primary-focus);
+  outline-offset: 2px;
+}

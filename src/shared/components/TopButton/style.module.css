@@ -1,0 +1,18 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 24px;
+  border: 0;
+  border-radius: 30px;
+  background: var(--portfolio-primary-blue-500);
+  color: var(--color-text-inverse);
+  font:
+    700 16px/1.4 var(--font-outfit, "Outfit"),
+    sans-serif;
+  cursor: pointer;
+}
+.button:focus-visible {
+  outline: 2px solid var(--color-primary-focus);
+  outline-offset: 3px;
+}

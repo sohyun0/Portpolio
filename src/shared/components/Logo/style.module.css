@@ -1,0 +1,21 @@
+.logo {
+  display: inline-flex;
+  align-items: flex-start;
+  color: var(--color-text-primary);
+  font:
+    800 20px/28px var(--font-outfit, "Outfit"),
+    sans-serif;
+}
+.light {
+  color: var(--color-text-inverse);
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--color-primary-default);
+}
+.light .dot {
+  background: var(--color-secondary-default);
+}
