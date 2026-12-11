@@ -13,7 +13,6 @@ export function ProjectProgress({ contentId }: { contentId: string }) {
   useEffect(() => {
     const content = document.getElementById(contentId);
     if (!content) return;
-    document.documentElement.classList.add("project-page-snap");
     let frame = 0;
     const update = () => {
       cancelAnimationFrame(frame);
@@ -33,7 +32,6 @@ export function ProjectProgress({ contentId }: { contentId: string }) {
     window.addEventListener("resize", update);
     update();
     return () => {
-      document.documentElement.classList.remove("project-page-snap");
       observer.disconnect();
       window.removeEventListener("scroll", update);
       window.removeEventListener("resize", update);

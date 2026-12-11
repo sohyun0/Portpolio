@@ -1,22 +1,17 @@
-@media (prefers-reduced-motion: no-preference) {
-  :global(html.project-page-snap) {
-    scroll-snap-type: y proximity;
-  }
-}
 .progress {
   position: sticky;
   top: 0;
   z-index: 30;
 }
 .container {
-  padding-block: 5rem;
+  padding-block: 0 3.75rem;
 }
 .layout {
   display: grid;
   grid-template-columns: 11.5rem minmax(0, 1fr);
-  gap: 3rem;
+  gap: 2.5rem;
   align-items: start;
-  margin-top: 7.5rem;
+  margin-top: 3.75rem;
 }
 .sidebar {
   position: sticky;
@@ -33,7 +28,6 @@
   flex-direction: column;
   gap: 2.5rem;
   scroll-margin-top: 1.5rem;
-  scroll-snap-align: start;
   min-width: 0;
 }
 @media (max-width: 64rem) {

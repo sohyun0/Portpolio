@@ -74,17 +74,36 @@ export function DesignSystemPage() {
         slides={[
           {
             id: "cover",
-            content: (
-              <Image
-                src={`${asset}banner-01.png`}
-                alt="TCK 디자인 시스템 사용 가이드와 관리자 화면"
-                width={1360}
-                height={500}
-                className={styles.image}
-              />
-            ),
+            file: "banner-01.png",
+            alt: "TCK 디자인 시스템 관리자 화면 공통 UI 가이드",
           },
-        ]}
+          {
+            id: "aicc",
+            file: "banner-02.png",
+            alt: "Type A를 활용한 신세계 AICC 관리자 화면",
+          },
+          {
+            id: "classcloud",
+            file: "banner-03.png",
+            alt: "Type B를 활용한 ClassCloud 수강생 화면",
+          },
+          {
+            id: "forum",
+            file: "banner-04.png",
+            alt: "Type A를 활용한 인사이트포럼 솔루션 화면",
+          },
+        ].map(({ id, file, alt }) => ({
+          id,
+          content: (
+            <Image
+              src={`${asset}${file}`}
+              alt={alt}
+              width={1360}
+              height={500}
+              className={styles.image}
+            />
+          ),
+        }))}
       />
     </>
   );
@@ -168,7 +187,7 @@ export function DesignSystemPage() {
               만들었습니다.
             </p>
           </div>
-          <div className={styles.grid}>
+          <div className={styles.processRow}>
             <DescriptionCard title="개발자" variant="steps">
               <Step
                 number="01"
@@ -186,6 +205,22 @@ export function DesignSystemPage() {
                 description="Component, Module을 활용하여 조립"
               />
             </DescriptionCard>
+            <div className={styles.mockups}>
+              {["guide-developer-01.png", "guide-developer-02.png"].map(
+                (file, i) => (
+                  <Image
+                    key={file}
+                    src={`${asset}${file}`}
+                    alt={`개발자 가이드 예시 ${i + 1}`}
+                    width={359}
+                    height={312}
+                    className={styles.image}
+                  />
+                ),
+              )}
+            </div>
+          </div>
+          <div className={styles.processRow}>
             <DescriptionCard title="퍼블리셔" variant="steps">
               <Step
                 number="01"
@@ -203,30 +238,20 @@ export function DesignSystemPage() {
                 description="기본 UI를 활용하여 서비스 고유 컴포넌트 생성"
               />
             </DescriptionCard>
-          </div>
-          <div className={styles.grid}>
-            {[
-              "guide-developer-01.png",
-              "guide-developer-02.png",
-              "guide-publisher-01.png",
-              "guide-publisher-02.png",
-            ].map((file, i) => (
-              <Image
-                key={file}
-                src={`${asset}${file}`}
-                alt={
-                  [
-                    "개발자 가이드 예시 1",
-                    "개발자 가이드 예시 2",
-                    "퍼블리셔 가이드 예시 1",
-                    "퍼블리셔 가이드 예시 2",
-                  ][i]
-                }
-                width={650}
-                height={400}
-                className={styles.image}
-              />
-            ))}
+            <div className={styles.mockups}>
+              {["guide-publisher-01.png", "guide-publisher-02.png"].map(
+                (file, i) => (
+                  <Image
+                    key={file}
+                    src={`${asset}${file}`}
+                    alt={`퍼블리셔 가이드 예시 ${i + 1}`}
+                    width={359}
+                    height={312}
+                    className={styles.image}
+                  />
+                ),
+              )}
+            </div>
           </div>
           <h3 className="type-subheading-l">가이드 구성</h3>
           <ProjectTable
