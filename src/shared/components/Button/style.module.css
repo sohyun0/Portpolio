@@ -1,0 +1,107 @@
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  border: 1px solid var(--button-border);
+  background: var(--button-bg);
+  color: var(--button-text);
+  font-family: "SUIT Variable", sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 24px;
+  cursor: pointer;
+}
+.square {
+  padding: 8px 12px;
+  border-radius: 12px;
+}
+.round {
+  padding: 12px 18px;
+  border-radius: 30px;
+}
+.icon {
+  display: inline-flex;
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+.icon :global(svg) {
+  width: 100%;
+  height: 100%;
+}
+.button:focus-visible {
+  outline: 2px solid var(--color-primary-focus);
+  outline-offset: 3px;
+}
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.primary {
+  --button-bg: var(--portfolio-primary-blue-500);
+  --button-border: var(--portfolio-primary-blue-500);
+  --button-text: var(--color-text-inverse);
+}
+.primary:hover:not(:disabled) {
+  --button-bg: var(--portfolio-primary-blue-600);
+  --button-border: var(--portfolio-primary-blue-300);
+}
+.primary:active:not(:disabled) {
+  --button-bg: var(--portfolio-primary-blue-700);
+  --button-border: var(--portfolio-primary-blue-800);
+}
+.neon {
+  --button-bg: var(--portfolio-secondary-neon-500);
+  --button-border: var(--portfolio-secondary-neon-500);
+  --button-text: var(--color-text-primary);
+}
+.neon:hover:not(:disabled) {
+  --button-bg: var(--portfolio-secondary-neon-600);
+  --button-border: var(--portfolio-secondary-neon-300);
+}
+.neon:active:not(:disabled) {
+  --button-bg: var(--portfolio-secondary-neon-700);
+  --button-border: var(--portfolio-secondary-neon-800);
+}
+.black {
+  --button-bg: var(--portfolio-gray-900);
+  --button-border: var(--portfolio-gray-900);
+  --button-text: var(--color-text-inverse);
+}
+.black:hover:not(:disabled) {
+  --button-bg: var(--portfolio-gray-700);
+  --button-border: var(--portfolio-gray-300);
+}
+.black:active:not(:disabled) {
+  --button-bg: var(--portfolio-gray-800);
+  --button-border: var(--portfolio-gray-900);
+}
+.white {
+  --button-bg: var(--portfolio-base-white);
+  --button-border: var(--portfolio-gray-900);
+  --button-text: var(--color-text-primary);
+}
+.white:hover:not(:disabled) {
+  --button-bg: var(--portfolio-gray-100);
+  --button-border: var(--portfolio-gray-800);
+}
+.white:active:not(:disabled) {
+  --button-bg: var(--portfolio-gray-200);
+  --button-border: var(--portfolio-gray-800);
+}
+.gray {
+  --button-bg: transparent;
+  --button-border: var(--portfolio-gray-300);
+  --button-text: var(--color-text-secondary);
+}
+.gray:hover:not(:disabled) {
+  --button-bg: var(--portfolio-gray-100);
+  --button-border: var(--portfolio-gray-500);
+  --button-text: var(--portfolio-gray-700);
+}
+.gray:active:not(:disabled) {
+  --button-bg: var(--portfolio-gray-200);
+  --button-border: var(--portfolio-gray-600);
+  --button-text: var(--portfolio-gray-800);
+}
