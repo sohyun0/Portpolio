@@ -7,6 +7,7 @@
 | 지금 승인된 단계, 작업 범위와 재개 위치    | [프로젝트 진행 상태](CONTEXT.md)                                      |
 | 사용할 스킬, 플러그인, 적용 순서           | [도구와 스킬](docs/agent/tooling.md)                                  |
 | 시안 반영, 컴포넌트·에셋 관리, 반응형 검수 | [화면 구현 기준](docs/agent/implementation.md)                        |
+| CSS 작성과 반응형·상태 스타일              | [CSS 컨벤션](docs/conventions/css.md)                                 |
 | Figma 토큰 추출, JSON 동기화, 코드 연결    | [디자인 토큰](docs/agent/design-tokens.md)                            |
 | 공통 코드 구조와 작성 규칙                 | 아래 프론트엔드 지침과 [컨벤션](docs/conventions/folder-structure.md) |
 | 실행·검증 명령과 배포 대상                 | [프로젝트 시작 방법](README.md)                                       |

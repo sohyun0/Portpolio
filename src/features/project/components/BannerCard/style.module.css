@@ -22,9 +22,11 @@
 .title {
   margin-top: 0.5rem !important;
 }
-.cover .card:not(.cover) .name {
+.card:not(.cover) .title {
   font-size: 3rem;
   line-height: 4rem;
+  font-weight: 800;
+  letter-spacing: -0.0625rem;
 }
 .cover .title {
   font-size: 1.25rem;
@@ -40,7 +42,7 @@
     padding: 1.5rem;
   }
   .title,
-  .cover .card:not(.cover) .name {
+  .cover .name {
     font-size: 2rem;
     line-height: 1.3;
   }

@@ -30,3 +30,5 @@
 | 두 곳 이상에서 재사용 | `public/assets/shared/`         | `/assets/shared/portfolio-mark.svg`    |
 
 같은 파일을 추가 화면에서 사용하게 되면 공유 위치로 옮기고 참조를 함께 갱신한다. 앱과 Storybook은 같은 공개 경로를 사용한다. 파일명은 용도가 드러나는 소문자 케밥 케이스를 쓴다.
+
+- Figma에 기본·hover 등 상태 디자인이 있는 컴포넌트는 해당 상태를 모두 확인해 구현하고, 키보드 포커스와 터치 환경도 함께 검증한다. 세부 작성 기준은 [CSS 컨벤션](../conventions/css.md)을 따른다.

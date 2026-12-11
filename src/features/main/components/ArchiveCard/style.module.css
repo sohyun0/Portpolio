@@ -15,7 +15,8 @@
 .card:has(a):hover,
 .card:focus-within {
   background: var(--color-surface-default);
-  box-shadow: 0 0.125rem 0.2125rem #171e1e40;
+  border-color: transparent;
+  box-shadow: var(--shadow-default);
 }
 .top {
   display: flex;
@@ -51,6 +52,10 @@
 .content a:focus-visible {
   outline: 0.125rem solid var(--color-primary-focus);
   outline-offset: 0.25rem;
+}
+.card:has(a):hover .content h3,
+.card:focus-within .content h3 {
+  font-weight: 900;
 }
 .content p,
 .bottom {

@@ -18,6 +18,9 @@
 .eyebrow {
   margin: 0;
 }
+.contentEyebrow {
+  font-weight: 700;
+}
 .title {
   margin: 0;
   overflow-wrap: anywhere;

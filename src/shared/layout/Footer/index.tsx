@@ -20,7 +20,11 @@ export function Footer(props: FooterProps) {
       <Container as="div" className={styles.container}>
         {props.variant === "content" ? (
           <div className={styles.intro}>
-            <p className={styles.eyebrow}>다음 프로젝트</p>
+            <p
+              className={`${styles.eyebrow} ${styles.contentEyebrow} type-caption-s`}
+            >
+              다음 프로젝트
+            </p>
             <div className={styles.next}>
               <p className={`${styles.title} type-heading-l`}>
                 {props.nextTitle}

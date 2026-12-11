@@ -20,7 +20,7 @@ export function Filter({
       aria-pressed={selected}
       className={clsx(
         styles.filter,
-        "type-body-m max-[64rem]:type-body-s",
+        "type-body-m [@media(max-width:64rem)]:type-body-s",
         selected && styles.selected,
         className,
       )}
