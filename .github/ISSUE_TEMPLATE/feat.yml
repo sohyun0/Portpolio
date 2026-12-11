@@ -12,6 +12,10 @@ body:
     validations:
       required: true
 
+  - type: markdown
+    attributes:
+      value: "---"
+
   - type: textarea
     id: requirements
     attributes:
@@ -23,6 +27,10 @@ body:
     validations:
       required: true
 
+  - type: markdown
+    attributes:
+      value: "---"
+
   - type: textarea
     id: references
     attributes:
@@ -31,6 +39,10 @@ body:
       placeholder: |
         - Figma:
         - API:
+
+  - type: markdown
+    attributes:
+      value: "---"
 
   - type: textarea
     id: acceptance
