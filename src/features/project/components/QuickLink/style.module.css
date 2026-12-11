@@ -1,0 +1,35 @@
+.link {
+  display: flex;
+  gap: 12px;
+  padding: 12px;
+  border-radius: 12px;
+  color: var(--color-text-secondary);
+  font-weight: 700;
+  line-height: 24px;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.number {
+  flex: none;
+  color: var(--portfolio-primary-blue-400);
+  font-family: var(--font-outfit, "Outfit"), sans-serif;
+  font-weight: 600;
+}
+.link[aria-current] {
+  color: var(--color-text-primary);
+  background: var(--portfolio-primary-blue-50);
+}
+.link[aria-current] .number {
+  color: var(--color-primary-default);
+}
+.link:hover {
+  color: var(--color-text-primary);
+  background: var(--portfolio-primary-blue-200);
+}
+.link:hover .number {
+  color: var(--color-primary-hover);
+}
+.link:focus-visible {
+  outline: 2px solid var(--color-primary-focus);
+  outline-offset: 2px;
+}

@@ -1,0 +1,22 @@
+.frame {
+  display: flex;
+  align-items: stretch;
+  background: var(--color-surface-default);
+}
+.banner {
+  flex: 0 1 500px;
+  min-width: 0;
+}
+.content {
+  flex: 1 1 0;
+  min-width: 0;
+}
+@media (max-width: 768px) {
+  .frame {
+    flex-direction: column;
+  }
+  .banner,
+  .content {
+    flex-basis: auto;
+  }
+}

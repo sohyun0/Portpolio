@@ -1,0 +1,15 @@
+.section {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 24px 12px;
+  gap: 24px 12px;
+  border-block: 1px solid var(--color-border-default);
+}
+.columns > div {
+  flex: 1 1 180px;
+}
+.row {
+  padding-inline: 0;
+  gap: 24px;
+}

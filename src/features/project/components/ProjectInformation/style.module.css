@@ -1,0 +1,28 @@
+.information {
+  display: flex;
+  gap: 10px;
+  min-width: 0;
+  line-height: 24px;
+}
+.block {
+  flex-direction: column;
+}
+.inline {
+  flex-wrap: wrap;
+}
+.information dt {
+  flex: none;
+  color: var(--color-text-primary);
+  font-weight: 700;
+}
+.block dt {
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 800;
+}
+.information dd {
+  min-width: 0;
+  margin: 0;
+  color: var(--color-text-secondary);
+  overflow-wrap: anywhere;
+}
