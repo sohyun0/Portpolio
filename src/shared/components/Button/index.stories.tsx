@@ -8,6 +8,14 @@ import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 const meta = {
   title: "공통/Button",
   component: Button,
+  parameters: {
+    docs: {
+      description: {
+        component:
+          '동작에는 기본 button을, 외부 주소에는 `as="a"`와 `href`를, 내부 경로에는 `as="link"`와 `href`를 사용합니다. disabled는 button에만 사용할 수 있습니다.',
+      },
+    },
+  },
   args: { children: "프로젝트 살펴보기" },
   argTypes: {
     color: {

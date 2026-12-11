@@ -40,3 +40,4 @@ flowchart TD
 - SUIT는 공통 CSS의 `@font-face`, Outfit은 앱의 `next/font/google`과 Storybook의 Google Fonts 연결을 사용한다. 리뷰는 이 연결을 추가하기 전 커밋을 기준으로 한다.
 - Button은 동작, 외부 이동, 내부 이동을 각각 button, a, Next.js Link로 렌더링한다. 링크에는 버튼의 disabled를 지원하지 않는다.
 - Storybook 전역 Autodocs와 접근성 검사를 활성화한다. 자동 검사는 모든 접근성 문제를 보장하지 않으므로 키보드와 시안 확인을 함께 진행한다.
+- 필터 묶음의 선택되지 않은 텍스트는 Figma의 gray-500과 gray-100 배경 조합이 3.47:1로 부족해, 접근성 확보를 위해 gray-600으로 조정했다.
