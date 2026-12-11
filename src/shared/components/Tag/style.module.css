@@ -1,0 +1,27 @@
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  color: var(--color-text-primary);
+}
+.round,
+.round-square {
+  background: var(--portfolio-base-white);
+  outline: 1px solid var(--portfolio-gray-200);
+  font:
+    500 14px/20px "SUIT Variable",
+    sans-serif;
+}
+.round {
+  border-radius: 24px;
+}
+.round-square {
+  border-radius: 6px;
+}
+.square {
+  background: var(--portfolio-secondary-neon-500);
+  font:
+    700 12px/18px Outfit,
+    sans-serif;
+  letter-spacing: 1.2px;
+}
