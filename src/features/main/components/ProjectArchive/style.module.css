@@ -40,3 +40,8 @@
     gap: 0.75rem;
   }
 }
+
+.progress {
+  text-align: center;
+  color: var(--color-text-secondary);
+}

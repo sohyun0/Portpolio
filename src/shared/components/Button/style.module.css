@@ -6,10 +6,6 @@
   border: 0.0625rem solid var(--button-border);
   background: var(--button-bg);
   color: var(--button-text);
-  font-family: "SUIT Variable", sans-serif;
-  font-size: 1rem;
-  font-weight: 700;
-  line-height: 1.5rem;
   cursor: pointer;
   text-decoration: none;
 }

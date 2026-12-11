@@ -27,7 +27,9 @@ export function SelectedWorkCard({
       <div className={styles.image}>{image}</div>
       <div className={styles.content}>
         <p className={styles.category}>{category}</p>
-        <h3>{href ? <Link href={href}>{title}</Link> : title}</h3>
+        <h3 className="type-heading-s">
+          {href ? <Link href={href}>{title}</Link> : title}
+        </h3>
         <p className={styles.description}>{description}</p>
         {href && (
           <span className={styles.action} aria-hidden="true">

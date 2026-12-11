@@ -24,9 +24,14 @@ export function MainPage() {
           aria-labelledby="hero-title"
         >
           <Container as="div" className={styles.heroInner}>
-            <p className={styles.eyebrow}>WEB PUBLISHER · UI DEVELOPMENT</p>
+            <p className={`${styles.eyebrow} type-caption-s-en`}>
+              WEB PUBLISHER · UI DEVELOPMENT
+            </p>
             <div className={styles.heroVisual}>
-              <h1 id="hero-title" className={styles.heroTitle}>
+              <h1
+                id="hero-title"
+                className={`${styles.heroTitle} type-display-xl`}
+              >
                 MAKE
                 <br />
                 <span>
@@ -35,8 +40,8 @@ export function MainPage() {
                   WORK.
                 </span>
               </h1>
-              <div className={styles.heroCopy}>
-                <p className={styles.heroLead}>
+              <div className={`${styles.heroCopy} type-body-l`}>
+                <p className={`${styles.heroLead} type-subheading-xl`}>
                   한 화면을 만들어도
                   <br />
                   서비스 전체를 함께 봅니다.
@@ -62,7 +67,7 @@ export function MainPage() {
                 </div>
               </div>
             </div>
-            <div className={styles.strip}>
+            <div className={`${styles.strip} type-caption-s-en`}>
               <strong>BUILDING INTERFACES WITH</strong>
               <span>
                 RESPONSIVE LAYOUT · STATEFUL UI · REUSABLE COMPONENTS ·
@@ -80,8 +85,10 @@ export function MainPage() {
             <SectionTitle title="About" description="소개 · 기술 · 연락처" />
             <div className={styles.about}>
               <div className={styles.identity}>
-                <h3>위 소 현</h3>
-                <p className={styles.job}>웹 퍼블리셔 · UI Development</p>
+                <h3 className="type-heading-xl">위 소 현</h3>
+                <p className={`${styles.job} type-subheading-m`}>
+                  웹 퍼블리셔 · UI Development
+                </p>
                 <p>
                   2020.03 ~ 2025.04
                   <br />
@@ -97,8 +104,8 @@ export function MainPage() {
                   </ContactLink>
                 </div>
               </div>
-              <div className={styles.intro}>
-                <h3>
+              <div className={`${styles.intro} type-body-l`}>
+                <h3 className="type-heading-s">
                   하나의 화면에도
                   <br />
                   여러 모습이 있습니다.

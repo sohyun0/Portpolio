@@ -41,7 +41,13 @@ export function Button({
   children,
   ...props
 }: ButtonProps) {
-  const css = clsx(styles.button, styles[color], styles[shape], className);
+  const css = clsx(
+    styles.button,
+    "type-subheading-s",
+    styles[color],
+    styles[shape],
+    className,
+  );
   const content = (
     <>
       {icon && iconPosition === "left" && (

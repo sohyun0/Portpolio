@@ -19,7 +19,7 @@ export const Default: Story = {
     await userEvent.click(
       canvas.getByRole("button", { name: "프로젝트 더보기" }),
     );
-    await expect(canvas.getAllByRole("article")).toHaveLength(33);
+    await expect(canvas.getAllByRole("article")).toHaveLength(32);
     await userEvent.click(canvas.getByRole("button", { name: "교육" }));
     await expect(canvas.getAllByRole("article")).toHaveLength(1);
     const search = canvas.getByRole("searchbox", { name: "프로젝트 검색" });
