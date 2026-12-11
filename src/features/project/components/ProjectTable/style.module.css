@@ -53,3 +53,16 @@
     padding: 8px;
   }
 }
+
+.row-top th,
+.row-top td {
+  border-top: 1px solid var(--color-border-default);
+}
+.row-bottom th,
+.row-bottom td {
+  border-bottom: 1px solid var(--color-border-default);
+}
+.row-none th,
+.row-none td {
+  border-bottom: 0;
+}

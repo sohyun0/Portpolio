@@ -6,6 +6,7 @@ type StepProps = {
   numberStyle?: "default" | "circle";
   display?: "inline" | "block";
   point?: boolean;
+  pointSize?: "sm" | "md" | "lg";
 };
 export function Step({
   title,
@@ -14,10 +15,11 @@ export function Step({
   numberStyle = "default",
   display = "inline",
   point = false,
+  pointSize = "sm",
 }: StepProps) {
   return (
     <div
-      className={`${styles.step} ${styles[display]} ${point ? styles.point : ""}`}
+      className={`${styles.step} ${styles[display]} ${point ? `${styles.point} ${styles[`point-${pointSize}`]}` : ""}`}
     >
       {number && (
         <span

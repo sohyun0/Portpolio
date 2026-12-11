@@ -14,4 +14,6 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 export const Default: Story = {};
 export const Point: Story = { args: { variant: "point" } };
-export const PointBlock: Story = { args: { variant: "point-block" } };
+export const PointBlock: Story = {
+  args: { variant: "point-block", sublabel: "주요 화면", count: undefined },
+};

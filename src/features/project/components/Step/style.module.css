@@ -49,3 +49,22 @@
   font-size: 16px;
   line-height: 24px;
 }
+
+.point-md .content strong {
+  font-size: 20px;
+  line-height: 28px;
+}
+.point-md .content p {
+  font-size: 16px;
+  line-height: 24px;
+}
+.point-lg .content strong {
+  font-size: 18px;
+  line-height: 26px;
+}
+.point-lg .content p {
+  color: var(--color-text-primary);
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 700;
+}

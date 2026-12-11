@@ -19,3 +19,10 @@ export const CircleBlock: Story = {
   args: { numberStyle: "circle", display: "block" },
 };
 export const Point: Story = { args: { number: undefined, point: true } };
+
+export const PointMedium: Story = {
+  args: { number: undefined, point: true, pointSize: "md" },
+};
+export const PointLarge: Story = {
+  args: { number: undefined, point: true, pointSize: "lg" },
+};
