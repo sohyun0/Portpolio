@@ -1,0 +1,16 @@
+import { ArrowUp } from "lucide-react";
+
+import styles from "./style.module.css";
+
+import type { ButtonHTMLAttributes } from "react";
+
+type TopButtonProps = ButtonHTMLAttributes<HTMLButtonElement>;
+
+export function TopButton({ type = "button", ...props }: TopButtonProps) {
+  return (
+    <button type={type} className={styles.button} {...props}>
+      <span>TOP</span>
+      <ArrowUp size={24} strokeWidth={2} aria-hidden="true" />
+    </button>
+  );
+}

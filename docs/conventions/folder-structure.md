@@ -45,6 +45,12 @@ ESLint는 별칭 경로의 계층 역참조를 검사한다. 상대 경로로 �
 - 폴더 이름이 곧 모듈 이름이므로 컴포넌트는 `PascalCase`, 훅은 `useXxx` 로 짓는다. (세부 규칙은 [naming.md](./naming.md))
 - Server Action 은 예외로 `camelCase.ts` 파일을 쓴다. (예: `cache.ts`)
 
+## 스타일 관리
+
+- 전역 CSS와 공통 디자인 토큰 CSS는 `src/shared/styles/`에 모은다. 앱과 Storybook은 같은 전역 스타일을 불러온다.
+- 직접 제공하는 글꼴의 `@font-face`는 `src/shared/styles/fonts.css`에서 관리하고 출처와 굵기별 파일을 확인한 뒤 등록한다.
+- CSS Modules는 해당 컴포넌트 폴더에 둔다. 전역 CSS를 이동할 때 Tailwind `source()`의 상대 경로와 토큰 import 경로를 함께 확인한다.
+
 ## 타입 공유
 
 - 한 파일 안에서만 쓰는 타입은 그 파일에 둔다. (컴포넌트 Props 는 컴포넌트 바로 위)

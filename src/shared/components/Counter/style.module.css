@@ -1,0 +1,9 @@
+.counter {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: var(--portfolio-gray-600);
+  font:
+    800 14px/20px "SUIT Variable",
+    sans-serif;
+}
