@@ -61,7 +61,10 @@ export function MainPage() {
                   >
                     프로젝트 살펴보기
                   </Button>
-                  <a className={styles.textLink} href="#about">
+                  <a
+                    className={`${styles.textLink} type-subheading-s`}
+                    href="#about"
+                  >
                     소개 보기 <Icon name="arrow-down" size="sm" />
                   </a>
                 </div>
@@ -196,7 +199,11 @@ export function MainPage() {
         </section>
       </main>
       <Footer variant="main" />
-      <a className={styles.top} href="#home-page" aria-label="페이지 맨 위로">
+      <a
+        className={`${styles.top} font-point type-top`}
+        href="#home-page"
+        aria-label="페이지 맨 위로"
+      >
         TOP <Icon name="arrow-up" />
       </a>
     </div>

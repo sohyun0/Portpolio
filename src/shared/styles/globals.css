@@ -14,3 +14,13 @@ html {
     scroll-behavior: auto;
   }
 }
+
+/* Figma의 스타일 미연결 TOP 문구: Outfit 16px / 140%, 700. */
+@utility font-point {
+  font-family: var(--font-outfit, "Outfit"), sans-serif;
+}
+@utility type-top {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.4;
+}

@@ -66,7 +66,11 @@ export function Header() {
           <ul className={styles.navigation}>
             {navigation.map(({ label, href }) => (
               <li key={href}>
-                <Link href={href} onClick={() => setOpen(false)}>
+                <Link
+                  className="type-subheading-s"
+                  href={href}
+                  onClick={() => setOpen(false)}
+                >
                   {label}
                   {label === "CONTACT" && (
                     <Icon name="arrow-up-right" size="sm" />

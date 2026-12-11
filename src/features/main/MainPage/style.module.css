@@ -48,8 +48,6 @@
   align-items: center;
   gap: 1rem;
   color: var(--color-text-primary);
-  font-size: 1rem;
-  font-weight: 700;
   text-decoration: none;
 }
 .strip {
@@ -123,7 +121,6 @@
   border-radius: 1.875rem;
   background: var(--portfolio-primary-blue-500);
   color: var(--color-text-inverse);
-  font: 700 1rem/1.4 var(--font-outfit, sans-serif);
   text-decoration: none;
 }
 .page :global(.home-reveal-pending) {
