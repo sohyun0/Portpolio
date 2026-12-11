@@ -1,5 +1,24 @@
 {
-  "Global": {},
+  "Global": {
+    "fontWeights": {
+      "suit-variable-7": {
+        "$type": "fontWeights",
+        "$value": "Medium"
+      },
+      "outfit-8": {
+        "$type": "fontWeights",
+        "$value": "Regular"
+      },
+      "ibm-plex-mono-9": {
+        "$type": "fontWeights",
+        "$value": "Medium"
+      },
+      "outfit-10": {
+        "$type": "fontWeights",
+        "$value": "Bold"
+      }
+    }
+  },
   "Portfolio / Primitives/Mode 1": {
     "primary-blue": {
       "50": {
