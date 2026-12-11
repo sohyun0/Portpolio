@@ -1,4 +1,5 @@
 import { ArrowLeft, ArrowRight } from "lucide-react";
+import { expect, fn, userEvent } from "storybook/test";
 
 import { Button } from ".";
 
@@ -21,6 +22,22 @@ type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {};
 export const Round: Story = { args: { shape: "round" } };
+export const ExternalLink: Story = {
+  args: { as: "a", href: "https://example.com", children: "외부 사이트" },
+};
+export const InternalLink: Story = {
+  args: { as: "link", href: "/projects", children: "프로젝트" },
+};
+export const Disabled: Story = { args: { disabled: true } };
+export const Keyboard: Story = {
+  args: { onClick: fn() },
+  play: async ({ canvas, args }) => {
+    const button = canvas.getByRole("button", { name: "프로젝트 살펴보기" });
+    button.focus();
+    await userEvent.keyboard("{Enter}");
+    await expect(args.onClick).toHaveBeenCalledTimes(1);
+  },
+};
 export const LeftIcon: Story = {
   args: { icon: <ArrowLeft />, iconPosition: "left" },
 };
