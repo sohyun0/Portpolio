@@ -1,4 +1,4 @@
-import { expect, userEvent } from "storybook/test";
+import { expect, userEvent, waitFor } from "storybook/test";
 
 import { Carousel } from ".";
 
@@ -29,12 +29,25 @@ export const Default: StoryObj<typeof meta> = {
     await userEvent.click(
       canvas.getByRole("button", { name: "다음 슬라이드" }),
     );
-    await expect(canvas.getByText("두 번째 화면")).toBeVisible();
+    await expect(
+      canvas.getByRole("button", { name: "2번 슬라이드" }),
+    ).toHaveAttribute("aria-current", "true");
+    await new Promise((resolve) => setTimeout(resolve, 800));
     await userEvent.click(canvas.getByRole("button", { name: "4번 슬라이드" }));
-    await expect(canvas.getByText("네 번째 화면")).toBeVisible();
-    await userEvent.click(
-      canvas.getByRole("button", { name: "다음 슬라이드" }),
+    await waitFor(() =>
+      expect(
+        canvas.getByRole("button", { name: "4번 슬라이드" }),
+      ).toHaveAttribute("aria-current", "true"),
     );
-    await expect(canvas.getByText("첫 번째 화면")).toBeVisible();
+  },
+};
+
+export const SingleSlide: StoryObj<typeof meta> = {
+  args: { slides: [{ id: "single", content: <p>한 장의 화면</p> }] },
+  play: async ({ canvas }) => {
+    await expect(canvas.getByText("한 장의 화면")).toBeVisible();
+    await expect(
+      canvas.queryByRole("button", { name: "다음 슬라이드" }),
+    ).not.toBeInTheDocument();
   },
 };

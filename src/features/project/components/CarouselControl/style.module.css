@@ -35,3 +35,11 @@
   display: flex;
   gap: 1.5rem;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .pages button {
+    transition:
+      width 200ms ease,
+      background-color 200ms ease;
+  }
+}
