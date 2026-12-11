@@ -22,7 +22,7 @@ export function SelectedWorkImage({ project, alt }: SelectedWorkImageProps) {
         src={images[project]}
         alt={alt}
         fill
-        sizes="(max-width: 900px) 100vw, 60vw"
+        sizes="(max-width: 56.25rem) 100vw, 60vw"
       />
     </div>
   );

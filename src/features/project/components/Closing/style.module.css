@@ -1,11 +1,24 @@
 .closing {
   margin: 0;
-  padding: 24px;
-  border: 1px solid var(--portfolio-primary-blue-200);
-  border-radius: 12px;
+  padding: 1.5rem;
+  border: 0.0625rem solid var(--portfolio-primary-blue-200);
+  border-radius: 0.75rem;
   background: var(--portfolio-primary-blue-50);
   color: var(--color-text-primary);
-  font-size: 20px;
-  line-height: 32px;
+  font-size: 1.25rem;
+  line-height: 2rem;
   overflow-wrap: anywhere;
+}
+@media (max-width: 64rem) {
+  .closing {
+    padding: 1.25rem;
+    font-size: 1.125rem;
+    line-height: 1.5;
+  }
+}
+@media (max-width: 36rem) {
+  .closing {
+    padding: 1rem;
+    font-size: 1rem;
+  }
 }

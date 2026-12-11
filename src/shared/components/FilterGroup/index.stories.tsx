@@ -36,7 +36,7 @@ export const LongLabels: Story = {
   },
   decorators: [
     (Story) => (
-      <div style={{ width: 200, maxWidth: "100%" }}>
+      <div style={{ width: "12.5rem", maxWidth: "100%" }}>
         <Story />
       </div>
     ),

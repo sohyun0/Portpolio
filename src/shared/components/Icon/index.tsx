@@ -40,12 +40,12 @@ type IconProps = {
 };
 
 export function Icon({ name, size = "md", label, className }: IconProps) {
-  const pixels = size === "sm" ? 18 : 24;
+  const iconSize = size === "sm" ? "1.125rem" : "1.5rem";
   if (name === "github")
     return (
       <span
         className={`${styles.github} ${className ?? ""}`}
-        style={{ width: pixels, height: pixels }}
+        style={{ width: iconSize, height: iconSize }}
         role={label ? "img" : undefined}
         aria-label={label}
         aria-hidden={label ? undefined : true}
@@ -55,7 +55,7 @@ export function Icon({ name, size = "md", label, className }: IconProps) {
   return (
     <IconComponent
       className={className}
-      size={pixels}
+      size={iconSize}
       strokeWidth={size === "sm" ? 1.5 : 2}
       role={label ? "img" : undefined}
       aria-label={label}

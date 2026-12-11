@@ -4,7 +4,7 @@ import { MockupFrame } from ".";
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
 const sample = (
   <MockupImage>
-    <div style={{ height: 120, background: "#dfe7ff" }} />
+    <div style={{ height: "7.5rem", background: "#dfe7ff" }} />
   </MockupImage>
 );
 const meta = {

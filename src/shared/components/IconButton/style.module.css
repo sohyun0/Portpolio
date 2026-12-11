@@ -1,8 +1,8 @@
 .button {
   display: inline-grid;
   place-items: center;
-  border: 1px solid var(--portfolio-gray-300);
-  border-radius: 6px;
+  border: 0.0625rem solid var(--portfolio-gray-300);
+  border-radius: 0.375rem;
   background: transparent;
   color: var(--portfolio-gray-900);
   cursor: pointer;
@@ -11,20 +11,20 @@
   display: inline-flex;
 }
 .sm {
-  padding: 4px;
+  padding: 0.25rem;
 }
 .sm span,
 .sm svg {
-  width: 18px;
-  height: 18px;
+  width: 1.125rem;
+  height: 1.125rem;
 }
 .md {
-  padding: 6px;
+  padding: 0.375rem;
 }
 .md span,
 .md svg {
-  width: 24px;
-  height: 24px;
+  width: 1.5rem;
+  height: 1.5rem;
 }
 .button:hover:not(:disabled) {
   background: var(--portfolio-gray-100);
@@ -35,8 +35,8 @@
   border-color: var(--portfolio-gray-600);
 }
 .button:focus-visible {
-  outline: 2px solid var(--color-primary-focus);
-  outline-offset: 3px;
+  outline: 0.125rem solid var(--color-primary-focus);
+  outline-offset: 0.1875rem;
 }
 .button:disabled {
   opacity: 0.5;

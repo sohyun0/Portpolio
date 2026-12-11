@@ -3,38 +3,38 @@
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  gap: 16px;
-  padding: 0 16px;
+  gap: 1rem;
+  padding: 0 1rem;
 }
 .counter {
   color: var(--color-text-secondary);
   font:
-    400 16px/24px var(--font-outfit, "Outfit"),
+    400 1rem/1.5rem var(--font-outfit, "Outfit"),
     sans-serif;
 }
 .pages {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 0.75rem;
 }
 .pages button {
-  width: 15px;
-  height: 15px;
+  width: 0.9375rem;
+  height: 0.9375rem;
   padding: 0;
   border: 0;
-  border-radius: 12px;
+  border-radius: 0.75rem;
   background: var(--portfolio-gray-300);
   cursor: pointer;
 }
 .pages button[aria-current] {
-  width: 36px;
+  width: 2.25rem;
   background: var(--color-primary-default);
 }
 .pages button:focus-visible {
-  outline: 2px solid var(--color-primary-focus);
-  outline-offset: 3px;
+  outline: 0.125rem solid var(--color-primary-focus);
+  outline-offset: 0.1875rem;
 }
 .buttons {
   display: flex;
-  gap: 24px;
+  gap: 1.5rem;
 }

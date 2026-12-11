@@ -23,7 +23,7 @@ export function ContactLink({
         kind === "email" ? (
           <Mail
             className={styles.leadingIcon}
-            size={18}
+            size="1.125rem"
             strokeWidth={1.5}
             aria-hidden="true"
           />
@@ -37,7 +37,7 @@ export function ContactLink({
       )}
       <span className={styles.value}>{children}</span>
       {variant === "icon" && (
-        <ArrowUpRight size={18} strokeWidth={1.5} aria-hidden="true" />
+        <ArrowUpRight size="1.125rem" strokeWidth={1.5} aria-hidden="true" />
       )}
     </a>
   );

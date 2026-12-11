@@ -18,7 +18,7 @@ export function SearchBar({ label, ...inputProps }: SearchBarProps) {
         className={styles.input}
       />
       <button className={styles.submit} type="submit" aria-label="검색">
-        <Search aria-hidden="true" size={18} strokeWidth={1.5} />
+        <Search aria-hidden="true" size="1.125rem" strokeWidth={1.5} />
       </button>
     </div>
   );

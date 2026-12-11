@@ -25,7 +25,7 @@ export const Label: Story = {
   args: { variant: "label" },
   decorators: [
     (Story) => (
-      <div style={{ background: "#171e1e", padding: 16 }}>
+      <div style={{ background: "#171e1e", padding: "1rem" }}>
         <Story />
       </div>
     ),

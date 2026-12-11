@@ -1,9 +1,9 @@
 .item {
   display: flex;
   align-items: center;
-  gap: 24px;
-  padding: 12px 16px;
-  border-radius: 8px;
+  gap: 1.5rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.5rem;
   background: var(--portfolio-background-neutral-canvas);
 }
 .point,
@@ -11,26 +11,26 @@
   background: var(--portfolio-primary-blue-50);
 }
 .item strong {
-  flex: 0 0 150px;
-  line-height: 24px;
+  flex: 0 0 9.375rem;
+  line-height: 1.5rem;
 }
 .description {
   flex: 1;
   min-width: 0;
   color: var(--color-text-secondary);
-  line-height: 24px;
+  line-height: 1.5rem;
   overflow-wrap: anywhere;
 }
 .count {
   color: var(--color-primary-default);
-  font-size: 18px;
+  font-size: 1.125rem;
   font-weight: 700;
   white-space: nowrap;
 }
 .point-block {
   flex-direction: column;
   align-items: stretch;
-  gap: 24px;
+  gap: 1.5rem;
 }
 .point-block > strong {
   flex-basis: auto;
@@ -38,16 +38,16 @@
 .detail {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 0.625rem;
   min-width: 0;
 }
 .detail strong {
-  flex: 0 0 150px;
+  flex: 0 0 9.375rem;
 }
-@media (max-width: 575px) {
+@media (max-width: 35.9375rem) {
   .item {
     flex-wrap: wrap;
-    gap: 8px 16px;
+    gap: 0.5rem 1rem;
   }
   .item > strong {
     flex-basis: 100%;

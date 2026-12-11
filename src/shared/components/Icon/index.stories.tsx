@@ -30,11 +30,11 @@ export const Default: Story = {};
 export const Small: Story = { args: { size: "sm" } };
 export const Gallery: Story = {
   render: () => (
-    <div style={{ display: "flex", flexWrap: "wrap", gap: 24 }}>
+    <div style={{ display: "flex", flexWrap: "wrap", gap: "1.5rem" }}>
       {names.map((name) => (
         <div
           key={name}
-          style={{ display: "grid", justifyItems: "center", gap: 8 }}
+          style={{ display: "grid", justifyItems: "center", gap: "0.5rem" }}
         >
           <Icon name={name} />
           <small>{name}</small>

@@ -1,19 +1,19 @@
 .menu {
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  max-width: 184px;
+  gap: 0.75rem;
+  max-width: 11.5rem;
 }
 .menu p {
   margin: 0;
   font:
-    600 16px/24px var(--font-outfit, "Outfit"),
+    600 1rem/1.5rem var(--font-outfit, "Outfit"),
     sans-serif;
 }
 .menu ul {
   display: flex;
   flex-direction: column;
-  gap: 12px;
+  gap: 0.75rem;
   margin: 0;
   padding: 0;
   list-style: none;
