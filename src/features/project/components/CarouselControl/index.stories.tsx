@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useArgs } from "storybook/preview-api";
 
 import { CarouselControl } from ".";
 
@@ -8,8 +8,10 @@ const meta = {
   component: CarouselControl,
   args: { index: 0, total: 4, onSelect: () => {} },
   render: function Render(args) {
-    const [index, setIndex] = useState(args.index);
-    return <CarouselControl {...args} index={index} onSelect={setIndex} />;
+    const [, updateArgs] = useArgs();
+    return (
+      <CarouselControl {...args} onSelect={(index) => updateArgs({ index })} />
+    );
   },
 } satisfies Meta<typeof CarouselControl>;
 export default meta;

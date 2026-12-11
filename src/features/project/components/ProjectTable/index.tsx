@@ -5,6 +5,7 @@ type ProjectTableProps = {
   caption: string;
   headers?: string[];
   rows: {
+    id: string;
     label: string;
     cells: ReactNode[];
     line?: "top" | "bottom" | "none";
@@ -37,9 +38,9 @@ export function ProjectTable({
           </thead>
         )}
         <tbody>
-          {rows.map((row, index) => (
+          {rows.map((row) => (
             <tr
-              key={`${row.label}-${index}`}
+              key={row.id}
               className={row.line ? styles[`row-${row.line}`] : undefined}
             >
               <th scope="row">{row.label}</th>

@@ -20,6 +20,7 @@ export function Carousel({ slides, label }: CarouselProps) {
       className={styles.carousel}
     >
       <div
+        key={slides[index].id}
         role="group"
         aria-roledescription="slide"
         aria-label={`${index + 1} / ${slides.length}`}
