@@ -11,9 +11,9 @@ export function ProjectTitle({
 }: ProjectTitleProps) {
   return (
     <header className={styles.title}>
-      <p className={styles.eyebrow}>{eyebrow}</p>
-      <h1>{title}</h1>
-      <p className={styles.description}>{description}</p>
+      <p className={`${styles.eyebrow} type-caption-s-en`}>{eyebrow}</p>
+      <h1 className="type-heading-l">{title}</h1>
+      <p className={`${styles.description} type-body-l`}>{description}</p>
     </header>
   );
 }
