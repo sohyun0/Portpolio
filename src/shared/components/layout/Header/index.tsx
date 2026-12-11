@@ -18,7 +18,7 @@ export function Header() {
       <div className={styles.container}>
         <Link
           href="/"
-          aria-label="위소현 포트폴리오 홈"
+          aria-label="WI SOHYUN PORTFOLIO 홈"
           className={styles.home}
         >
           <Logo />
