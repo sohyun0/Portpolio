@@ -82,7 +82,7 @@ export const archiveProjects = [
     badge: "신규 구축",
     title: "전자랜드 SFA·CRM",
     description: "태블릿 업무 화면과 공통 템플릿",
-    date: "2022.07 ~ 11",
+    date: "2022.09 ~ 11",
   },
   {
     category: "업무 시스템",
@@ -111,12 +111,6 @@ export const archiveProjects = [
     title: "SK쉴더스",
     description: "홈페이지 퍼블리싱 및 유지보수",
     date: "2021.12 ~ 2025.03",
-  },
-  {
-    category: "커머스",
-    title: "미쉐린 직원몰",
-    description: "상품 탐색과 장착 정보를 담은 반응형 UI",
-    date: "2024.05 ~ 06",
   },
   {
     category: "브랜드·기업",
@@ -199,7 +193,7 @@ export const archiveProjects = [
     category: "브랜드·기업",
     badge: "신규 및 유지보수",
     title: "ADT캡스",
-    description: "홈페이지 퍼블리싱 / 유지보수",
+    description: "홈페이지 퍼블리싱 및 유지보수",
     date: "2020.07 ~ 2021.12",
   },
   {
@@ -213,14 +207,14 @@ export const archiveProjects = [
     category: "브랜드·기업",
     badge: "유지보수",
     title: "JCB 카드",
-    description: "홈페이지 퍼블리싱 / 유지보수",
+    description: "홈페이지 퍼블리싱 및 유지보수",
     date: "2020.05 ~ 2021.08",
   },
   {
     category: "커머스·브랜드·기업",
     badge: "신규 및 유지보수",
     title: "한국 머크",
-    description: "포인트몰과 파트너 홈페이지 퍼블리싱 / 유지보수",
+    description: "포인트몰과 파트너 홈페이지 퍼블리싱 및 유지보수",
     date: "2020.03 ~ 2022.06",
   },
   {

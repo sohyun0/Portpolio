@@ -12,25 +12,21 @@
   overflow-wrap: anywhere;
   white-space: pre-line;
 }
-.name {
+.card:not(.cover) .name {
   font-size: 1.5rem;
   font-weight: 900;
 }
 .eyebrow {
   margin-top: 3rem !important;
-  font-size: 1.25rem;
-  font-weight: 800;
 }
 .title {
   margin-top: 0.5rem !important;
+}
+.card:not(.cover) .title {
   font-size: 3rem;
   line-height: 4rem;
   font-weight: 800;
   letter-spacing: -0.0625rem;
-}
-.cover .name {
-  font-size: 3rem;
-  line-height: 4rem;
 }
 .cover .title {
   font-size: 1.25rem;
@@ -39,8 +35,6 @@
 .description {
   padding-top: 1.5rem;
   border-top: 0.0625rem solid var(--color-border-default);
-  font-size: 1.25rem;
-  line-height: 2rem;
 }
 @media (max-width: 35.9375rem) {
   .card {

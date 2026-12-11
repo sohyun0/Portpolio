@@ -18,7 +18,12 @@ export function Filter({
     <button
       type={type}
       aria-pressed={selected}
-      className={clsx(styles.filter, selected && styles.selected, className)}
+      className={clsx(
+        styles.filter,
+        "type-body-m [@media(max-width:64rem)]:type-body-s",
+        selected && styles.selected,
+        className,
+      )}
       {...props}
     />
   );

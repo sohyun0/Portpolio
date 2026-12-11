@@ -30,7 +30,11 @@ export function ProjectTable({
           <thead>
             <tr>
               {headers.map((header, index) => (
-                <th key={`${index}-${header}`} scope="col">
+                <th
+                  key={`${index}-${header}`}
+                  scope="col"
+                  className={size === "sm" ? "type-caption-s" : "type-body-m"}
+                >
                   {header}
                 </th>
               ))}
@@ -43,9 +47,21 @@ export function ProjectTable({
               key={row.id}
               className={row.line ? styles[`row-${row.line}`] : undefined}
             >
-              <th scope="row">{row.label}</th>
+              <th
+                scope="row"
+                className={
+                  size === "sm" ? "type-caption-s" : "type-subheading-s"
+                }
+              >
+                {row.label}
+              </th>
               {row.cells.map((cell, cellIndex) => (
-                <td key={cellIndex}>{cell}</td>
+                <td
+                  key={cellIndex}
+                  className={size === "sm" ? "type-caption-s" : "type-body-m"}
+                >
+                  {cell}
+                </td>
               ))}
             </tr>
           ))}

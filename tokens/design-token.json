@@ -914,6 +914,10 @@
       "outfit-9": {
         "$type": "fontWeights",
         "$value": "Bold"
+      },
+      "suit-variable-10": {
+        "$type": "fontWeights",
+        "$value": "SemiBold"
       }
     },
     "fontSize": {
@@ -1221,7 +1225,7 @@
         "$type": "typography",
         "$value": {
           "fontFamily": "{fontFamilies.suit-variable}",
-          "fontWeight": "{fontWeights.suit-variable-5}",
+          "fontWeight": "{fontWeights.suit-variable-10}",
           "lineHeight": "{lineHeights.13}",
           "fontSize": "{fontSize.2}",
           "letterSpacing": "{letterSpacing.8}",

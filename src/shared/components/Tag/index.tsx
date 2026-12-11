@@ -10,6 +10,14 @@ type TagProps = HTMLAttributes<HTMLSpanElement> & {
 
 export function Tag({ shape = "round", className, ...props }: TagProps) {
   return (
-    <span className={clsx(styles.tag, styles[shape], className)} {...props} />
+    <span
+      className={clsx(
+        styles.tag,
+        shape === "square" ? "type-caption-s-en" : "type-caption-m",
+        styles[shape],
+        className,
+      )}
+      {...props}
+    />
   );
 }

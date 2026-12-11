@@ -17,20 +17,33 @@ export function Step({
   point = false,
   pointSize = "sm",
 }: StepProps) {
+  const large = point ? pointSize === "md" : display === "block";
+  const titleType =
+    point && pointSize === "lg"
+      ? "type-subheading-m"
+      : large
+        ? "type-subheading-l"
+        : "type-subheading-s";
+  const descriptionType =
+    point && pointSize === "lg"
+      ? "type-subheading-l"
+      : large
+        ? "type-body-m"
+        : "type-body-s";
   return (
     <div
       className={`${styles.step} ${styles[display]} ${point ? `${styles.point} ${styles[`point-${pointSize}`]}` : ""}`}
     >
       {number && (
         <span
-          className={`${styles.number} ${numberStyle === "circle" ? styles.circle : ""}`}
+          className={`${styles.number} ${display === "block" ? "type-subheading-l-en" : ""} ${numberStyle === "circle" ? styles.circle : ""}`}
         >
           {number}
         </span>
       )}
       <div className={styles.content}>
-        <strong>{title}</strong>
-        <p>{description}</p>
+        <strong className={titleType}>{title}</strong>
+        <p className={descriptionType}>{description}</p>
       </div>
     </div>
   );

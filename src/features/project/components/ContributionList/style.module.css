@@ -12,19 +12,15 @@
 }
 .item strong {
   flex: 0 0 9.375rem;
-  line-height: 1.5rem;
 }
 .description {
   flex: 1;
   min-width: 0;
   color: var(--color-text-secondary);
-  line-height: 1.5rem;
   overflow-wrap: anywhere;
 }
 .count {
   color: var(--color-primary-default);
-  font-size: 1.125rem;
-  font-weight: 700;
   white-space: nowrap;
 }
 .point-block {

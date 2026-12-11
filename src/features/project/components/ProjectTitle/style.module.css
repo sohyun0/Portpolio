@@ -12,20 +12,6 @@
 }
 .eyebrow {
   color: var(--color-primary-default);
-  font:
-    700 0.75rem/1.125rem var(--font-outfit, "Outfit"),
-    sans-serif;
-  letter-spacing: 0.075rem;
-}
-.title h1 {
-  font-size: 3rem;
-  line-height: 4rem;
-  font-weight: 900;
-  letter-spacing: -0.0625rem;
-}
-.description {
-  font-size: 1.25rem;
-  line-height: 2rem;
 }
 @media (max-width: 35.9375rem) {
   .title h1 {

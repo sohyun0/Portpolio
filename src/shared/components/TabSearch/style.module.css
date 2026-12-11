@@ -13,12 +13,4 @@
   align-items: center;
   gap: 0.375rem;
   color: var(--portfolio-gray-900);
-  font:
-    500 0.875rem/1.25rem "SUIT Variable",
-    sans-serif;
-}
-.count strong {
-  font:
-    600 1rem/1.5rem var(--font-outfit, "Outfit"),
-    sans-serif;
 }

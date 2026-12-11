@@ -7,7 +7,7 @@ import { Icon } from "@/shared/components/Icon";
 import { TabFilter } from "@/shared/components/TabFilter";
 import { TabSearch } from "@/shared/components/TabSearch";
 
-import { archiveProjects } from "../../constants";
+import { archiveProjects, selectedProjects } from "../../constants";
 import { ArchiveCard } from "../ArchiveCard";
 import styles from "./style.module.css";
 
@@ -83,12 +83,32 @@ export function ProjectArchive() {
         <div className={styles.grid}>
           {visible.map((project) => (
             <div key={project.title} data-home-reveal>
-              <ArchiveCard {...project} />
+              <ArchiveCard
+                {...project}
+                href={
+                  selectedProjects.find((item) => item.title === project.title)
+                    ?.href ?? `/projects/${project.title}`
+                }
+              />
             </div>
           ))}
         </div>
       ) : (
         <p className={styles.empty}>검색 결과가 없습니다.</p>
+      )}
+      {results.length > 0 && (
+        <p
+          className={`${styles.progress} type-subheading-xs`}
+          aria-live="polite"
+          aria-atomic="true"
+        >
+          <span aria-hidden="true">
+            {visible.length} / {results.length}
+          </span>
+          <span className={styles.srOnly}>
+            {results.length}개 중 {visible.length}개 표시
+          </span>
+        </p>
       )}
       {results.length > initialCount && (
         <div className={styles.more}>

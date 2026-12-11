@@ -15,7 +15,8 @@
 .card:has(a):hover,
 .card:focus-within {
   background: var(--color-surface-default);
-  box-shadow: 0 0.125rem 0.2125rem #171e1e40;
+  border-color: transparent;
+  box-shadow: var(--shadow-default);
 }
 .top {
   display: flex;
@@ -23,9 +24,6 @@
   flex-wrap: wrap;
   gap: 0.625rem;
   color: var(--portfolio-primary-blue-800);
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  font-weight: 800;
 }
 .content {
   display: flex;
@@ -40,9 +38,6 @@
 }
 .content h3 {
   color: var(--color-text-primary);
-  font-size: 1.125rem;
-  line-height: 1.625rem;
-  font-weight: 700;
 }
 .content a {
   color: inherit;
@@ -58,11 +53,13 @@
   outline: 0.125rem solid var(--color-primary-focus);
   outline-offset: 0.25rem;
 }
+.card:has(a):hover .content h3,
+.card:focus-within .content h3 {
+  font-weight: 900;
+}
 .content p,
 .bottom {
   color: var(--color-text-secondary);
-  font-size: 0.875rem;
-  line-height: 1.375rem;
 }
 .bottom {
   display: flex;
@@ -76,8 +73,6 @@
   display: flex;
   align-items: center;
   gap: 1rem;
-  font-size: 1rem;
-  font-weight: 700;
   visibility: hidden;
 }
 .card:has(a):hover .action,

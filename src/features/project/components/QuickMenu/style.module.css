@@ -6,9 +6,6 @@
 }
 .menu p {
   margin: 0;
-  font:
-    600 1rem/1.5rem var(--font-outfit, "Outfit"),
-    sans-serif;
 }
 .menu ul {
   display: flex;

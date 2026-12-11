@@ -16,11 +16,17 @@ export function BannerCard({
   return (
     <div className={`${styles.card} ${cover ? styles.cover : ""}`}>
       <div>
-        <p className={styles.name}>{name}</p>
-        {eyebrow && <p className={styles.eyebrow}>{eyebrow}</p>}
-        <p className={styles.title}>{title}</p>
+        <p className={`${styles.name} ${cover ? "type-heading-l" : ""}`}>
+          {name}
+        </p>
+        {eyebrow && (
+          <p className={`${styles.eyebrow} type-heading-xxs`}>{eyebrow}</p>
+        )}
+        <p className={`${styles.title} ${cover ? "type-subheading-l" : ""}`}>
+          {title}
+        </p>
       </div>
-      <p className={styles.description}>{description}</p>
+      <p className={`${styles.description} type-body-l`}>{description}</p>
     </div>
   );
 }

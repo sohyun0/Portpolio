@@ -26,11 +26,16 @@ export function SelectedWorkCard({
     <article className={`${styles.card} ${styles[imagePosition]}`}>
       <div className={styles.image}>{image}</div>
       <div className={styles.content}>
-        <p className={styles.category}>{category}</p>
-        <h3>{href ? <Link href={href}>{title}</Link> : title}</h3>
-        <p className={styles.description}>{description}</p>
+        <p className={`${styles.category} type-caption-s`}>{category}</p>
+        <h3 className="type-heading-s">
+          {href ? <Link href={href}>{title}</Link> : title}
+        </h3>
+        <p className={`${styles.description} type-body-s`}>{description}</p>
         {href && (
-          <span className={styles.action} aria-hidden="true">
+          <span
+            className={`${styles.action} type-subheading-s`}
+            aria-hidden="true"
+          >
             구현 과정과 사례 보기 <Icon name="arrow-right" size="sm" />
           </span>
         )}

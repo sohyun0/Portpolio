@@ -23,8 +23,8 @@ export function TabSearch({
   return (
     <div className={styles.container}>
       <span className={styles.count}>
-        <span>{label}</span>
-        <strong>{count}</strong>
+        <span className="type-caption-m">{label}</span>
+        <strong className="type-subheading-s-en">{count}</strong>
       </span>
       <form role="search" onSubmit={onSubmit}>
         <SearchBar {...searchProps} label={searchLabel} />

@@ -22,24 +22,14 @@
 }
 .icon {
   color: var(--color-text-primary);
-  font:
-    400 1rem/1.5rem var(--font-outfit, "Outfit"),
-    sans-serif;
 }
 .label {
   color: var(--color-text-inverse);
-  font:
-    700 0.75rem/1.125rem var(--font-outfit, "Outfit"),
-    sans-serif;
-  letter-spacing: 0.075rem;
 }
 .label .value {
   min-width: 0;
   overflow-wrap: anywhere;
   color: var(--portfolio-gray-300);
-  font:
-    500 0.875rem/1.25rem "SUIT Variable",
-    sans-serif;
 }
 .icon .value {
   min-width: 0;

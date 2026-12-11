@@ -23,7 +23,11 @@ export function TextButton({
     </span>
   ) : null;
   return (
-    <button type={type} className={clsx(styles.button, className)} {...props}>
+    <button
+      type={type}
+      className={clsx(styles.button, "type-subheading-s", className)}
+      {...props}
+    >
       {iconPosition === "left" && iconElement}
       {children}
       {iconPosition === "right" && iconElement}

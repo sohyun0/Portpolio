@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 
-import { selectedProjects } from "@/features/main";
+import { archiveProjects, selectedProjects } from "@/features/main";
 import { Container } from "@/shared/components/Container";
 import { Footer } from "@/shared/layout/Footer";
 
@@ -12,8 +12,12 @@ export default async function ProjectPlaceholder({
 }) {
   const { slug } = await params;
   const index = selectedProjects.findIndex((item) => item.project === slug);
-  if (index === -1) notFound();
-  const project = selectedProjects[index];
+  const project =
+    selectedProjects[index] ??
+    archiveProjects.find(
+      (item) => item.title === slug || encodeURIComponent(item.title) === slug,
+    );
+  if (!project) notFound();
   const nextProject = selectedProjects[(index + 1) % selectedProjects.length];
   return (
     <>

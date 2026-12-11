@@ -7,9 +7,6 @@
   border-bottom: 0.0625rem solid transparent;
   background: transparent;
   color: var(--color-text-primary);
-  font:
-    700 1rem/1.5rem "SUIT Variable",
-    sans-serif;
   cursor: pointer;
 }
 .button:hover {

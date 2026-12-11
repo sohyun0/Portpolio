@@ -2,7 +2,6 @@
   display: flex;
   gap: 0.625rem;
   min-width: 0;
-  line-height: 1.5rem;
 }
 .block {
   flex-direction: column;
@@ -13,12 +12,6 @@
 .information dt {
   flex: none;
   color: var(--color-text-primary);
-  font-weight: 700;
-}
-.block dt {
-  font-size: 0.875rem;
-  line-height: 1.25rem;
-  font-weight: 800;
 }
 .information dd {
   min-width: 0;

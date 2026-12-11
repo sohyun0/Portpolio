@@ -18,7 +18,15 @@ export function ContactLink({
   ...props
 }: ContactLinkProps) {
   return (
-    <a className={clsx(styles.link, styles[variant], className)} {...props}>
+    <a
+      className={clsx(
+        styles.link,
+        styles[variant],
+        variant === "icon" && "type-body-m-en",
+        className,
+      )}
+      {...props}
+    >
       {variant === "icon" ? (
         kind === "email" ? (
           <Mail
@@ -31,11 +39,15 @@ export function ContactLink({
           <span className={styles.githubIcon} aria-hidden="true" />
         )
       ) : (
-        <span className={styles.label}>
+        <span className={`${styles.label} type-caption-s-en`}>
           {kind === "email" ? "EMAIL" : "GITHUB"}
         </span>
       )}
-      <span className={styles.value}>{children}</span>
+      <span
+        className={clsx(styles.value, variant === "label" && "type-caption-m")}
+      >
+        {children}
+      </span>
       {variant === "icon" && (
         <ArrowUpRight size="1.125rem" strokeWidth={1.5} aria-hidden="true" />
       )}

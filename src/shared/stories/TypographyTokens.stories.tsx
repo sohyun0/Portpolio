@@ -50,8 +50,9 @@ function TypographySample({ token }: { token: Token }) {
         </p>
       </div>
       <p className="mt-3 text-xs text-gray-600">
-        {style.fontFamily} · {style.fontSize} · {style.fontWeight} · 행간{" "}
-        {style.lineHeight} · 자간 {style.letterSpacing}
+        {style.fontFamily ?? "SUIT Variable (기본 글꼴)"} · {style.fontSize} ·{" "}
+        {style.fontWeight} · 행간 {style.lineHeight} · 자간{" "}
+        {style.letterSpacing}
       </p>
     </article>
   );

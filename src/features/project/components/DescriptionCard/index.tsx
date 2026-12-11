@@ -17,9 +17,17 @@ export function DescriptionCard({
 }: DescriptionCardProps) {
   return (
     <section className={`${styles.card} ${styles[size]} ${styles[variant]}`}>
-      {eyebrow && <p className={styles.eyebrow}>{eyebrow}</p>}
-      <h3>{title}</h3>
-      <div className={styles.content}>{children}</div>
+      {eyebrow && (
+        <p className={`${styles.eyebrow} type-subheading-xs`}>{eyebrow}</p>
+      )}
+      <h3 className={size === "sm" ? "type-subheading-m" : "type-subheading-l"}>
+        {title}
+      </h3>
+      <div
+        className={`${styles.content} ${size === "sm" ? "type-body-s" : "type-body-m"}`}
+      >
+        {children}
+      </div>
     </section>
   );
 }
