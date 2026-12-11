@@ -20,3 +20,5 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 export const ImageLeft: Story = {};
 export const ImageRight: Story = { args: { imagePosition: "right" } };
+
+export const WithoutLink: Story = { args: { href: undefined } };

@@ -10,7 +10,7 @@ type ArchiveCardProps = {
   title: string;
   description: string;
   date: string;
-  href: string;
+  href?: string;
   badge?: string;
   variant?: "line" | "background";
 };
@@ -30,16 +30,16 @@ export function ArchiveCard({
         {badge && <Badge>{badge}</Badge>}
       </div>
       <div className={styles.content}>
-        <h3>
-          <Link href={href}>{title}</Link>
-        </h3>
+        <h3>{href ? <Link href={href}>{title}</Link> : title}</h3>
         <p>{description}</p>
       </div>
       <div className={styles.bottom}>
         <span>{date}</span>
-        <span className={styles.action} aria-hidden="true">
-          프로젝트 보기 <Icon name="arrow-right" size="sm" />
-        </span>
+        {href && (
+          <span className={styles.action} aria-hidden="true">
+            프로젝트 보기 <Icon name="arrow-right" size="sm" />
+          </span>
+        )}
       </div>
     </article>
   );

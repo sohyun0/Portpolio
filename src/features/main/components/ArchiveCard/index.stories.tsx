@@ -19,3 +19,5 @@ export const Background: Story = { args: { variant: "background" } };
 export const WithBadge: Story = {
   args: { variant: "background", badge: "팀 프로젝트" },
 };
+
+export const WithoutLink: Story = { args: { href: undefined } };
