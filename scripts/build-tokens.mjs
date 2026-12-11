@@ -117,7 +117,10 @@ function color(value, chain) {
 }
 
 function length(value, name, percentUnit) {
-  if (typeof value === "number" && Number.isFinite(value)) return `${value}px`;
+  if (typeof value === "number" && Number.isFinite(value))
+    return `${value / 16}rem`;
+  if (typeof value === "string" && /^-?(?:\d+\.?\d*|\.\d+)px$/.test(value))
+    return `${Number.parseFloat(value) / 16}rem`;
   if (
     typeof value === "string" &&
     /^-?(?:\d+\.?\d*|\.\d+)(px|rem|em)$/.test(value)
