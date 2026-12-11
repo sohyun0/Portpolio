@@ -19,6 +19,7 @@ export function MainPage() {
       <HomeMotion />
       <main>
         <section
+          id="hero"
           className={`${styles.hero} ${styles.snap}`}
           aria-labelledby="hero-title"
         >

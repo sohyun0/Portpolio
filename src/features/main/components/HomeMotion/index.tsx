@@ -4,23 +4,68 @@ import { useEffect } from "react";
 
 export function HomeMotion() {
   useEffect(() => {
-    const enableSnap = () =>
-      document.documentElement.classList.add("home-snap-active");
-    const disableSnap = () =>
-      document.documentElement.classList.remove("home-snap-active");
-    window.addEventListener("wheel", enableSnap, { passive: true });
-    window.addEventListener("touchstart", enableSnap, { passive: true });
-    window.addEventListener("resize", disableSnap);
-    if (
-      window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
-      !("IntersectionObserver" in window)
-    )
-      return () => {
-        window.removeEventListener("wheel", enableSnap);
-        window.removeEventListener("touchstart", enableSnap);
-        window.removeEventListener("resize", disableSnap);
-        disableSnap();
-      };
+    const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+    let timer: ReturnType<typeof setTimeout> | undefined;
+    let userScrolling = false;
+    let previousY = window.scrollY;
+    let direction = 0;
+    const markUserScroll = () => {
+      userScrolling = true;
+    };
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (["ArrowDown", "PageDown", " "].includes(event.key)) markUserScroll();
+    };
+    const cancelScroll = () => {
+      userScrolling = false;
+      clearTimeout(timer);
+      previousY = window.scrollY;
+    };
+    const onScroll = () => {
+      const currentY = window.scrollY;
+      if (!userScrolling || reducedMotion.matches) {
+        previousY = currentY;
+        return;
+      }
+      if (currentY !== previousY) direction = Math.sign(currentY - previousY);
+      previousY = currentY;
+      clearTimeout(timer);
+      timer = setTimeout(() => {
+        userScrolling = false;
+        if (direction <= 0 || reducedMotion.matches) return;
+        for (const [currentId, nextId] of [
+          ["hero", "about"],
+          ["about", "project"],
+        ]) {
+          const current = document.getElementById(currentId);
+          const next = document.getElementById(nextId);
+          if (!current || !next) continue;
+          const start = current.getBoundingClientRect().top + window.scrollY;
+          const end = next.getBoundingClientRect().top + window.scrollY;
+          if (
+            window.scrollY > start + current.offsetHeight / 2 &&
+            window.scrollY < end
+          ) {
+            window.scrollTo({ top: end, behavior: "smooth" });
+            break;
+          }
+        }
+      }, 150);
+    };
+    window.addEventListener("wheel", markUserScroll, { passive: true });
+    window.addEventListener("touchmove", markUserScroll, { passive: true });
+    window.addEventListener("keydown", onKeyDown);
+    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("resize", cancelScroll);
+    const cleanupScroll = () => {
+      window.removeEventListener("wheel", markUserScroll);
+      window.removeEventListener("touchmove", markUserScroll);
+      window.removeEventListener("keydown", onKeyDown);
+      window.removeEventListener("scroll", onScroll);
+      window.removeEventListener("resize", cancelScroll);
+      clearTimeout(timer);
+    };
+    if (reducedMotion.matches || !("IntersectionObserver" in window))
+      return cleanupScroll;
     const elements =
       document.querySelectorAll<HTMLElement>("[data-home-reveal]");
     const observer = new IntersectionObserver(
@@ -57,10 +102,7 @@ export function HomeMotion() {
     const page = document.getElementById("home-page");
     if (page) mutations.observe(page, { childList: true, subtree: true });
     return () => {
-      window.removeEventListener("wheel", enableSnap);
-      window.removeEventListener("touchstart", enableSnap);
-      window.removeEventListener("resize", disableSnap);
-      disableSnap();
+      cleanupScroll();
       mutations.disconnect();
       observer.disconnect();
       document

@@ -5,7 +5,6 @@
   display: flex;
   align-items: center;
   min-height: 100svh;
-  scroll-snap-align: start;
 }
 .heroInner {
   display: flex;
