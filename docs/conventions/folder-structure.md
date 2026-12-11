@@ -49,6 +49,7 @@ ESLint는 별칭 경로의 계층 역참조를 검사한다. 상대 경로로 �
 
 - 전역 CSS와 공통 디자인 토큰 CSS는 `src/shared/styles/`에 모은다. 앱과 Storybook은 같은 전역 스타일을 불러온다.
 - 직접 제공하는 글꼴의 `@font-face`는 `src/shared/styles/fonts.css`에서 관리하고 출처와 굵기별 파일을 확인한 뒤 등록한다.
+- 기본 글꼴은 SUIT이며, Outfit은 디자인 토큰이나 컴포넌트에서 지정하는 강조 글꼴로 사용한다. 앱은 `next/font/google`의 CSS 변수로 Outfit을 제공하고 Storybook은 같은 Google Fonts를 불러온다.
 - CSS Modules는 해당 컴포넌트 폴더에 둔다. 전역 CSS를 이동할 때 Tailwind `source()`의 상대 경로와 토큰 import 경로를 함께 확인한다.
 
 ## 타입 공유

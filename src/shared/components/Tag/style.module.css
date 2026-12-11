@@ -21,7 +21,7 @@
 .square {
   background: var(--portfolio-secondary-neon-500);
   font:
-    700 12px/18px Outfit,
+    700 12px/18px var(--font-outfit, "Outfit"),
     sans-serif;
   letter-spacing: 1.2px;
 }

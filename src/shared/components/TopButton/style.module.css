@@ -8,7 +8,7 @@
   background: var(--portfolio-primary-blue-500);
   color: var(--color-text-inverse);
   font:
-    700 16px/1.4 Outfit,
+    700 16px/1.4 var(--font-outfit, "Outfit"),
     sans-serif;
   cursor: pointer;
 }
