@@ -29,6 +29,9 @@
   min-width: 0;
 }
 .section {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
   scroll-margin-top: 1.5rem;
   scroll-snap-align: start;
   min-width: 0;

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 
 import { archiveProjects, selectedProjects } from "@/features/main";
+import { DesignSystemPage } from "@/features/project/DesignSystemPage";
 import { Container } from "@/shared/components/Container";
 import { Footer } from "@/shared/layout/Footer";
 
@@ -11,6 +12,7 @@ export default async function ProjectPlaceholder({
   params: Promise<{ slug: string }>;
 }) {
   const { slug } = await params;
+  if (slug === "design-system") return <DesignSystemPage />;
   const index = selectedProjects.findIndex((item) => item.project === slug);
   const project =
     selectedProjects[index] ??
