@@ -36,6 +36,12 @@ Figma 내보내기의 `Global`, `Portfolio / Primitives/Mode 1`, `Portfolio / Se
 
 예를 들어 `primary.default`는 `primary-blue.500`을 참조하고, CSS에서도 `--color-primary-default: var(--portfolio-primary-blue-500)`으로 관계를 보존한다. Tailwind에서 `bg-primary-default`로 쓴다. `border.default`와 `border.strong`의 Figma Web 코드 이름이 같아 CSS 이름은 토큰 경로에서 각각 생성한다. 글꼴 토큰에는 이름과 굵기가 들어 있다. 실제 폰트 로딩은 폰트 파일 또는 웹폰트를 연결하는 작업에서 설정한다.
 
+## Storybook 표시
+
+- `Design Token` 아래에서 Color, Typography, Shadow를 분리해 전체 캔버스에 표시한다.
+- Primitives의 10단계 팔레트는 데스크톱에서 다섯 열씩 두 줄로 묶고 accent와 단일 색상은 별도로 표시한다. 좁은 화면에서는 열 수를 줄인다. Semantic은 역할별로 묶는다.
+- 긴 텍스트 스타일 예시는 줄바꿈하지 않고 필요한 경우 가로로 확인할 수 있게 한다.
+
 ## 깃허브 액션
 
 1. 최초 설정은 변환 코드와 워크플로가 들어 있는 변경을 `develop`에 반영하고, 같은 변경을 `design`에도 반영한다. `design`에 워크플로가 있어야 해당 브랜치의 토큰 푸시를 감지한다.
