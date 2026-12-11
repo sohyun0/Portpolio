@@ -79,7 +79,7 @@
 }
 
 @utility type-display-xl {
-  font-family: "Outfit", sans-serif;
+  font-family: var(--font-outfit, "Outfit"), sans-serif;
   font-size: 160px;
   font-weight: 900;
   line-height: 144px;
@@ -91,7 +91,7 @@
 }
 
 @utility type-display-l {
-  font-family: "Outfit", sans-serif;
+  font-family: var(--font-outfit, "Outfit"), sans-serif;
   font-size: 72px;
   font-weight: 600;
   line-height: 88px;
@@ -103,7 +103,7 @@
 }
 
 @utility type-display-brand {
-  font-family: "Outfit", sans-serif;
+  font-family: var(--font-outfit, "Outfit"), sans-serif;
   font-size: 20px;
   font-weight: 800;
   line-height: 28px;
@@ -211,7 +211,7 @@
 }
 
 @utility type-subheading-l-en {
-  font-family: "Outfit", sans-serif;
+  font-family: var(--font-outfit, "Outfit"), sans-serif;
   font-size: 20px;
   font-weight: 800;
   line-height: 28px;
@@ -247,7 +247,7 @@
 }
 
 @utility type-subheading-s-en {
-  font-family: "Outfit", sans-serif;
+  font-family: var(--font-outfit, "Outfit"), sans-serif;
   font-size: 16px;
   font-weight: 600;
   line-height: 24px;
@@ -295,7 +295,7 @@
 }
 
 @utility type-body-m-en {
-  font-family: "Outfit", sans-serif;
+  font-family: var(--font-outfit, "Outfit"), sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 24px;
@@ -355,7 +355,7 @@
 }
 
 @utility type-caption-s-en {
-  font-family: "Outfit", sans-serif;
+  font-family: var(--font-outfit, "Outfit"), sans-serif;
   font-size: 12px;
   font-weight: 700;
   line-height: 18px;
