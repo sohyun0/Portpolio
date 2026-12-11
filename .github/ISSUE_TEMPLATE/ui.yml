@@ -12,6 +12,10 @@ body:
     validations:
       required: true
 
+  - type: markdown
+    attributes:
+      value: "---"
+
   - type: textarea
     id: tasks
     attributes:
@@ -21,6 +25,10 @@ body:
         - [ ]
     validations:
       required: true
+
+  - type: markdown
+    attributes:
+      value: "---"
 
   - type: textarea
     id: acceptance
@@ -32,6 +40,10 @@ body:
     validations:
       required: true
 
+  - type: markdown
+    attributes:
+      value: "---"
+
   - type: checkboxes
     id: checklist
     attributes:
@@ -42,6 +54,10 @@ body:
         - label: "반응형 / 모바일 화면 대응"
         - label: "상태별 UI 구현 (Default / Hover / Disabled / Loading / Empty / Error)"
         - label: "공용 컴포넌트인 경우 Storybook 스토리(`index.stories.tsx`) 작성"
+
+  - type: markdown
+    attributes:
+      value: "---"
 
   - type: textarea
     id: references

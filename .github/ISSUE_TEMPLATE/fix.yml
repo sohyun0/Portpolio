@@ -12,6 +12,10 @@ body:
     validations:
       required: true
 
+  - type: markdown
+    attributes:
+      value: "---"
+
   - type: textarea
     id: reproduce
     attributes:
@@ -24,6 +28,10 @@ body:
     validations:
       required: true
 
+  - type: markdown
+    attributes:
+      value: "---"
+
   - type: textarea
     id: expected
     attributes:
@@ -32,11 +40,19 @@ body:
     validations:
       required: true
 
+  - type: markdown
+    attributes:
+      value: "---"
+
   - type: textarea
     id: cause
     attributes:
       label: "🔍 예상 원인 및 해결 방향 (선택)"
       description: "파악된 원인이나 수정할 파일/로직이 있다면 적어 주세요."
+
+  - type: markdown
+    attributes:
+      value: "---"
 
   - type: textarea
     id: logs
