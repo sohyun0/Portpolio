@@ -1,0 +1,242 @@
+.page {
+  color: var(--color-text-primary);
+}
+.snap {
+  display: flex;
+  align-items: center;
+  min-height: 100svh;
+}
+.heroInner {
+  display: flex;
+  flex-direction: column;
+  gap: 3.75rem;
+  padding-block: 7.5rem;
+}
+.eyebrow,
+.strip {
+  font: 700 0.875rem/1.3 var(--font-outfit, sans-serif);
+}
+.heroVisual {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2.5rem;
+}
+.heroTitle {
+  margin: 0;
+  font: 700 clamp(5rem, 10vw, 9rem)/1 var(--font-outfit, sans-serif);
+  letter-spacing: -0.06em;
+}
+.heroTitle span {
+  color: var(--portfolio-primary-blue-500);
+}
+.heroCopy {
+  max-width: 34rem;
+  border-top: 0.125rem solid currentColor;
+  padding-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  color: var(--color-text-secondary);
+  font-size: 1.125rem;
+  line-height: 2rem;
+}
+.heroLead {
+  color: var(--color-text-primary);
+  font-size: 1.75rem;
+  line-height: 2.5rem;
+  font-weight: 700;
+}
+.heroActions,
+.contacts {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.25rem 2rem;
+}
+.textLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  color: var(--color-text-primary);
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+.strip {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem 2rem;
+  padding: 1.5rem;
+  background: var(--color-secondary-default);
+}
+.sectionInner,
+.archiveInner {
+  padding-block: 7.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+.archiveInner {
+  gap: 3.75rem;
+}
+.about {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: center;
+}
+.identity {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+.identity h3 {
+  font-size: 3.75rem;
+  line-height: 1.3;
+  font-weight: 800;
+  color: var(--color-text-primary);
+}
+.identity .job {
+  color: var(--color-text-primary);
+  font-size: 1.125rem;
+  font-weight: 700;
+}
+.intro {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  color: var(--color-text-secondary);
+  font-size: 1.125rem;
+  line-height: 2;
+  word-break: keep-all;
+}
+.intro h3 {
+  color: var(--color-text-primary);
+  font-size: 2rem;
+  line-height: 1.4;
+  font-weight: 700;
+}
+.skills {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.25rem;
+}
+.projects {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+.top {
+  position: fixed;
+  right: 2.5rem;
+  bottom: 2.5rem;
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.875rem 1.5rem;
+  border-radius: 1.875rem;
+  background: var(--portfolio-primary-blue-500);
+  color: var(--color-text-inverse);
+  font: 700 1rem/1.4 var(--font-outfit, sans-serif);
+  text-decoration: none;
+}
+.page :global(.home-reveal-pending) {
+  opacity: 0;
+  transform: translateY(1.25rem);
+  transition:
+    opacity 600ms ease,
+    transform 600ms ease;
+}
+.page :global(.home-reveal-pending.home-revealed) {
+  opacity: 1;
+  transform: none;
+}
+@media (max-width: 64rem) {
+  .heroInner,
+  .sectionInner,
+  .archiveInner {
+    padding-block: 5rem;
+  }
+  .heroVisual {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .heroCopy {
+    align-self: flex-end;
+  }
+  .skills {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .top {
+    right: 1.25rem;
+    bottom: 1.25rem;
+  }
+}
+@media (max-width: 36rem) {
+  .heroInner,
+  .sectionInner,
+  .archiveInner {
+    padding-block: 3.75rem;
+    gap: 2rem;
+  }
+  .heroTitle {
+    font-size: clamp(4rem, 18vw, 6rem);
+  }
+  .heroCopy {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+  .heroCopy br {
+    display: none;
+  }
+  .heroLead {
+    font-size: 1.375rem;
+    line-height: 1.5;
+  }
+  .about {
+    grid-template-columns: 1fr;
+  }
+  .identity h3 {
+    font-size: 2.75rem;
+  }
+  .intro {
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+  .intro h3 {
+    font-size: 1.5rem;
+  }
+  .skills {
+    grid-template-columns: 1fr;
+  }
+  .top {
+    right: 1rem;
+    bottom: 1rem;
+    padding: 0.75rem 1rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .page :global(.home-reveal-pending) {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}
+
+.hero {
+  background: var(--portfolio-secondary-neon-50);
+}
+.aboutSection {
+  background: var(--portfolio-base-white);
+  border-bottom: 0.0625rem solid var(--portfolio-gray-900);
+}
+.archiveSection {
+  background: var(--color-surface-neutral);
+}

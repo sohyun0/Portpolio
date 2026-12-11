@@ -12,7 +12,7 @@
 .background {
   background: var(--color-surface-default);
 }
-.card:hover,
+.card:has(a):hover,
 .card:focus-within {
   background: var(--color-surface-default);
   box-shadow: 0 0.125rem 0.2125rem #171e1e40;
@@ -80,7 +80,7 @@
   font-weight: 700;
   visibility: hidden;
 }
-.card:hover .action,
+.card:has(a):hover .action,
 .card:focus-within .action {
   visibility: visible;
 }

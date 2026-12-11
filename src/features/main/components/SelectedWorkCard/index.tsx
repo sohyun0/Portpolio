@@ -10,7 +10,7 @@ type SelectedWorkCardProps = {
   category: string;
   title: string;
   description: string;
-  href: string;
+  href?: string;
   image?: ReactNode;
   imagePosition?: "left" | "right";
 };
@@ -27,13 +27,13 @@ export function SelectedWorkCard({
       <div className={styles.image}>{image}</div>
       <div className={styles.content}>
         <p className={styles.category}>{category}</p>
-        <h3>
-          <Link href={href}>{title}</Link>
-        </h3>
+        <h3>{href ? <Link href={href}>{title}</Link> : title}</h3>
         <p className={styles.description}>{description}</p>
-        <span className={styles.action} aria-hidden="true">
-          구현 과정과 사례 보기 <Icon name="arrow-right" size="sm" />
-        </span>
+        {href && (
+          <span className={styles.action} aria-hidden="true">
+            구현 과정과 사례 보기 <Icon name="arrow-right" size="sm" />
+          </span>
+        )}
       </div>
     </article>
   );
