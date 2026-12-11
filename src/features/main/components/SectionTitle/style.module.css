@@ -1,0 +1,31 @@
+.title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0 16px;
+}
+.title h2 {
+  color: var(--color-text-primary);
+  font:
+    600 72px/88px var(--font-outfit, "Outfit"),
+    sans-serif;
+  letter-spacing: -3.76px;
+  overflow-wrap: anywhere;
+  margin: 0;
+}
+.title h2 span {
+  color: var(--color-primary-default);
+}
+.title p {
+  color: var(--color-text-secondary);
+  font-size: 14px;
+  line-height: 22px;
+  margin: 0;
+}
+@media (max-width: 575px) {
+  .title h2 {
+    font-size: 48px;
+    line-height: 1.2;
+    letter-spacing: -2px;
+  }
+}

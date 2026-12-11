@@ -23,7 +23,7 @@ src/
 │     ├─ actions/            # Server Action (camelCase.ts)
 │     └─ index.ts            # 외부에 공개할 것만 export (public API)
 └─ shared/                   # 모든 기능이 함께 쓰는 공용 코드
-   ├─ components/  ├─ hooks/  ├─ lib/  ├─ styles/  ├─ types/  └─ providers/
+   ├─ components/  ├─ layout/  ├─ hooks/  ├─ lib/  ├─ styles/  ├─ types/  └─ providers/
 ```
 
 `app/` 의 `page.tsx`, `layout.tsx` 등 Next.js 예약 파일은 예외로 그대로 둔다.
