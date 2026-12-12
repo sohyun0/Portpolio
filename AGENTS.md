@@ -1,17 +1,22 @@
 # 포트폴리오 코딩 에이전트 지침
 
-`AI/Project/portfolio`는 독립 Next.js 앱이다. 세션을 시작할 때 [공통 지침](../../AI-Workspace/AGENTS.md)과 [현재 범위](CONTEXT.md)를 확인한다. 현재 요청과 실제 브랜치를 대조하고 해당 작업에 필요한 원본만 연다. 이전 작업의 예시나 완료 보고를 새 요구사항으로 해석하지 않는다.
+## 시작 순서
 
-## 구현 요청을 받으면
+1. 현재 요청과 [프로젝트 범위](CONTEXT.md), 실제 브랜치·작업본을 대조한다. 대상이 명확하면 바로 진행한다. 이전 실행 결과를 현재 검증으로 간주하지 않는다.
+2. 현재 요청에서 정한 범위를 따른다. 프로젝트 고유 설정은 아래 담당 문서, 공통 구현 기준은 [코드 작성 원칙](docs/conventions/coding-style.md#코드-작성-원칙)을 사용한다. AI-Workspace가 함께 있으면 [공통 운영 지침](../../AI-Workspace/AGENTS.md)을 확인한다. 독립 체크아웃에서도 이 저장소의 문서로 진행한다.
+3. 이슈·브랜치·PR은 [Git과 CI](docs/conventions/git-workflow.md)를 따른다. 새 작업은 이슈를 먼저 확인하고 해당 번호로 분기한다. 기존 작업은 그 브랜치에서 계속한다.
 
-짧은 화면 구현·수정 요청에도 [코드 작성 원칙](docs/conventions/coding-style.md#코드-작성-원칙)을 적용한다. 화면 변경에는 [웹 표준·접근성·반응형 검수](docs/conventions/screen-implementation.md)를 기본 적용한다. 확정 시안이 있으면 [시안 구현 루프](docs/conventions/screen-implementation.md#확정-시안-구현-루프)를 따른다. 한쪽 폭만 있어도 나머지 구간을 먼저 구현해 보여준다. 검토만 요청한 경우에는 코드를 변경하지 않는다.
+## 화면 구현과 완료 조건
+
+- 짧은 요청에도 [화면 구현 기준](docs/agent/implementation.md)과 [CSS](docs/conventions/css.md)를 적용한다. 확정 시안은 [Figwright 인계](docs/agent/tooling.md#figwright-인계-절차) 후 [구현 루프](docs/conventions/screen-implementation.md#확정-시안-구현-루프)를 따른다. 검토만 요청하면 코드를 바꾸지 않는다.
+- 화면 변경은 [검증 명령](README.md#검증) 중 `npm run verify:browser`까지 실행한다. [자동 검사 범위](tests/browser/pages.spec.ts)에 없는 경로·상태는 직접 열어 확인한다. 공통 부품이 바뀌면 다른 사용처도 확인한다.
+- 실제 캡처를 열어 시안과 비교한다. 브라우저 자동 검사, 시안 대조, 추정한 구간, 미검증 항목을 구분한다. 실패하면 같은 조건으로 수정과 재검증을 진행한다.
 
 ## 작업별 원본
 
-- 시안과 화면 구현은 [도구와 Figwright](docs/agent/tooling.md), [화면 구현 기준](docs/agent/implementation.md), [CSS](docs/conventions/css.md)를 따른다. 토큰 추출과 변환은 [디자인 토큰](docs/agent/design-tokens.md)에서 확인한다.
-- 코드 변경 전 [폴더 구조](docs/conventions/folder-structure.md), [네이밍](docs/conventions/naming.md), [코딩 스타일](docs/conventions/coding-style.md)을 확인한다. API 연동이 필요하면 [API와 데이터](docs/conventions/api-and-data.md)를 읽는다. 필요한 기능에서만 서버 상태에 TanStack Query, 공유 UI 상태에 Zustand, 폼 검증에 React Hook Form과 Zod를 사용한다.
+- 코드 변경 전 [시작 흐름](docs/setup-flow.md)과 기능 기록을 확인한다. 경로·파일은 [폴더 구조](docs/conventions/folder-structure.md)와 [네이밍](docs/conventions/naming.md), 토큰 동기화는 [디자인 토큰](docs/agent/design-tokens.md)을 참조한다.
 - 기존 스택과 잠금 파일을 유지한다. Next.js API는 설치 버전의 `node_modules/next/dist/docs/`에서 확인한다. Server Component를 기본으로 두고 이벤트·브라우저 API가 필요한 경계에만 `"use client"`를 붙인다.
-- 기능 구현 전 [프로젝트 시작 흐름](docs/setup-flow.md)에 따라 기존 부품과 라이브러리를 검토하고 해당 기능 기록에 흐름과 선택 이유를 남긴다. [실행·검증 명령](README.md#검증)을 실행하고 변경한 화면의 실패 상태와 접근성·반응형을 확인한다. 이슈·커밋·PR은 [Git과 CI](docs/conventions/git-workflow.md)를 따른다.
+- API가 범위에 들어올 때만 [API와 데이터](docs/conventions/api-and-data.md)를 읽는다. 필요한 기능에서 서버 상태는 TanStack Query, 공유 UI 상태는 Zustand, 폼 검증은 React Hook Form과 Zod를 사용한다.
 
 ## 지침 변경
 

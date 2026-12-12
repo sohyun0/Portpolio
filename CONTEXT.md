@@ -1,6 +1,7 @@
 # 포트폴리오 현재 범위
 
-- 확정된 시안을 Next.js 프론트엔드로 구현하고 Vercel에 배포한다. 자체 DB·API·인증은 범위에서 제외한다.
-- 대표 프로젝트 상세 페이지는 [이슈 #28](https://github.com/sohyun0/Portpolio/issues/28)과 [PR #29](https://github.com/sohyun0/Portpolio/pull/29)에서 다룬다. 작업을 이어갈 때 해당 PR의 최신 변경과 검증 상태를 확인한다.
-- [상세 페이지 기록](docs/development/project-detail-pages.md)의 시안과 현재 화면을 대조한다. 실제 크기별 시각 비교와 키보드 검증 중 근거가 없는 항목부터 확인한다.
-- 모션 후보는 이슈에서 정한 별도 사본 범위를 유지한다. 운영 코드 반영은 보류한다.
+확정된 시안을 Next.js 프론트엔드로 구현하고 Vercel에 배포한다. 자체 DB·API·인증은 범위에서 제외한다.
+
+- **구현 지침과 페이지 검사** — [이슈 #30](https://github.com/sohyun0/Portpolio/issues/30)과 [브라우저 검증](docs/development/browser-check.md)을 참조한다. 작업 브랜치는 `docs/#30-portfolio-harness`다. 병합은 보류한다.
+- **상세 화면** — [이슈 #28](https://github.com/sohyun0/Portpolio/issues/28)과 [PR #29](https://github.com/sohyun0/Portpolio/pull/29)는 별도 구현 작업이다. [시안과 노드 목록](docs/development/project-detail-pages.md)에서 대상을 찾는다. 모션 실험은 해당 이슈에서 정한 별도 사본에서만 진행한다.
+- **다음 검증** — 상세 구현을 재개하면 공통 컴포넌트와 스타일 중복부터 확인한다. 디자인 시스템 상세를 확정 프레임과 먼저 대조하고 검증된 기준을 ClassCloud와 전자랜드에 적용한다. 자동 검사 결과와 원본 시각 대조를 구분한다.
