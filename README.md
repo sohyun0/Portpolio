@@ -25,7 +25,7 @@ npm run build
 npm run build-storybook
 ```
 
-홈과 Storybook의 샘플 제목은 초기 세팅 검증에 사용한다. 스토리의 단언은 Vitest와 실제 Chromium에서 실행된다. 컴포넌트와 공개 이미지 경로는 [화면 구현 기준](docs/agent/implementation.md)을 따른다.
+스토리의 단언은 Vitest와 실제 Chromium에서 실행된다. 컴포넌트와 공개 이미지 경로는 [화면 구현 기준](docs/agent/implementation.md)을 따른다.
 
 ## Git과 배포
 
