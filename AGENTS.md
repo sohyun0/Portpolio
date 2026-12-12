@@ -2,6 +2,10 @@
 
 `AI/Project/portfolio`는 독립 Next.js 앱이다. 세션을 시작할 때 [공통 지침](../../AI-Workspace/AGENTS.md)과 [현재 범위](CONTEXT.md)를 확인한다. 현재 요청과 실제 브랜치를 대조하고 해당 작업에 필요한 원본만 연다. 이전 작업의 예시나 완료 보고를 새 요구사항으로 해석하지 않는다.
 
+## 구현 요청을 받으면
+
+짧은 화면 구현·수정 요청에도 [코드 작성 원칙](docs/conventions/coding-style.md#코드-작성-원칙)을 적용한다. 대상 화면의 기존 구현과 시안을 확인하고 재사용 판단, 구현, 영향받는 경로 검증까지 이어간다. 검토만 요청한 경우에는 코드를 변경하지 않는다.
+
 ## 작업별 원본
 
 - 시안과 화면 구현은 [도구와 Figwright](docs/agent/tooling.md), [화면 구현 기준](docs/agent/implementation.md), [CSS](docs/conventions/css.md)를 따른다. 토큰 추출과 변환은 [디자인 토큰](docs/agent/design-tokens.md)에서 확인한다.
