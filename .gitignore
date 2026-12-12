@@ -71,3 +71,6 @@ next-env.d.ts
 
 # Husky generates wrappers on install.
 .husky/_/
+
+test-results/
+playwright-report/

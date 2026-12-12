@@ -11,3 +11,6 @@ next-env.d.ts
 # Tokens Studio 원본 및 자동 생성 CSS
 tokens/design-token.json
 src/shared/styles/design-tokens.css
+
+test-results/
+playwright-report/
