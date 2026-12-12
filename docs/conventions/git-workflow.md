@@ -87,7 +87,7 @@ feat: #12 항목 작성 폼 컴포넌트와 유효성 검사 로직을 추가함
   4. `typecheck`: `tsc --noEmit` 타입 검사
   5. `format`: Prettier 포맷 확인
   6. `test`: Vitest + Storybook 브라우저 테스트
-  7. `build`: Next.js 프로덕션 빌드 확인
+  7. `build`: Next.js 프로덕션 빌드 및 Chromium 실제 페이지 검사
   8. `build-storybook`: Storybook 정적 빌드 확인
   9. `ci-success`: 위 검사가 모두 통과했는지 확인하는 최종 게이트
 
