@@ -2,6 +2,8 @@
 
 import { useEffect, useState } from "react";
 
+import { TopButton } from "@/shared/components/TopButton";
+
 import { QuickMenu } from "../components/QuickMenu";
 import { ScrollProgress } from "../components/ScrollProgress";
 import styles from "./style.module.css";
@@ -39,9 +41,24 @@ export function ProjectProgress({ contentId }: { contentId: string }) {
     };
   }, [contentId]);
   return (
-    <div className={styles.progress}>
-      <ScrollProgress value={progress} />
-    </div>
+    <>
+      <div className={styles.progress}>
+        <ScrollProgress value={progress} />
+      </div>
+      {progress > 8 && (
+        <div className={styles.topButton}>
+          <TopButton
+            aria-label="페이지 맨 위로"
+            onClick={() => {
+              document
+                .getElementById(contentId)
+                ?.focus({ preventScroll: true });
+              window.scrollTo({ top: 0, behavior: "instant" });
+            }}
+          />
+        </div>
+      )}
+    </>
   );
 }
 

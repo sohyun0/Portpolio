@@ -7,22 +7,20 @@ import type { ReactNode } from "react";
 
 type Section = {
   id: string;
-  number: string;
-  label: string;
+  number?: string;
+  label?: string;
   content: ReactNode;
 };
 type ProjectPageShellProps = { intro: ReactNode; sections: Section[] };
 
 export function ProjectPageShell({ intro, sections }: ProjectPageShellProps) {
-  const items = sections.map(({ id, number, label }) => ({
-    href: `#${id}`,
-    number,
-    label,
-  }));
+  const items = sections.flatMap(({ id, number, label }) =>
+    number && label ? [{ href: `#${id}`, number, label }] : [],
+  );
   return (
     <>
       <ProjectProgress contentId="project-page-content" />
-      <main id="project-page-content">
+      <main id="project-page-content" tabIndex={-1}>
         <Container as="div" className={styles.container}>
           {intro}
           <div className={styles.layout}>
