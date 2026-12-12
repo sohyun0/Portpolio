@@ -4,7 +4,7 @@
 
 ## 구현 요청을 받으면
 
-짧은 화면 구현·수정 요청에도 [코드 작성 원칙](docs/conventions/coding-style.md#코드-작성-원칙)을 적용한다. 대상 화면의 기존 구현과 시안을 확인하고 재사용 판단, 구현, 영향받는 경로 검증까지 이어간다. 검토만 요청한 경우에는 코드를 변경하지 않는다.
+짧은 화면 구현·수정 요청에도 [코드 작성 원칙](docs/conventions/coding-style.md#코드-작성-원칙)을 적용한다. 화면 변경에는 [웹 표준·접근성·반응형 검수](docs/conventions/screen-implementation.md)를 기본 적용한다. 확정 시안이 있으면 [시안 구현 루프](docs/conventions/screen-implementation.md#확정-시안-구현-루프)를 따른다. 한쪽 폭만 있어도 나머지 구간을 먼저 구현해 보여준다. 검토만 요청한 경우에는 코드를 변경하지 않는다.
 
 ## 작업별 원본
 
