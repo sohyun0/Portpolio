@@ -6,5 +6,10 @@
   overflow: hidden;
   border-radius: 1rem;
   background: var(--color-surface-default);
-  box-shadow: 0 0 0.2125rem #171e1e40;
+  box-shadow: var(--shadow-center);
+}
+
+.viewport {
+  width: 100%;
+  touch-action: pan-y;
 }

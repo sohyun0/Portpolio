@@ -7,11 +7,15 @@ type CarouselControlProps = {
   index: number;
   total: number;
   onSelect: (index: number) => void;
+  onPrevious?: () => void;
+  onNext?: () => void;
 };
 export function CarouselControl({
   index,
   total,
   onSelect,
+  onPrevious,
+  onNext,
 }: CarouselControlProps) {
   if (total < 1) return null;
   return (
@@ -35,13 +39,15 @@ export function CarouselControl({
           aria-label="이전 슬라이드"
           icon={<Icon name="chevron-left" size="sm" />}
           size="sm"
-          onClick={() => onSelect((index - 1 + total) % total)}
+          onClick={() =>
+            onPrevious ? onPrevious() : onSelect((index - 1 + total) % total)
+          }
         />
         <IconButton
           aria-label="다음 슬라이드"
           icon={<Icon name="chevron-right" size="sm" />}
           size="sm"
-          onClick={() => onSelect((index + 1) % total)}
+          onClick={() => (onNext ? onNext() : onSelect((index + 1) % total))}
         />
       </div>
     </div>

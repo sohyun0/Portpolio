@@ -202,7 +202,7 @@ export function MainPage() {
       <a
         className={`${styles.top} font-point type-top`}
         href="#home-page"
-        aria-label="페이지 맨 위로"
+        aria-label="TOP · 페이지 맨 위로"
       >
         TOP <Icon name="arrow-up" />
       </a>

@@ -1,3 +1,4 @@
+export { ClassCloudPage } from "./ClassCloudPage";
 export { BannerCard } from "./components/BannerCard";
 export { BannerFrame } from "./components/BannerFrame";
 export { Breadcrumb } from "./components/Breadcrumb";
@@ -15,4 +16,7 @@ export { ProjectTable } from "./components/ProjectTable";
 export { ProjectTitle } from "./components/ProjectTitle";
 export { QuickLink } from "./components/QuickLink";
 export { QuickMenu } from "./components/QuickMenu";
+export { ScrollProgress } from "./components/ScrollProgress";
 export { Step } from "./components/Step";
+export { DesignSystemPage } from "./DesignSystemPage";
+export { EtlandPage } from "./EtlandPage";

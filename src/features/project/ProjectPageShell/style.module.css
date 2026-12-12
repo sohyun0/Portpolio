@@ -1,0 +1,72 @@
+.progress {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 3.75rem;
+  padding-block: 0 3.75rem;
+}
+.layout {
+  display: grid;
+  grid-template-columns: 11.375rem minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+.sidebar {
+  position: sticky;
+  top: 2rem;
+}
+.sections {
+  display: flex;
+  flex-direction: column;
+  gap: 7.5rem;
+  min-width: 0;
+}
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+  scroll-margin-top: 1.5rem;
+  min-width: 0;
+}
+.topButton {
+  position: fixed;
+  inset-inline-end: 1.5rem;
+  inset-block-end: 1.5rem;
+  z-index: 20;
+}
+@media (max-width: 64rem) {
+  .layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+  .sidebar {
+    position: static;
+  }
+  .sidebar nav {
+    max-width: none;
+  }
+  .sidebar ul {
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+  .sections {
+    gap: 5rem;
+  }
+}
+@media (max-width: 36rem) {
+  .container,
+  .sections {
+    gap: 3rem;
+  }
+  .section {
+    gap: 1.5rem;
+  }
+  .topButton {
+    inset-inline-end: 1rem;
+    inset-block-end: 1rem;
+  }
+}
