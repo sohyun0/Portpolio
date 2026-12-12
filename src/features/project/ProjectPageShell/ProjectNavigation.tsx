@@ -48,7 +48,7 @@ export function ProjectProgress({ contentId }: { contentId: string }) {
       {progress > 8 && (
         <div className={styles.topButton}>
           <TopButton
-            aria-label="페이지 맨 위로"
+            aria-label="TOP · 페이지 맨 위로"
             onClick={() => {
               document
                 .getElementById(contentId)
