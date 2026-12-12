@@ -92,3 +92,19 @@
     padding: 0.75rem;
   }
 }
+@media (max-width: 36rem) {
+  .container {
+    column-gap: 0.75rem;
+  }
+  .home {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+  .brand {
+    font-size: clamp(1rem, 5.625vw, 1.25rem);
+    overflow-wrap: anywhere;
+  }
+  .menuButton {
+    flex: none;
+  }
+}

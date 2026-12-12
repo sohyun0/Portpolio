@@ -41,7 +41,7 @@ export function Header() {
           className={styles.home}
           onClick={() => setOpen(false)}
         >
-          <Logo />
+          <Logo className={styles.brand} />
         </Link>
         <button
           id={`${navId}-button`}
