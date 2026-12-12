@@ -10,7 +10,7 @@ export default defineConfig({
   reporter: "list",
   expect: {
     toHaveScreenshot: {
-      pathTemplate: "{testDir}/__screenshots__/{arg}{ext}",
+      pathTemplate: "{testDir}/__screenshots__/{platform}/{arg}{ext}",
       maxDiffPixelRatio: 0.005,
     },
   },
