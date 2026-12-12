@@ -1,17 +1,19 @@
 import {
+  CaseComparison,
   CaseGallery,
   CaseGroup,
   CaseHeading,
   CaseImage,
   CaseScope,
+  CaseSplit,
   CaseStudyPage,
 } from "../CaseStudyPage";
-import styles from "../CaseStudyPage/style.module.css";
 import { Caption } from "../components/Caption";
 import { Closing } from "../components/Closing";
 import { DescriptionCard } from "../components/DescriptionCard";
 import { ProjectTable } from "../components/ProjectTable";
 import { Step } from "../components/Step";
+import styles from "./style.module.css";
 export function ClassCloudPage() {
   return (
     <CaseStudyPage
@@ -28,16 +30,19 @@ export function ClassCloudPage() {
               label: "역할에 따른 화면 구조와 컴포넌트 구현",
               description:
                 "수강생의 강의실, 강사의 강의 관리, 기업 담당자의 수강생 관리 UI 구현",
+              variant: "stacked",
             },
             {
               label: "디자인 시스템 Type B를 학습 서비스의 공통 UI로 확장",
               description:
                 "기초 스타일과 버튼 · 입력 요소를 가져와 ClassCloud 시안에 맞게 조정",
+              variant: "stacked",
             },
             {
               label: "취소 · 교환 · 환불 흐름 제안 및 구현",
               description:
                 "일부 상품만 처리하고도 주문 전체가 처리됐다고 오해할 수 있어,\n주문 상세에서 신청할 상품을 확인하고 선택하도록 제안 및 구현",
+              variant: "stacked",
             },
           ],
         },
@@ -48,19 +53,19 @@ export function ClassCloudPage() {
               label: "담당 화면",
               description: "수강생·강사·기업 담당자 화면",
               count: "3개 영역·88개",
-              variant: "point",
+              variant: "metric",
             },
             {
               label: "Page-type Modal",
               description: "단순 Alert·Confirm 제외",
               count: "28개",
-              variant: "point",
+              variant: "metric",
             },
             {
               label: "공통 컴포넌트 구현 및 가이드 작성",
               description: "버튼·입력 필드·탭·테이블·모달·시험 문항 UI 등",
               count: "22개",
-              variant: "point",
+              variant: "metric",
             },
           ],
         },
@@ -185,48 +190,53 @@ export function ClassCloudPage() {
                   "디자인 시스템의 Type B의 계산 함수와 유틸리티 클래스, 반복해서 사용되는 컴포넌트 구조를 가져왔습니다 .\n공통 UI의 기반이 갖춰져 있어 시안의 토큰을 적용하고 화면마다 달라지는 구성과 동작을 추가했습니다."
                 }
               />
-              <CaseGroup
-                title={"아이콘과 문구를 분리해 선택 UI 확장"}
-                description={
-                  "label 안의 아이콘·문구를 분리해 아이콘형과 텍스트형으로 확장"
-                }
-              >
-                <CaseGallery columns={2}>
-                  <CaseImage
-                    src={"/assets/pages/classcloud/code-type-b.png"}
-                    width={376}
-                    height={119}
-                    title={"기존 Type B"}
-                    alt={"Type B · input 클래스에서 아이콘 모양과 위치 지정"}
+
+              <div className={styles.selectionExamples}>
+                <CaseSplit>
+                  <CaseGroup
+                    title="아이콘과 문구를 분리해 선택 UI 확장"
+                    description="label 안의 아이콘·문구를 분리해 아이콘형과 텍스트형으로 확장"
                   />
-                  <CaseImage
-                    src={"/assets/pages/classcloud/code-classcloud.png"}
-                    width={376}
-                    height={119}
-                    title={"ClassCloud"}
-                    alt={"Class Cloud · label 내부 요소에서 아이콘 지정"}
+                  <CaseGallery columns={2}>
+                    <CaseImage
+                      src={"/assets/pages/classcloud/code-type-b.png"}
+                      width={376}
+                      height={119}
+                      title={"기존 Type B"}
+                      alt={"Type B · input 클래스에서 아이콘 모양과 위치 지정"}
+                    />
+                    <CaseImage
+                      src={"/assets/pages/classcloud/code-classcloud.png"}
+                      width={376}
+                      height={119}
+                      title={"ClassCloud"}
+                      alt={"Class Cloud · label 내부 요소에서 아이콘 지정"}
+                    />
+                  </CaseGallery>
+                </CaseSplit>
+                <CaseSplit>
+                  <CaseGroup
+                    title="아이콘형 9종 · 텍스트형 2종"
+                    description="크기·배치·선택 상태 제외"
                   />
-                </CaseGallery>
-                <CaseGallery columns={2}>
-                  <CaseImage
-                    src={"/assets/pages/classcloud/type-b.png"}
-                    width={384}
-                    height={148}
-                    title={"Type B 컴포넌트"}
-                    alt={"Type B 아이콘 선택 컴포넌트"}
-                  />
-                  <CaseImage
-                    src={"/assets/pages/classcloud/classcloud-ui.png"}
-                    width={384}
-                    height={148}
-                    title={"ClassCloud 컴포넌트"}
-                    alt={"ClassCloud 아이콘형 9종과 텍스트형 2종"}
-                  />
-                </CaseGallery>
-                <Caption title={"아이콘형 9종 · 텍스트형 2종"}>
-                  {"크기·배치·선택 상태 제외"}
-                </Caption>
-              </CaseGroup>
+                  <CaseGallery columns={2}>
+                    <CaseImage
+                      src={"/assets/pages/classcloud/type-b.png"}
+                      width={384}
+                      height={148}
+                      title={"Type B 컴포넌트"}
+                      alt={"Type B 아이콘 선택 컴포넌트"}
+                    />
+                    <CaseImage
+                      src={"/assets/pages/classcloud/classcloud-ui.png"}
+                      width={384}
+                      height={148}
+                      title={"ClassCloud 컴포넌트"}
+                      alt={"ClassCloud 아이콘형 9종과 텍스트형 2종"}
+                    />
+                  </CaseGallery>
+                </CaseSplit>
+              </div>
               <ProjectTable
                 caption={"Type B 재사용과 확장 범위"}
                 headers={["구분", "Type B에서 가져온 것", "ClassCloud 적용"]}
@@ -290,7 +300,7 @@ export function ClassCloudPage() {
                   "수강생과 강사가 함께 쓰는 기능에는 공통 스타일을 적용하고 각 화면에서 필요한 동작을 배치했습니다.\n메인페이지의 경우 운영자가 콘텐츠 유형을 선택할 수 있도록 구성했습니다."
                 }
               />
-              <div className={styles.split}>
+              <CaseSplit>
                 <DescriptionCard
                   title={"수강생과 강사의 토론 화면"}
                   variant={"steps"}
@@ -310,7 +320,7 @@ export function ClassCloudPage() {
                     }
                   />
                 </DescriptionCard>
-                <CaseGallery columns={2}>
+                <CaseGallery tone="neutral">
                   <CaseImage
                     src={"/assets/pages/classcloud/role-instructor.png"}
                     width={367}
@@ -326,8 +336,8 @@ export function ClassCloudPage() {
                     alt={"수강생 토론 조회와 투표 화면"}
                   />
                 </CaseGallery>
-              </div>
-              <div className={styles.split}>
+              </CaseSplit>
+              <CaseSplit>
                 <DescriptionCard
                   title={"운영자가 구성하는 홈 화면"}
                   variant={"slot"}
@@ -349,7 +359,7 @@ export function ClassCloudPage() {
                   }
                   alt={"홈 콘텐츠 유형과 슬라이드 열별 화면 예시"}
                 />
-              </div>
+              </CaseSplit>
             </>
           ),
         },
@@ -371,42 +381,46 @@ export function ClassCloudPage() {
                 description={"변경 전"}
               >
                 <CaseGallery columns={2} tone={"before"}>
-                  <CaseImage
-                    src={"/assets/pages/classcloud/order-before-01.png"}
-                    width={621}
-                    height={340}
-                    title={"주문·배송 목록에서 상품별로 신청"}
-                    caption={"상품마다 있는 취소 신청 버튼"}
-                    alt={"주문 목록의 상품별 취소 버튼"}
-                  />
-                  <CaseImage
-                    src={"/assets/pages/classcloud/order-before-02.png"}
-                    width={621}
-                    height={340}
-                    caption={"신청 범위 · 선택한 강의 1건"}
-                    alt={"한 강의의 취소 신청 화면"}
-                  />
-                  <CaseImage
-                    src={"/assets/pages/classcloud/order-before-03.png"}
-                    width={621}
-                    height={340}
-                    title={"주문·배송 상세에서 주문 전체 취소"}
-                    caption={"상세 하단 결제 취소 버튼"}
-                    alt={"주문 상세의 결제 취소 버튼"}
-                  />
-                  <CaseImage
-                    src={"/assets/pages/classcloud/order-before-04.png"}
-                    width={621}
-                    height={340}
-                    caption={"신청 범위 · 주문 전체"}
-                    alt={"주문 전체의 취소 신청 화면"}
-                  />
+                  <CaseGallery columns={1}>
+                    <CaseImage
+                      src={"/assets/pages/classcloud/order-before-01.png"}
+                      width={621}
+                      height={340}
+                      title={"주문·배송 목록에서 상품별로 신청"}
+                      caption={"상품마다 있는 취소 신청 버튼"}
+                      alt={"주문 목록의 상품별 취소 버튼"}
+                    />
+                    <CaseImage
+                      src={"/assets/pages/classcloud/order-before-02.png"}
+                      width={621}
+                      height={340}
+                      caption={"신청 범위 · 선택한 강의 1건"}
+                      alt={"한 강의의 취소 신청 화면"}
+                    />
+                  </CaseGallery>
+                  <CaseGallery columns={1}>
+                    <CaseImage
+                      src={"/assets/pages/classcloud/order-before-03.png"}
+                      width={621}
+                      height={340}
+                      title={"주문·배송 상세에서 주문 전체 취소"}
+                      caption={"상세 하단 결제 취소 버튼"}
+                      alt={"주문 상세의 결제 취소 버튼"}
+                    />
+                    <CaseImage
+                      src={"/assets/pages/classcloud/order-before-04.png"}
+                      width={621}
+                      height={340}
+                      caption={"신청 범위 · 주문 전체"}
+                      alt={"주문 전체의 취소 신청 화면"}
+                    />
+                  </CaseGallery>
                 </CaseGallery>
               </CaseGroup>
               <CaseGroup
                 title={"디자이너와 흐름 확인 후 기획자와 처리 조건 조율"}
               >
-                <CaseGallery columns={4}>
+                <CaseGallery columns={4} flow>
                   <Step
                     title={"UX 디자이너와 확인"}
                     description={
@@ -490,28 +504,37 @@ export function ClassCloudPage() {
                   "기존 강의실 메뉴의 미니 배너는 미참여 설문이 있다는 문구만 보여줬습니다.\n개별 강의와 플랫폼에 대한 만족도 조사까지 설문 범위가 다양하여, 클릭 전에 어떤 설문인지 구분하기 어려웠습니다."
                 }
               />
-              <CaseGallery columns={2}>
-                <CaseImage
-                  src={"/assets/pages/classcloud/survey-before.png"}
-                  width={581}
-                  height={340}
-                  title={"강의실 메뉴에서 설문 참여"}
-                  caption={
-                    "메뉴에 설문 안내가 함께 있고, 배너를 눌러야 어떤 설문인지 확인 가능"
-                  }
-                  alt={"강의실 메뉴에 포함된 설문 배너"}
-                />
-                <CaseImage
-                  src={"/assets/pages/classcloud/survey-after.png"}
-                  width={581}
-                  height={340}
-                  title={"강의실 하단에서 설문명 확인 후 참여"}
-                  caption={
-                    "메뉴와 설문 안내를 구분하고, 하단 배너의 설문명을 보고 참여 여부를 판단"
-                  }
-                  alt={"설문명이 표시된 강의실 하단 배너"}
-                />
-              </CaseGallery>
+              <CaseComparison
+                before={
+                  <CaseGallery columns={1} tone="before">
+                    <CaseImage
+                      src={"/assets/pages/classcloud/survey-before.png"}
+                      width={581}
+                      height={340}
+                      title={"강의실 메뉴에서 설문 참여"}
+                      caption={
+                        "메뉴에 설문 안내가 함께 있고, 배너를 눌러야 어떤 설문인지 확인 가능"
+                      }
+                      alt={"강의실 메뉴에 포함된 설문 배너"}
+                    />
+                  </CaseGallery>
+                }
+                after={
+                  <CaseGallery columns={1} tone="after">
+                    <CaseImage
+                      src={"/assets/pages/classcloud/survey-after.png"}
+                      width={581}
+                      height={340}
+                      title={"강의실 하단에서 설문명 확인 후 참여"}
+                      caption={
+                        "메뉴와 설문 안내를 구분하고, 하단 배너의 설문명을 보고 참여 여부를 판단"
+                      }
+                      alt={"설문명이 표시된 강의실 하단 배너"}
+                    />
+                  </CaseGallery>
+                }
+              />
+
               <Caption title={"배너 위치와 설문명 표시 제안"}>
                 {
                   "디자이너와 배너 위치를 조율하고, 클릭 전에 설문명을 확인할 수 있도록 제목 표시를 제안해 화면에 반영했습니다.\n미참여 설문이 여러 개면 기획자와 정한 정책에 따라 한 건씩 표시하고, 참여를 마치면 다음 설문을 안내하도록 구성했습니다."

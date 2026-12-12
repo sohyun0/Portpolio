@@ -1,0 +1,12 @@
+.selectionExamples {
+  display: grid;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  border-radius: 1.5rem;
+  background: var(--color-surface-neutral);
+}
+@media (max-width: 36rem) {
+  .selectionExamples {
+    padding: 1rem;
+  }
+}

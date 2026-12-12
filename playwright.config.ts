@@ -8,6 +8,12 @@ export default defineConfig({
   timeout: 90_000,
   forbidOnly: !!process.env.CI,
   reporter: "list",
+  expect: {
+    toHaveScreenshot: {
+      pathTemplate: "{testDir}/__screenshots__/{arg}{ext}",
+      maxDiffPixelRatio: 0.005,
+    },
+  },
   use: {
     baseURL,
     browserName: "chromium",
