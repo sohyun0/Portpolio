@@ -9,8 +9,14 @@ const routes = [
   ["/projects/etland", /전자랜드 영업/],
 ] as const;
 
+const caseStudySections = {
+  "/projects/design-system": "#themes",
+  "/projects/classcloud": "#ux",
+  "/projects/etland": "#workflow",
+} as const;
+
 // Representative captures plus the current CSS breakpoints and their neighbours.
-const captures = new Set([1440, 768, 375]);
+const captures = new Set([1920, 1440, 768, 375]);
 const edges = [575, 576, 700, 768, 900, 1024];
 const widths = [
   ...new Set([
@@ -67,10 +73,16 @@ async function checkNavigation(page: Page) {
 
 async function checkDetail(page: Page) {
   const carousel = page.locator('[aria-roledescription="캐러셀"]').first();
-  await carousel.getByRole("button", { name: "다음 슬라이드" }).press("Enter");
-  await expect(
-    carousel.getByRole("button", { name: "2번 슬라이드" }),
-  ).toHaveAttribute("aria-current", "true");
+  const slides = carousel.locator('button[aria-label$="번 슬라이드"]');
+  const previous = carousel.getByRole("button", { name: "이전 슬라이드" });
+  const next = carousel.getByRole("button", { name: "다음 슬라이드" });
+  await previous.press("Enter");
+  await expect(slides.last()).toHaveAttribute("aria-current", "true");
+  await next.press("Enter");
+  await expect(slides.first()).toHaveAttribute("aria-current", "true");
+  const second = carousel.getByRole("button", { name: "2번 슬라이드" });
+  await second.press("Space");
+  await expect(second).toHaveAttribute("aria-current", "true");
   const link = page
     .getByRole("navigation", { name: "이 프로젝트의 목차" })
     .getByRole("link")
@@ -80,7 +92,22 @@ async function checkDetail(page: Page) {
     throw new Error("목차 대상이 올바르지 않습니다.");
   await link.press("Enter");
   await expect(page.locator(href)).toBeInViewport();
+  await expect(page.locator(href)).toBeFocused();
+  await expect(link).toHaveAttribute("aria-current", "location");
   expect(new URL(page.url()).hash).toBe(href);
+  const progress = page.getByRole("progressbar", { name: "본문 읽기 진행률" });
+  await page.locator("main section[id]").last().scrollIntoViewIfNeeded();
+  await expect(progress).not.toHaveAttribute("aria-valuenow", "0");
+  const top = page.getByRole("button", { name: "TOP · 페이지 맨 위로" });
+  await top.press("Enter");
+  await expect(page.locator("main")).toBeFocused();
+  await expect(progress).toHaveAttribute("aria-valuenow", "0");
+  expect(new URL(page.url()).hash).toBe("");
+
+  await expect(link).toHaveCSS("transition-duration", "0s");
+  await page.emulateMedia({ reducedMotion: "no-preference" });
+  await expect(link).toHaveCSS("transition-duration", "0.16s, 0.16s");
+  await expect(page.locator("html")).toHaveCSS("scroll-behavior", "auto");
 }
 
 for (const [route, title] of routes) {
@@ -118,6 +145,31 @@ for (const [route, title] of routes) {
       );
       if (captures.has(width)) {
         await checkAssets(page);
+        if (route !== "/" && (width === 1920 || width === 375)) {
+          const slug = route.split("/").at(-1);
+          await expect
+            .soft(page)
+            .toHaveScreenshot(`${slug}-${width}-intro.png`, {
+              animations: "disabled",
+              scale: "css",
+            });
+          const firstSection = page.locator("main section[id]").first();
+          await expect
+            .soft(firstSection)
+            .toHaveScreenshot(`${slug}-${width}-first-section.png`, {
+              animations: "disabled",
+              scale: "css",
+            });
+          if (width === 1920) {
+            await expect
+              .soft(page.locator(caseStudySections[route]))
+              .toHaveScreenshot(`${slug}-${width}-case-study.png`, {
+                animations: "disabled",
+                scale: "css",
+              });
+          }
+          await page.evaluate(() => window.scrollTo(0, 0));
+        }
         await page.screenshot({
           path: info.outputPath(width + ".png"),
           fullPage: true,

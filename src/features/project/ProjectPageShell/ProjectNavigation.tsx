@@ -53,6 +53,14 @@ export function ProjectProgress({ contentId }: { contentId: string }) {
               document
                 .getElementById(contentId)
                 ?.focus({ preventScroll: true });
+              if (window.location.hash) {
+                const { pathname, search } = window.location;
+                window.history.replaceState(
+                  window.history.state,
+                  "",
+                  pathname + search,
+                );
+              }
               window.scrollTo({ top: 0, behavior: "instant" });
             }}
           />

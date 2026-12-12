@@ -1,5 +1,7 @@
 import Image from "next/image";
 
+import { Badge } from "@/shared/components/Badge";
+import { Icon } from "@/shared/components/Icon";
 import { Tag } from "@/shared/components/Tag";
 import { Footer } from "@/shared/layout/Footer";
 
@@ -14,7 +16,7 @@ import styles from "./style.module.css";
 import type { ComponentProps, ReactNode } from "react";
 
 interface CaseStudyPageProps {
-  slug: "classcloud" | "etland";
+  slug: "design-system" | "classcloud" | "etland";
   title: string;
   description: string;
   info: ComponentProps<typeof ProjectInformationSection>["items"];
@@ -46,14 +48,16 @@ export function CaseStudyPage({
         <ProjectTitle title={title} description={description} />
       </div>
       <div>
-        <ProjectInformationSection align="row" items={info} />
+        <ProjectInformationSection align="row" inset items={info} />
         <div className={styles.summary}>
           {summary.map((group) => (
             <div className={styles.summaryGroup} key={group.title}>
               <h2 className="type-subheading-l">{group.title}</h2>
-              {group.items.map((item) => (
-                <ContributionList key={item.label} {...item} />
-              ))}
+              <div className={styles.summaryItems}>
+                {group.items.map((item) => (
+                  <ContributionList key={item.label} {...item} />
+                ))}
+              </div>
             </div>
           ))}
         </div>
@@ -68,6 +72,7 @@ export function CaseStudyPage({
               <Image
                 src={`/assets/pages/${slug}/${id}.png`}
                 alt={alt}
+                loading={index === 0 ? "eager" : undefined}
                 width={1360}
                 height={500}
                 sizes="(max-width: 90rem) 100vw, 1360px"
@@ -114,16 +119,46 @@ export function CaseGallery({
   children,
   columns = 2,
   tone,
+  flow = false,
 }: {
   children: ReactNode;
   columns?: 1 | 2 | 3 | 4;
-  tone?: "before" | "after";
+  tone?: "before" | "after" | "neutral";
+  flow?: boolean;
 }) {
   return (
     <div
-      className={`${styles.gallery} ${styles[`columns${columns}`]} ${tone ? styles[tone] : ""}`}
+      className={`${styles.gallery} ${styles[`columns${columns}`]} ${tone ? styles[tone] : ""} ${flow ? styles.flow : ""}`}
     >
       {children}
+    </div>
+  );
+}
+
+export function CaseSplit({ children }: { children: ReactNode }) {
+  return <div className={styles.split}>{children}</div>;
+}
+
+export function CaseComparison({
+  before,
+  after,
+}: {
+  before: ReactNode;
+  after: ReactNode;
+}) {
+  return (
+    <div className={styles.comparison}>
+      <div className={styles.comparisonItem}>
+        <Badge variant="negative-tint">변경 전</Badge>
+        {before}
+      </div>
+      <span className={styles.direction} aria-hidden="true">
+        <Icon name="chevron-right" />
+      </span>
+      <div className={styles.comparisonItem}>
+        <Badge variant="positive-tint">변경 후</Badge>
+        {after}
+      </div>
     </div>
   );
 }
